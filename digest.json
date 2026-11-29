@@ -1,101 +1,178 @@
 {
- "generatedAt": 1795884200109,
- "generatedAtText": "Sat 28 Nov 2026, 10:13 PM",
+ "generatedAt": 1795934643948,
+ "generatedAtText": "Sun 29 Nov 2026, 12:14 PM",
  "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "Public sector unions to strike Monday",
-   "summary": "Unions covering education, health, administration and development officers say they will strike on November 30 despite government appeals, seeking a Rs. 25,000 interim allowance and fixes to salary anomalies. Teachers and principals plan to report sick, which may disrupt school exams.",
+   "headline": "State sector strike goes ahead Monday, but several unions opt out",
+   "summary": "Several unions are still going ahead with tomorrow's (30 Nov) islandwide action over budget allowances. Customs, Inland Revenue, Administrative Service, Accountants' Service, Development Officers and about 20 executive-officer unions now say they will stay out and keep negotiating.",
    "sources": [
+    "Newsfirst",
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/11/28/trade-unions-adamant-on-going-ahead-with-mondays-strike/"
+   "url": "https://english.newsfirst.lk/2026/11/29/several-trade-unions-to-stay-out-of-monday%e2%80%99s-strike"
   },
   {
    "section": "Top stories",
-   "headline": "Arrests over Prabhakaran photo displays",
-   "summary": "Public Security Minister Ananda Wijepala told Parliament that people were arrested in Mannar and Mullaitivu for displaying images of the late LTTE leader at remembrance events. He said remembering dead relatives is allowed but promoting the banned LTTE is not, and that old overseas photos are circulating online as recent.",
+   "headline": "Teachers and principals to report sick on Monday",
+   "summary": "The Teachers' and Principals' Trade Union Alliance will call in sick on 30 November to demand the remaining two-thirds of a promised salary-anomaly increase. The Deputy Education Minister said the government is open to talks.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/11/29/teachers-and-principals-to-report-sick-tomorrow-over-salary-issues"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Navy confirms 17 sacks found off Mirissa contain 'ice'",
+   "summary": "An update on yesterday's dinghy seizure: the Navy says the 17 bags found at Thalaramba beach hold crystal methamphetamine, and the haul is still being weighed. Three suspects, including a woman, were arrested, and two vans were seized.",
+   "sources": [
+    "Newsfirst",
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/11/29/major-drug-haul-discovered-off-mirissa-coast-17-bags-of-ice-seized"
+  },
+  {
+   "section": "Top stories",
+   "headline": "NMRA to buy scarce medicines through UNDP",
+   "summary": "With no bidders coming forward on several tenders, the regulator will buy some hospital medicines through UNDP from WHO-approved manufacturers.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/11/29/nmra-turns-to-undp-to-procure-medicines-amid-hospital-shortages"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Sri Lanka A face Pakistan A in Rising Stars final today",
+   "summary": "Sri Lanka A meet defending champions Pakistan A in the Asia Cup Rising Stars final in Doha at 3:30 PM Sri Lanka time, after beating India A by eight wickets in the semi-final.",
    "sources": [
     "Newswire",
     "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/11/28/prabhakaran-photo-displays-arrests-in-mannar-and-mullaitivu/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Parliament passes Defence Ministry budget head",
-   "summary": "The Defence Ministry's expenditure head was approved 85 to 4 during the budget committee stage, with 139 MPs absent.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Defence-Ministry-expenditure-head-approved-by-Parliament/108-355990"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Two expressway sections start construction Dec 1",
-   "summary": "The Transport Minister said work begins on December 1 on the Kurunegala–Galewela stretch of the Central Expressway and the Kahathuduwa–Ingiriya first phase of the Ruwanpura Expressway. Studies are also underway on an Anuradhapura-centred network and an extension of the Katunayake expressway to Chilaw.",
-   "sources": [
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://english.newsfirst.lk/2026/11/28/sri-lanka-plans-major-expressway-network-expansion"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Faiszer warns on terrorism Bill definition",
-   "summary": "MP Faiszer Musthapha urged the government to rethink the proposed Protection of the State from Terrorism Bill, saying its definition could reach dissent, trade unions, journalists and lawyer-client privilege. He welcomed plans for wider consultation.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/11/28/faiszer-questions-definition-of-terrorism-in-proposed-bill/"
+   "url": "https://www.newswire.lk/2026/11/29/qatar-hosts-pakistan-sri-lanka-in-asia-cup-rising-star-final-all-to-know/"
   },
   {
    "section": "Politics & Government",
-   "headline": "Vijitha Herath meets Modi in New Delhi",
-   "summary": "The Foreign Minister met Indian Prime Minister Narendra Modi with other IORA ministers on the sidelines of the 25th IORA Council of Ministers meeting.",
-   "sources": [
-    "Newswire",
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/11/28/foreign-minister-vijitha-herath-meets-indian-pm-modi/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Suspected drug dinghy seized off Mirissa",
-   "summary": "The Navy and Coast Guard seized a dinghy believed to be carrying narcotics off Thalaramba beach. No one was detained and the boat is being brought ashore for investigation.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Navy-Coast-Guard-seize-dinghy-suspected-of-carrying-narcotics-off-Mirissa/108-355994"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "827 kg of Kendu leaves seized in Kalpitiya",
-   "summary": "A Navy–Police raid in Pudukudiyirippu recovered 22 sacks of smuggled Kendu leaves and a vehicle, and arrested one suspect.",
+   "headline": "Trains to run normally despite strike; postal unions back the action",
+   "summary": "The Railway Department says all trains will run as usual on 30 November. The Joint Postal Trade Unions Front supports the strike but has not decided whether postal staff will walk out.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/11/28/smuggled-kendu-leaves-seized-in-kalpitiya-joint-operation/"
+   "url": "https://www.newswire.lk/2026/11/29/all-trains-to-operate-as-usual-on-november-30-despite-planned-strike/"
   },
   {
-   "section": "International",
-   "headline": "Blast near Afghan school kills 10 students",
-   "summary": "An explosion in Asadabad, Kunar province, killed at least 10 students and injured over 100. Officials blamed careless handling of explosives used for mining.",
+   "section": "Politics & Government",
+   "headline": "Central Province schools told to hold term exams as planned",
+   "summary": "The provincial education ministry told principals to keep the end-of-term exams, which run until 2 December, on schedule despite the union action.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Afghanistan-explosion-kills-10-students-and-injures-more-than-100-official-says/108-355992"
+   "url": "https://www.dailymirror.lk/breaking-news/Central-Province-schools-told-to-proceed-with-term-end-examinations/108-356002"
   },
   {
-   "section": "International",
-   "headline": "14 dead on migrant boat off Canary Islands",
-   "summary": "Fourteen people were found dead on a boat carrying about 100 migrants south of El Hierro, as crossings surge ahead of Spain's election.",
+   "section": "Politics & Government",
+   "headline": "WHO tobacco treaty chief praises Sri Lanka",
+   "summary": "The head of the WHO FCTC Secretariat met Health Minister Nalinda Jayatissa and said Sri Lanka's falling smoking rates and tobacco controls are a model for other countries.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/11/29/who-fctc-secretariat-head-commends-sri-lankas-tobacco-control-progress/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Petrol wrongly pumped into diesel tank at Hingurakgoda",
+   "summary": "More than 1,000 litres of petrol went into a diesel tank at a cooperative filling station in Polonnaruwa, spoiling the stock. CPC officials plan to pump the fuel back out for testing.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Fourteen-found-dead-on-migrant-boat-off-Spains-Canary-Islands/108-355988"
+   "url": "https://www.dailymirror.lk/breaking-news/Over-1-000-litres-of-petrol-mistakenly-unloaded-into-diesel-tank-at-Hingurakgoda/108-356001"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Three held over shooting of ex-Army officer in Rathgama",
+   "summary": "Police have arrested three suspects after a body found near a playground in Maliduwa, Rathgama, was identified as a former Army lieutenant colonel who had been shot.",
+   "sources": [
+    "Newsfirst",
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/11/29/body-found-near-rathgama-playground-identified-as-former-army-officer-three-arrested-over-shooting"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Three arrested over murder and burial of missing man",
+   "summary": "Kesbewa Police arrested three people over a 30-year-old Muruthalawa man who went missing on 23 November. He was allegedly killed after an argument and buried in woods at Polgasowita.",
+   "sources": [
+    "Daily Mirror",
+    "Newsfirst",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Three-arrested-over-murder-and-burial-of-missing-man-in-Polgasowita/108-355999"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Two killed in Battuluoya crash; pedestrian dies in Hettiyawatta",
+   "summary": "Two people died when a car and a container truck collided head-on in Battuluoya. Separately, an elderly woman was killed by a cab at a pedestrian crossing in Hettiyawatta.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/11/29/two-killed-in-head-on-collision-between-car-and-container-truck-in-battuluoya/"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Afternoon thundershowers in the west and south",
+   "summary": "The Met Department expects showers after 1 PM in Western and Sabaragamuwa provinces and in Galle, Matara, Kandy and Nuwara Eliya districts. People are advised to watch for lightning and strong winds.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/11/29/afternoon-showers-expected-in-several-provinces-today-9/"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Coast Guard cleans up Trincomalee oil slick",
+   "summary": "A six-member Coast Guard team is using absorbents to clear a small slick, about 7 m by 2 m, at Boom Cove in Trincomalee Harbour.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/11/29/coast-guard-launches-clean-up-after-oil-spill-in-trincomalee-harbour"
+  },
+  {
+   "section": "Sports",
+   "headline": "Mushfiqur Rahim to retire from international cricket",
+   "summary": "Bangladesh's highest Test run-scorer will retire after the home Test series against England in February 2027, ending a 21-year career.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/11/29/bangladeshs-greatest-test-run-scorer-announces-retirement/"
+  },
+  {
+   "section": "International",
+   "headline": "Myanmar air strikes hit wedding and school",
+   "summary": "Military air strikes killed at least 21 people at a wedding in Shan state and at least 20 at a school in Magway, according to rescuers and the opposition. Another strike hit Mrauk-U in Rakhine.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/international/Dozens-killed-in-Myanmar-military-strikes-on-wedding-venue-and-school/107-356000"
+  },
+  {
+   "section": "International",
+   "headline": "OpenAI countersues Apple over trade secrets",
+   "summary": "OpenAI says Apple obtained its confidential plans through a rehired former employee, answering Apple's July lawsuit. Apple denies the claims.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/international/OpenAI-counter-sues-Apple-over-alleged-theft-of-trade-secrets/107-356003"
+  },
+  {
+   "section": "International",
+   "headline": "Netanyahu floats rotating unity government",
+   "summary": "Netanyahu has proposed a unity government in which his rival Gadi Eisenkot would serve as prime minister first.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/international/Netanyahu-proposes-Israeli-unity-government-where-rival-Eisenkot-becomes-PM-first/107-355996"
   }
  ]
 }

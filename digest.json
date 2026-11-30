@@ -1,184 +1,157 @@
 {
- "generatedAt": 1796021035309,
- "generatedAtText": "Mon 30 Nov 2026, 12:13 PM",
+ "generatedAt": 1796039019207,
+ "generatedAtText": "Mon 30 Nov 2026, 5:13 PM",
  "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "Public sector strike sees limited impact",
-   "summary": "Opposition-aligned unions began a sick-leave strike over a Rs. 25,000 allowance demand, but schools, hospitals, trains and key offices largely ran normally. The GMOA, major teacher and nurse unions and the Administrative Service officers stayed out.",
+   "headline": "Colombo inflation jumps to 9.4%",
+   "summary": "November inflation in Colombo (CCPI) rose to 9.4% from 8.3% in October. Food inflation was 11.4%, driven by vegetables, coconuts, onions and eggs, and higher fuel prices pushed up transport costs.",
    "sources": [
-    "Newsfirst",
-    "Newswire",
-    "Daily Mirror"
+    "Daily Mirror",
+    "Newswire"
    ],
-   "url": "https://english.newsfirst.lk/2026/11/30/schools-open-hospitals-running-nationwide-strike-sees-limited-impact"
+   "url": "https://www.dailymirror.lk/breaking-news/Colombo-inflation-rises-to-9-4-in-November/108-356090"
   },
   {
    "section": "Top stories",
-   "headline": "Petrol 92 cut by Rs. 30",
-   "summary": "CPC reduced the price of Petrol 92 Octane by Rs. 30 from midnight on 29 November.",
+   "headline": "Govt calls sick-leave strike a failure",
+   "summary": "Leader of the House Bimal Rathnayake told Parliament the unions' sick-leave campaign was an utter failure because most public servants reported for work. The Education Ministry said schools ran normally.",
    "sources": [
-    "Newsfirst",
+    "Daily Mirror",
     "Newswire",
-    "Daily Mirror"
+    "Newsfirst"
    ],
-   "url": "https://english.newsfirst.lk/2026/11/29/cpc-reduces-petrol-92-price-by-rs-30"
+   "url": "https://www.dailymirror.lk/breaking-news/Sick-leave-campaign-an-utter-failure-Bimal/108-356085"
   },
   {
    "section": "Top stories",
-   "headline": "Senior US delegation in Colombo for talks",
-   "summary": "A US State Department team led by Under Secretary for Management Jason Evans is holding talks on trade, maritime security, ports and transnational crime.",
-   "sources": [
-    "Newsfirst",
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://english.newsfirst.lk/2026/11/30/top-u-s-delegation-is-visiting-sri-lanka-for-talks-on-ports-trade-and-security"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Sri Lanka A win Emerging Teams Asia Cup",
-   "summary": "Sri Lanka A took the ACC Rising Stars title in a one-wicket thriller, their first in eight years, and the President praised the team.",
-   "sources": [
-    "Newsfirst",
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://english.newsfirst.lk/2026/11/30/sri-lanka-a-bring-the-emerging-teams-asia-cup-crown-home-after-eight-years"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Vadivel Suresh appears before Bribery Commission",
-   "summary": "Former State Minister Vadivel Suresh arrived at the anti-corruption commission this morning.",
-   "sources": [
-    "Newsfirst",
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/11/30/former-state-minister-vadivel-suresh-arrives-at-bribery-commission/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Opposition MPs wear black for strikers",
-   "summary": "Opposition MPs came to Parliament dressed in black to back the striking state workers, while Minister Lalkantha likened the strike to a Poya holiday.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/11/30/opposition-mps-wear-black-in-support-of-public-sector-trade-union-action/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Sajith presses Govt on EPF/ETF losses",
-   "summary": "The Opposition Leader asked when losses to the EPF and ETF from domestic debt restructuring under the IMF deal would be made good.",
+   "headline": "Namal's bail: Bribery Commission to respond on 2 Dec",
+   "summary": "The Colombo High Court Trial-at-Bar told the Bribery Commission to give its position on Namal Rajapaksa's bail plea on 2 December. He is in remand over the Airbus deal case.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/11/30/when-will-epf-and-etf-losses-under-imf-deal-be-rectified-sajith-asks-govt/"
+   "url": "https://www.newswire.lk/2026/11/30/bribery-commission-to-state-position-on-namals-bail-on-dec-2/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Vadivel Suresh questioned for nearly four hours",
+   "summary": "Former State Minister Vadivel Suresh left the Bribery Commission after giving a statement of almost four hours about an investigation against him.",
+   "sources": [
+    "Newsfirst",
+    "Newswire"
+   ],
+   "url": "https://english.newsfirst.lk/2026/11/30/vadivel-suresh-leaves-ciaboc-after-nearly-four-hour-statement"
+  },
+  {
+   "section": "Top stories",
+   "headline": "SLBFE officer suspended over Israel jobs fraud",
+   "summary": "A Foreign Employment Bureau officer was suspended over alleged irregularities in picking caregiver applicants for Israel. The passports of 23 applicants were temporarily blacklisted, and the case goes to the Bribery Commission.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/SLBFE-officer-suspended-over-alleged-Israel-caregiver-recruitment-fraud/108-356087"
   },
   {
    "section": "Politics & Government",
-   "headline": "Govt weighs higher EPF contributions",
-   "summary": "Deputy Minister Mahinda Jayasinghe told Parliament the government is considering raising both employee and employer EPF contributions; no rates were given.",
+   "headline": "Deputy Minister regrets strike remarks",
+   "summary": "Deputy Labour Minister Mahinda Jayasinghe apologised to union members offended by his TV comments. He said the comments were aimed only at union leaders he called politically motivated.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/11/30/mahinda-jayasinghe-expresses-regret-over-remarks-on-trade-union-action/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Plan to make casual state workers permanent",
+   "summary": "Bimal Rathnayake said a Cabinet paper has been submitted to make casual state workers permanent. He said interviews are under way for 23,000 permanent teacher posts.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Govt-considering-increase-in-EPF-contributions-Deputy-Minister/108-356037"
+   "url": "https://www.dailymirror.lk/breaking-news/Cabinet-Paper-presented-to-make-casual-state-workers-permanent-Leader-of-the-House/108-356051"
   },
   {
-   "section": "Economy & Business",
-   "headline": "Rupee weakens further against the dollar",
-   "summary": "Bank selling rates for the US dollar ranged from about Rs. 337.00 to Rs. 337.95 today, slightly weaker than Friday.",
+   "section": "Politics & Government",
+   "headline": "Namal says Govt is intimidating unions and monks",
+   "summary": "In Parliament, SLPP MP Namal Rajapaksa accused the government of pressuring protesting unions and Buddhist monks. He also criticised rising prices and slow rebuilding after Cyclone Ditwah.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/11/30/dollar-rate-today-sri-lankan-rupee-weakens-further-against-us-dollar/"
+   "url": "https://www.newswire.lk/2026/11/30/namal-accuses-govt-of-intimidating-protesting-trade-unions-and-buddhist-monks/"
   },
   {
    "section": "Economy & Business",
-   "headline": "Hambantota Port passes five million vehicles",
-   "summary": "The port's RoRo operations have now handled a cumulative five million vehicles.",
+   "headline": "US$20.4m Japanese-backed plant opens in Biyagama",
+   "summary": "Asahi Dyes and Chemicals opened a textile-chemicals factory in the Biyagama export zone with 281 direct jobs. It is a joint venture with local firm Asons.",
    "sources": [
-    "Newswire",
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/11/30/us-20-4-million-japanese-backed-manufacturing-facility-opens-in-biyagama/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "CAA cracks down on gas cylinder overpricing",
+   "summary": "The Consumer Affairs Authority raided a Slave Island trader accused of selling an empty gas cylinder for Rs. 20,000, well above the Rs. 11,900 set price. Its festive-season raids run until 15 January.",
+   "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Hambantota-Port-handles-five-million-vehicles/108-356028"
+   "url": "https://www.dailymirror.lk/breaking-news/CAA-raids-trader-for-selling-Rs-11-900-empty-gas-cylinder-at-Rs-20-000/108-356088"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Mirissa 'Ice' suspects detained for 7 days",
-   "summary": "The three suspects held over the seizure of more than 346 kg of crystal meth in Mirissa are on seven-day detention orders.",
+   "headline": "Five killed in separate road accidents",
+   "summary": "Police said five people died in separate crashes in Buttala, Darawala, Kadawatha, Homagama and Godigamuwa. Several of the victims were pedestrians.",
    "sources": [
     "Newsfirst"
    ],
-   "url": "https://english.newsfirst.lk/2026/11/30/7-day-detention-for-suspects-in-mirissa-ice-bust"
+   "url": "https://english.newsfirst.lk/2026/11/30/five-killed-in-five-separate-road-accidents-across-the-country"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Fuel train derails at Ragama",
-   "summary": "A fuel train came off the rails at Ragama station overnight, leaving one track in use and causing minor Puttalam-line delays while recovery continued.",
+   "headline": "Second arrest over Rathgama shooting",
+   "summary": "Police arrested a 42-year-old man from Boossa over the 26 November killing of a former Army officer at a playground in Rathgama.",
    "sources": [
-    "Newswire",
-    "Daily Mirror"
+    "Newsfirst"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Fuel-train-derails-at-Ragama-Puttalam-line-delays-expected/108-356025"
+   "url": "https://english.newsfirst.lk/2026/11/30/rathgama-shooting-second-suspect-arrested"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Guinness record for IVF children gathering",
-   "summary": "Over 1,600 children conceived through IVF gathered in Sri Lanka, beating Taiwan's record.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-sets-Guinness-record-with-largest-IVF-children-gathering/108-356046"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Mainly fair weather today",
-   "summary": "The Met Department expects mainly fair conditions across most of the island.",
+   "headline": "Police probe video insulting Tamils",
+   "summary": "Wellawatte Police are investigating a viral video in which a man makes derogatory remarks about Tamils. The probe follows a complaint by MP Mano Ganesan.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/11/30/mainly-fair-weather-in-most-parts-of-sri-lanka-today/"
+   "url": "https://www.newswire.lk/2026/11/30/police-investigate-video-of-derogatory-remarks-against-tamils/"
   },
   {
-   "section": "Weather & Disasters",
-   "headline": "Rs. 33m for Ditwah-hit homes in Rambuk-Ella",
-   "summary": "The PM handed housing grants totalling Rs. 33 million to 12 families whose homes were damaged by Cyclone Ditwah.",
+   "section": "Sports",
+   "headline": "Marco Jansen quits the IPL",
+   "summary": "South African all-rounder Marco Jansen, 26, retired from the IPL with immediate effect. He cited workload and time at home.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/11/30/cyclone-ditwah-rs-33-million-granted-for-house-reconstruction-in-rambuk-ella/"
+   "url": "https://www.newswire.lk/2026/11/30/marco-jansen-retires-from-ipl-with-immediate-effect/"
   },
   {
    "section": "International",
-   "headline": "Tsunami warning after M7.4 quake near Alaska",
-   "summary": "A strong earthquake near the Aleutian Islands triggered a tsunami warning.",
+   "headline": "Myanmar school bus crash kills 24",
+   "summary": "A bus carrying students and staff from a Mandalay school fell into a ravine on the way back from a religious ceremony, killing 24 people and injuring 14.",
    "sources": [
-    "Daily Mirror"
+    "Newsfirst"
    ],
-   "url": "https://www.dailymirror.lk/international/Tsunami-warning-issued-after-massive-7-4-magnitude-earthquake-strikes-near-Alaska/107-356047"
+   "url": "https://english.newsfirst.lk/2026/11/30/bus-carrying-students-and-school-staff-crashes-in-myanmar-killing-24"
   },
   {
    "section": "International",
-   "headline": "Sánchez concedes as right wins Spanish election",
-   "summary": "Spain's right-wing bloc won the general election and PM Pedro Sánchez conceded defeat.",
+   "headline": "Kim Jong Un to make state visit to China",
+   "summary": "North Korea's leader is heading to Beijing for his first state visit to President Xi Jinping.",
    "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/11/30/spanish-pm-sanchez-concedes-defeat-as-right-wing-parties-win-election/"
-  },
-  {
-   "section": "International",
-   "headline": "Two killed in Bangladesh unrest",
-   "summary": "Violence over ousted PM Sheikh Hasina's planned return left two people dead.",
-   "sources": [
+    "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/11/30/two-killed-in-bangladesh-violence-amid-ousted-pm-hasinas-return-plans/"
+   "url": "https://www.newswire.lk/2026/11/30/kim-jong-un-to-make-first-state-visit-to-chinas-xi-jinping/"
   }
  ]
 }

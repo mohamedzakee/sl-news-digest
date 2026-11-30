@@ -1,157 +1,127 @@
 {
- "generatedAt": 1796039019207,
- "generatedAtText": "Mon 30 Nov 2026, 5:13 PM",
+ "generatedAt": 1796057024033,
+ "generatedAtText": "Mon 30 Nov 2026, 10:13 PM",
  "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "Colombo inflation jumps to 9.4%",
-   "summary": "November inflation in Colombo (CCPI) rose to 9.4% from 8.3% in October. Food inflation was 11.4%, driven by vegetables, coconuts, onions and eggs, and higher fuel prices pushed up transport costs.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Colombo-inflation-rises-to-9-4-in-November/108-356090"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Govt calls sick-leave strike a failure",
-   "summary": "Leader of the House Bimal Rathnayake told Parliament the unions' sick-leave campaign was an utter failure because most public servants reported for work. The Education Ministry said schools ran normally.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire",
-    "Newsfirst"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Sick-leave-campaign-an-utter-failure-Bimal/108-356085"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Namal's bail: Bribery Commission to respond on 2 Dec",
-   "summary": "The Colombo High Court Trial-at-Bar told the Bribery Commission to give its position on Namal Rajapaksa's bail plea on 2 December. He is in remand over the Airbus deal case.",
+   "headline": "Private fuel retailers cut petrol prices",
+   "summary": "Lanka IOC cut Octane 92 by Rs. 10 to Rs. 414 and Octane 95 by Rs. 25 to Rs. 490 from midnight tonight. Sinopec and RM Parks matched the petrol cuts and also lowered super diesel by Rs. 30 to Rs. 570.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/11/30/bribery-commission-to-state-position-on-namals-bail-on-dec-2/"
+   "url": "https://www.newswire.lk/2026/11/30/sinopec-rm-parks-reduce-petrol-super-diesel-prices/"
   },
   {
    "section": "Top stories",
-   "headline": "Vadivel Suresh questioned for nearly four hours",
-   "summary": "Former State Minister Vadivel Suresh left the Bribery Commission after giving a statement of almost four hours about an investigation against him.",
+   "headline": "101 judges transferred from 1 January",
+   "summary": "The Judicial Service Commission's annual reshuffle moves 101 judges islandwide from 1 January 2027. Gampaha Magistrate Kosala Senadheera becomes Colombo Chief Magistrate.",
    "sources": [
+    "Daily Mirror",
     "Newsfirst",
     "Newswire"
    ],
-   "url": "https://english.newsfirst.lk/2026/11/30/vadivel-suresh-leaves-ciaboc-after-nearly-four-hour-statement"
+   "url": "https://www.dailymirror.lk/breaking-news/101-judges-transferred-under-annual-reshuffle/108-356102"
   },
   {
    "section": "Top stories",
-   "headline": "SLBFE officer suspended over Israel jobs fraud",
-   "summary": "A Foreign Employment Bureau officer was suspended over alleged irregularities in picking caregiver applicants for Israel. The passports of 23 applicants were temporarily blacklisted, and the case goes to the Bribery Commission.",
+   "headline": "SC dismisses intelligence officers' petitions in Eknaligoda case",
+   "summary": "A three-judge Supreme Court bench dismissed fundamental rights petitions by six military intelligence officers who challenged their 2015 arrest during the CID probe into journalist Prageeth Eknaligoda's disappearance.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/11/30/sc-dismisses-fr-by-six-military-intelligence-officers"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Parliament passes Buddha Sasana Ministry budget head",
+   "summary": "Parliament approved the Buddha Sasana and Religious Affairs Ministry's allocation in the 2027 Budget committee stage by 83 votes to 8, with one abstention.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/SLBFE-officer-suspended-over-alleged-Israel-caregiver-recruitment-fraud/108-356087"
+   "url": "https://www.dailymirror.lk/breaking-news/Parliament-approves-Buddha-Sasana-and-Religious-Affairs-Ministry-budget-head/108-356100"
   },
   {
-   "section": "Politics & Government",
-   "headline": "Deputy Minister regrets strike remarks",
-   "summary": "Deputy Labour Minister Mahinda Jayasinghe apologised to union members offended by his TV comments. He said the comments were aimed only at union leaders he called politically motivated.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/11/30/mahinda-jayasinghe-expresses-regret-over-remarks-on-trade-union-action/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Plan to make casual state workers permanent",
-   "summary": "Bimal Rathnayake said a Cabinet paper has been submitted to make casual state workers permanent. He said interviews are under way for 23,000 permanent teacher posts.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Cabinet-Paper-presented-to-make-casual-state-workers-permanent-Leader-of-the-House/108-356051"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Namal says Govt is intimidating unions and monks",
-   "summary": "In Parliament, SLPP MP Namal Rajapaksa accused the government of pressuring protesting unions and Buddhist monks. He also criticised rising prices and slow rebuilding after Cyclone Ditwah.",
+   "section": "Top stories",
+   "headline": "Shots fired at house in Grandpass",
+   "summary": "Gunmen in a black car fired at a house in Kimbulaela, Grandpass, around 7:15 PM, damaging the roof but injuring no one. Bloemendhal Police are investigating.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/11/30/namal-accuses-govt-of-intimidating-protesting-trade-unions-and-buddhist-monks/"
+   "url": "https://www.newswire.lk/2026/11/30/grandpass-shooting-gunmen-flee-in-black-car/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Wimal contempt complaint set for 14 January",
+   "summary": "The Court of Appeal fixed 14 January to take up a contempt-of-court complaint against Wimal Weerawansa over a speech in Anuradhapura, allowing him to be represented by counsel.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/11/30/appeal-court-fixes-january-hearing-in-wimal-contempt-case"
   },
   {
    "section": "Economy & Business",
-   "headline": "US$20.4m Japanese-backed plant opens in Biyagama",
-   "summary": "Asahi Dyes and Chemicals opened a textile-chemicals factory in the Biyagama export zone with 281 direct jobs. It is a joint venture with local firm Asons.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/11/30/us-20-4-million-japanese-backed-manufacturing-facility-opens-in-biyagama/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "CAA cracks down on gas cylinder overpricing",
-   "summary": "The Consumer Affairs Authority raided a Slave Island trader accused of selling an empty gas cylinder for Rs. 20,000, well above the Rs. 11,900 set price. Its festive-season raids run until 15 January.",
+   "headline": "CSE closes November up 4.8%",
+   "summary": "The ASPI dipped 0.39% on the day to 21,116 on Rs. 2.08 billion turnover, but ended November 4.83% higher.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/CAA-raids-trader-for-selling-Rs-11-900-empty-gas-cylinder-at-Rs-20-000/108-356088"
+   "url": "https://www.dailymirror.lk/business/CSE-ends-November-on-a-positive-monthly-note-despite-late-pullback/215-356098"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Five killed in separate road accidents",
-   "summary": "Police said five people died in separate crashes in Buttala, Darawala, Kadawatha, Homagama and Godigamuwa. Several of the victims were pedestrians.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/11/30/five-killed-in-five-separate-road-accidents-across-the-country"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Second arrest over Rathgama shooting",
-   "summary": "Police arrested a 42-year-old man from Boossa over the 26 November killing of a former Army officer at a playground in Rathgama.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/11/30/rathgama-shooting-second-suspect-arrested"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Police probe video insulting Tamils",
-   "summary": "Wellawatte Police are investigating a viral video in which a man makes derogatory remarks about Tamils. The probe follows a complaint by MP Mano Ganesan.",
+   "headline": "Ragama derailment slows Puttalam line",
+   "summary": "A fuel train that derailed near Ragama on Sunday night was proving hard to re-rail, keeping the Puttalam line on a single track with minor delays.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/11/30/police-investigate-video-of-derogatory-remarks-against-tamils/"
+   "url": "https://www.newswire.lk/2026/11/30/puttalam-line-faces-potential-delays-after-ragama-fuel-train-derailment/"
   },
   {
-   "section": "Sports",
-   "headline": "Marco Jansen quits the IPL",
-   "summary": "South African all-rounder Marco Jansen, 26, retired from the IPL with immediate effect. He cited workload and time at home.",
+   "section": "Local / Crime & Courts",
+   "headline": "Water Board update on Colombo pipe burst",
+   "summary": "The Water Board said a 40-year-old main from Maligakanda to the Port burst, and supply is being kept up via alternative lines; no repair timeline was given.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/11/30/40-year-old-water-pipeline-bursts-in-colombo-update-from-water-board/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Police: Jaffna water-throwing video is from 2023",
+   "summary": "Police said a viral clip of people throwing water at officers in Jaffna was from a 2023 festival and warned of legal action against those spreading it as new.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/11/30/marco-jansen-retires-from-ipl-with-immediate-effect/"
+   "url": "https://www.newswire.lk/2026/11/30/water-thrown-at-police-in-jaffna-police-issue-clarification/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "MEPA opens 24-hour marine emergency centre",
+   "summary": "The Marine Environment Protection Authority set up a round-the-clock centre to receive reports of marine pollution incidents and coordinate responses.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/MEPA-establishes-24-hour-centre-to-respond-to-marine-disasters/108-356106"
   },
   {
    "section": "International",
-   "headline": "Myanmar school bus crash kills 24",
-   "summary": "A bus carrying students and staff from a Mandalay school fell into a ravine on the way back from a religious ceremony, killing 24 people and injuring 14.",
+   "headline": "6.8 earthquake hits southern Mexico",
+   "summary": "A magnitude 6.8 quake struck about 30 km southwest of Tonalá in Chiapas state.",
    "sources": [
-    "Newsfirst"
+    "Daily Mirror"
    ],
-   "url": "https://english.newsfirst.lk/2026/11/30/bus-carrying-students-and-school-staff-crashes-in-myanmar-killing-24"
+   "url": "https://www.dailymirror.lk/international/6-8-magnitude-earthquake-strikes-southern-Mexico/107-356104"
   },
   {
    "section": "International",
-   "headline": "Kim Jong Un to make state visit to China",
-   "summary": "North Korea's leader is heading to Beijing for his first state visit to President Xi Jinping.",
+   "headline": "Car stolen in Japan traced to Sri Lanka",
+   "summary": "A Toyota Prius stolen in Ibaraki, Japan, was found in Sri Lanka, according to Japan's car-theft database.",
    "sources": [
-    "Daily Mirror",
-    "Newswire"
+    "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/11/30/kim-jong-un-to-make-first-state-visit-to-chinas-xi-jinping/"
+   "url": "https://www.dailymirror.lk/international/Stolen-Japanese-Prius-found-in-Sri-Lanka-after-crossing-Asia/107-356097"
   }
  ]
 }

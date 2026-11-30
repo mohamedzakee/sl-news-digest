@@ -1,12 +1,184 @@
-{"generatedAt": 1795970525473,
- "generatedAtText": "Sun 29 Nov 2026, 10:12 PM",
+{
+ "generatedAt": 1796021035309,
+ "generatedAtText": "Mon 30 Nov 2026, 12:13 PM",
  "status": "Couldn't read: Daily News",
  "items": [
-  {"section": "Top stories", "headline": "PM: schools open, exams unchanged despite strike", "summary": "PM and Education Minister Harini Amarasuriya told parents to send children to school on Monday, saying only education authorities can postpone exams. She questioned whether striking teachers were being fair to students and pointed to a further pay rise due in January 2027.", "sources": ["Newswire", "Daily Mirror"], "url": "https://www.newswire.lk/2026/11/29/is-it-fair-to-disrupt-childrens-education-pm-asks-striking-teachers/"},
-  {"section": "Top stories", "headline": "Administrative Service officers stay out of strike", "summary": "The Sri Lanka Administrative Service Association said it will not back Monday's union action, citing harm to public services and the economy, while voicing unhappiness over concessions given outside the new Salary Commission.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/11/29/sri-lanka-administrative-service-association-declines-to-back-tomorrow%e2%80%99s-trade-union-action"},
-  {"section": "Top stories", "headline": "Puttalam Mayor arrested over vendor assault video", "summary": "Puttalam Mayor Rinsad Ahmed was arrested after a viral video appeared to show him assaulting a pavement fruit vendor in a dispute over a removed stall. He was released on Rs. 500,000 personal bail, with the case back in court on 30 November.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Puttalam-Mayor-arrested-after-video-of-alleged-assault-on-fruit-vendor-goes-viral/108-356016"},
-  {"section": "Top stories", "headline": "Audit: Rs. 25.7m of substandard drugs reached patients", "summary": "The 2025 National Audit Report says medicines worth about Rs. 25.77 million later found substandard were issued at several hospitals, including Kandy National and the Sirimavo Bandaranaike Children's Hospital. A specialist doctor has called for an inquiry into the regulator's role.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Rs-25-7-million-worth-of-substandard-drugs-released-last-year-Audit-report/108-356015"},
-  {"section": "Top stories", "headline": "Colombo National Hospital triples angiogram capacity", "summary": "A fourth cardiac catheterisation lab costing nearly Rs. 300 million, backed by the ADB, lifts daily angiogram capacity from about 20 to 60. A new lab at Badulla is due next month.", "sources": ["Newswire", "Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Colombo-National-Hospital-triples-daily-angiogram-capacity-with-new-Cath-Lab/108-356018"},
-  {"section": "Politics & Government", "headline": "Lalkantha questions basis for public sector strike", "summary": "Minister K.D. Lalkantha said he saw no reasonable grounds for Monday's sick-leave campaign, as unions press for a Rs. 25,000 interim allowance.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Lalkantha-questions-justification-for-planned-public-sector-strike/108-356022"},
-  {"section": "Politics & Government", "headline": "Immigration Department open as usual tomorrow", "summary": "The Department of Immigration and Emigration said its services will run normally on Monday despite the planned strike.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Immigration-Department-to-remain-open-tomorrow/108-356017"}
- ]}
+  {
+   "section": "Top stories",
+   "headline": "Public sector strike sees limited impact",
+   "summary": "Opposition-aligned unions began a sick-leave strike over a Rs. 25,000 allowance demand, but schools, hospitals, trains and key offices largely ran normally. The GMOA, major teacher and nurse unions and the Administrative Service officers stayed out.",
+   "sources": [
+    "Newsfirst",
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/11/30/schools-open-hospitals-running-nationwide-strike-sees-limited-impact"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Petrol 92 cut by Rs. 30",
+   "summary": "CPC reduced the price of Petrol 92 Octane by Rs. 30 from midnight on 29 November.",
+   "sources": [
+    "Newsfirst",
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/11/29/cpc-reduces-petrol-92-price-by-rs-30"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Senior US delegation in Colombo for talks",
+   "summary": "A US State Department team led by Under Secretary for Management Jason Evans is holding talks on trade, maritime security, ports and transnational crime.",
+   "sources": [
+    "Newsfirst",
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/11/30/top-u-s-delegation-is-visiting-sri-lanka-for-talks-on-ports-trade-and-security"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Sri Lanka A win Emerging Teams Asia Cup",
+   "summary": "Sri Lanka A took the ACC Rising Stars title in a one-wicket thriller, their first in eight years, and the President praised the team.",
+   "sources": [
+    "Newsfirst",
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/11/30/sri-lanka-a-bring-the-emerging-teams-asia-cup-crown-home-after-eight-years"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Vadivel Suresh appears before Bribery Commission",
+   "summary": "Former State Minister Vadivel Suresh arrived at the anti-corruption commission this morning.",
+   "sources": [
+    "Newsfirst",
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/11/30/former-state-minister-vadivel-suresh-arrives-at-bribery-commission/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Opposition MPs wear black for strikers",
+   "summary": "Opposition MPs came to Parliament dressed in black to back the striking state workers, while Minister Lalkantha likened the strike to a Poya holiday.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/11/30/opposition-mps-wear-black-in-support-of-public-sector-trade-union-action/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Sajith presses Govt on EPF/ETF losses",
+   "summary": "The Opposition Leader asked when losses to the EPF and ETF from domestic debt restructuring under the IMF deal would be made good.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/11/30/when-will-epf-and-etf-losses-under-imf-deal-be-rectified-sajith-asks-govt/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Govt weighs higher EPF contributions",
+   "summary": "Deputy Minister Mahinda Jayasinghe told Parliament the government is considering raising both employee and employer EPF contributions; no rates were given.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Govt-considering-increase-in-EPF-contributions-Deputy-Minister/108-356037"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Rupee weakens further against the dollar",
+   "summary": "Bank selling rates for the US dollar ranged from about Rs. 337.00 to Rs. 337.95 today, slightly weaker than Friday.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/11/30/dollar-rate-today-sri-lankan-rupee-weakens-further-against-us-dollar/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Hambantota Port passes five million vehicles",
+   "summary": "The port's RoRo operations have now handled a cumulative five million vehicles.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Hambantota-Port-handles-five-million-vehicles/108-356028"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Mirissa 'Ice' suspects detained for 7 days",
+   "summary": "The three suspects held over the seizure of more than 346 kg of crystal meth in Mirissa are on seven-day detention orders.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/11/30/7-day-detention-for-suspects-in-mirissa-ice-bust"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Fuel train derails at Ragama",
+   "summary": "A fuel train came off the rails at Ragama station overnight, leaving one track in use and causing minor Puttalam-line delays while recovery continued.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Fuel-train-derails-at-Ragama-Puttalam-line-delays-expected/108-356025"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Guinness record for IVF children gathering",
+   "summary": "Over 1,600 children conceived through IVF gathered in Sri Lanka, beating Taiwan's record.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-sets-Guinness-record-with-largest-IVF-children-gathering/108-356046"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Mainly fair weather today",
+   "summary": "The Met Department expects mainly fair conditions across most of the island.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/11/30/mainly-fair-weather-in-most-parts-of-sri-lanka-today/"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Rs. 33m for Ditwah-hit homes in Rambuk-Ella",
+   "summary": "The PM handed housing grants totalling Rs. 33 million to 12 families whose homes were damaged by Cyclone Ditwah.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/11/30/cyclone-ditwah-rs-33-million-granted-for-house-reconstruction-in-rambuk-ella/"
+  },
+  {
+   "section": "International",
+   "headline": "Tsunami warning after M7.4 quake near Alaska",
+   "summary": "A strong earthquake near the Aleutian Islands triggered a tsunami warning.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/international/Tsunami-warning-issued-after-massive-7-4-magnitude-earthquake-strikes-near-Alaska/107-356047"
+  },
+  {
+   "section": "International",
+   "headline": "Sánchez concedes as right wins Spanish election",
+   "summary": "Spain's right-wing bloc won the general election and PM Pedro Sánchez conceded defeat.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/11/30/spanish-pm-sanchez-concedes-defeat-as-right-wing-parties-win-election/"
+  },
+  {
+   "section": "International",
+   "headline": "Two killed in Bangladesh unrest",
+   "summary": "Violence over ousted PM Sheikh Hasina's planned return left two people dead.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/11/30/two-killed-in-bangladesh-violence-amid-ousted-pm-hasinas-return-plans/"
+  }
+ ]
+}

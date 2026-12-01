@@ -1,127 +1,207 @@
 {
- "generatedAt": 1796057024033,
- "generatedAtText": "Mon 30 Nov 2026, 10:13 PM",
+ "generatedAt": 1796107413681,
+ "generatedAtText": "Tue 1 Dec 2026, 12:13 PM",
  "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "Private fuel retailers cut petrol prices",
-   "summary": "Lanka IOC cut Octane 92 by Rs. 10 to Rs. 414 and Octane 95 by Rs. 25 to Rs. 490 from midnight tonight. Sinopec and RM Parks matched the petrol cuts and also lowered super diesel by Rs. 30 to Rs. 570.",
+   "headline": "Over 70 unions stage budget protest",
+   "summary": "More than 70 trade unions took industrial action demanding changes to the 2027 Budget, slowing some hospital, passport and ID services, while university non-academic staff began a two-day strike and teachers planned a protest near Parliament. The government says services ran largely as normal; unions warn of a bigger strike before 15 December.",
    "sources": [
+    "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/11/30/sinopec-rm-parks-reduce-petrol-super-diesel-prices/"
+   "url": "https://www.dailymirror.lk/breaking-news/Over-70-trade-unions-protest-budget-Government-says-services-normal/108-356135"
   },
   {
    "section": "Top stories",
-   "headline": "101 judges transferred from 1 January",
-   "summary": "The Judicial Service Commission's annual reshuffle moves 101 judges islandwide from 1 January 2027. Gampaha Magistrate Kosala Senadheera becomes Colombo Chief Magistrate.",
+   "headline": "Work begins on three expressway projects",
+   "summary": "President Dissanayake launched construction of the 38.5 km Kurunegala–Galewela stretch of the Central Expressway, while work also started on the Ruwanpura Expressway and the Galle Face entrance of the Port Access Elevated Highway. The highway's Colombo Port interchange opened to traffic today.",
    "sources": [
+    "Newswire",
     "Daily Mirror",
+    "Newsfirst"
+   ],
+   "url": "https://www.newswire.lk/2026/12/01/president-inaugurates-construction-of-38-5-km-kurunegala-galewela-section-of-central-expressway/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Namal Rajapaksa remanded again in Krrish case",
+   "summary": "The Colombo Chief Magistrate's Court extended the remand of MP Namal Rajapaksa and former Krrish director Janaki Siriwardena until 15 December. His bail plea in the separate Airbus case goes before a three-judge bench tomorrow.",
+   "sources": [
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/01/krrish-scandal-namal-janaki-remanded-again"
+  },
+  {
+   "section": "Top stories",
+   "headline": "GMOA strike in three provinces tomorrow",
+   "summary": "Government doctors will hold a 24-hour token strike from 8 AM on 2 December in the Northern, North Central and North Western provinces. The GMOA says the government has ignored its five budget-related proposals.",
+   "sources": [
     "Newsfirst",
     "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/101-judges-transferred-under-annual-reshuffle/108-356102"
+   "url": "https://english.newsfirst.lk/2026/12/01/gmoa-to-launch-province-wide-strike-tomorrow"
   },
   {
    "section": "Top stories",
-   "headline": "SC dismisses intelligence officers' petitions in Eknaligoda case",
-   "summary": "A three-judge Supreme Court bench dismissed fundamental rights petitions by six military intelligence officers who challenged their 2015 arrest during the CID probe into journalist Prageeth Eknaligoda's disappearance.",
+   "headline": "Sanjeewa Dharmaratne named Acting IGP",
+   "summary": "Senior DIG Sanjeewa Dharmaratne has been appointed Acting Inspector General of Police.",
    "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/11/30/sc-dismisses-fr-by-six-military-intelligence-officers"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Parliament passes Buddha Sasana Ministry budget head",
-   "summary": "Parliament approved the Buddha Sasana and Religious Affairs Ministry's allocation in the 2027 Budget committee stage by 83 votes to 8, with one abstention.",
-   "sources": [
+    "Newsfirst",
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Parliament-approves-Buddha-Sasana-and-Religious-Affairs-Ministry-budget-head/108-356100"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Shots fired at house in Grandpass",
-   "summary": "Gunmen in a black car fired at a house in Kimbulaela, Grandpass, around 7:15 PM, damaging the roof but injuring no one. Bloemendhal Police are investigating.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/11/30/grandpass-shooting-gunmen-flee-in-black-car/"
+   "url": "https://english.newsfirst.lk/2026/12/01/sanjeewa-dharmaratne-named-acting-inspector-general-of-police"
   },
   {
    "section": "Politics & Government",
-   "headline": "Wimal contempt complaint set for 14 January",
-   "summary": "The Court of Appeal fixed 14 January to take up a contempt-of-court complaint against Wimal Weerawansa over a speech in Anuradhapura, allowing him to be represented by counsel.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/11/30/appeal-court-fixes-january-hearing-in-wimal-contempt-case"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "CSE closes November up 4.8%",
-   "summary": "The ASPI dipped 0.39% on the day to 21,116 on Rs. 2.08 billion turnover, but ended November 4.83% higher.",
+   "headline": "Nearly 75,000 employers defaulted on EPF",
+   "summary": "A deputy labour minister told Parliament that 74,793 private and state institutions have failed to pay EPF contributions since 2015, with billions recovered through notices and court action. He said raising contribution rates is under discussion.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/business/CSE-ends-November-on-a-positive-monthly-note-despite-late-pullback/215-356098"
+   "url": "https://www.dailymirror.lk/breaking-news/Staggering-74-793-private-and-state-institutions-have-defaulted-payment-of-EPF-Deputy-Minister/108-356130"
   },
   {
-   "section": "Local / Crime & Courts",
-   "headline": "Ragama derailment slows Puttalam line",
-   "summary": "A fuel train that derailed near Ragama on Sunday night was proving hard to re-rail, keeping the Puttalam line on a single track with minor delays.",
+   "section": "Politics & Government",
+   "headline": "Electoral reform report due by July 2027",
+   "summary": "The parliamentary committee on electoral systems is set to submit its final report by July 2027.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/01/electoral-systems-committee-to-submit-final-report-by-july-2027"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Sri Lanka urges Indian Ocean maritime cooperation",
+   "summary": "Sri Lanka called for stronger regional cooperation on maritime security in the Indian Ocean.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/11/30/puttalam-line-faces-potential-delays-after-ragama-fuel-train-derailment/"
+   "url": "https://www.newswire.lk/2026/12/01/sri-lanka-calls-for-stronger-maritime-cooperation-in-indian-ocean-region/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Current account slips to US$550m deficit",
+   "summary": "Central Bank data show a cumulative current account deficit of US$550 million for January–October, against a US$1.63 billion surplus a year earlier, driven by higher fuel and vehicle imports. Vehicle import spending fell sharply in October, and reserves stood at US$7.1 billion.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/01/sri-lankas-current-account-deficit-hits-us-550-million-in-first-10-months-of-2026/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Pellawatte Sugar to offer voluntary retirement",
+   "summary": "A minister said the Pellawatte sugar factory will introduce a voluntary retirement scheme for excess staff.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Pellawatte-Sugar-factory-to-introduce-VRS-for-excess-staff-Minister/108-356118"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Water Board update on Colombo pipe burst",
-   "summary": "The Water Board said a 40-year-old main from Maligakanda to the Port burst, and supply is being kept up via alternative lines; no repair timeline was given.",
+   "headline": "AG says IGP ignored orders on illegal firearms",
+   "summary": "In a Court of Appeal case challenging a 2025 circular that issues guns to farmers to protect crops, the AG's office said the IGP had not acted on repeated instructions about unlawfully issued firearms. The court will rule on 9 February whether to issue notices.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/AG-tells-Court-IGP-failed-to-act-on-illegally-issued-firearms/108-356128"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Fire destroys 60 boats and huts in Oluvil",
+   "summary": "An overnight fire near the Oluvil fisheries harbour in Ampara destroyed about 60 boats and fishing huts and damaged a mosque. No one was hurt, and police suspect an electrical fault.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/01/massive-fire-destroys-60-boats-and-fishing-huts-in-oluvil/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Crane derails during Ragama train recovery",
+   "summary": "A crane brought in to re-rail a derailed fuel train at Ragama also came off the tracks.",
    "sources": [
     "Newswire",
     "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/11/30/40-year-old-water-pipeline-bursts-in-colombo-update-from-water-board/"
+   "url": "https://www.newswire.lk/2026/12/01/crane-brought-to-re-rail-fuel-train-also-derails-in-ragama/"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Police: Jaffna water-throwing video is from 2023",
-   "summary": "Police said a viral clip of people throwing water at officers in Jaffna was from a 2023 festival and warned of legal action against those spreading it as new.",
+   "headline": "Dengue cases top 114,500 this year",
+   "summary": "Health officials report 114,500 dengue cases and 83 deaths so far this year, with mosquito larvae density rising in about 140 MOH divisions and a cluster of 80 patients in Thirukkovil.",
    "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/01/114-500-dengue-cases-and-83-deaths-reported-islandwide"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Rain to intensify in four provinces",
+   "summary": "Heavier showers and thundershowers are expected over the next few days in the Northern, North Central, Eastern and Uva provinces, with winds of 30–40 km/h in some areas. The public is warned to watch for lightning.",
+   "sources": [
+    "Newswire",
+    "Newsfirst"
+   ],
+   "url": "https://www.newswire.lk/2026/12/01/rainy-weather-expected-to-intensify-in-4-provinces-from-today/"
+  },
+  {
+   "section": "Sports",
+   "headline": "Rising Stars Asia Cup champions home",
+   "summary": "Sri Lanka A returned home after winning the Emerging Teams Asia Cup for the first time in eight years.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/01/sri-lanka-a-return-home-as-rising-stars-asia-cup-champions-after-eight-year-wait"
+  },
+  {
+   "section": "Sports",
+   "headline": "Rumesh Tharanga ranked eighth in world",
+   "summary": "Sri Lankan javelin thrower Rumesh was ranked eighth in World Athletics' annual standings as Dos Santos and Russell took Athlete of the Year honours.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Dos-Santos-Russell-named-World-Athletes-of-the-Year-Rumesh-ranked-eighth/108-356115"
+  },
+  {
+   "section": "Sports",
+   "headline": "National Games athletics set for 4–6 December",
+   "summary": "The 50th National Games Athletics Championship will be held from 4 to 6 December.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/sports/50th-National-Games-Athletics-Championship-from-December-4-to-6/244-356136"
+  },
+  {
+   "section": "International",
+   "headline": "Australia brings in US$1,000 onshore visa fee",
+   "summary": "Australia introduced a US$1,000 fee for onshore visa applications to curb migration and overstays, a change that affects Sri Lankan students there.",
+   "sources": [
+    "Newsfirst",
+    "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/11/30/water-thrown-at-police-in-jaffna-police-issue-clarification/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "MEPA opens 24-hour marine emergency centre",
-   "summary": "The Marine Environment Protection Authority set up a round-the-clock centre to receive reports of marine pollution incidents and coordinate responses.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/MEPA-establishes-24-hour-centre-to-respond-to-marine-disasters/108-356106"
+   "url": "https://english.newsfirst.lk/2026/12/01/australia-imposes-us-1-000-onshore-visa-fee"
   },
   {
    "section": "International",
-   "headline": "6.8 earthquake hits southern Mexico",
-   "summary": "A magnitude 6.8 quake struck about 30 km southwest of Tonalá in Chiapas state.",
+   "headline": "Houthis strike Saudi gas station",
+   "summary": "Houthi forces attacked a gas station in Saudi Arabia as fighting in Yemen has displaced about 370,000 people.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/international/6-8-magnitude-earthquake-strikes-southern-Mexico/107-356104"
+   "url": "https://www.dailymirror.lk/international/Houthis-attack-Saudi-gas-station-as-fighting-in-Yemen-displaces-370-000/107-356120"
   },
   {
    "section": "International",
-   "headline": "Car stolen in Japan traced to Sri Lanka",
-   "summary": "A Toyota Prius stolen in Ibaraki, Japan, was found in Sri Lanka, according to Japan's car-theft database.",
+   "headline": "'Slopaganda' is Oxford Word of the Year",
+   "summary": "Oxford named 'slopaganda' its Word of the Year for 2026.",
    "sources": [
+    "Newswire",
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/international/Stolen-Japanese-Prius-found-in-Sri-Lanka-after-crossing-Asia/107-356097"
+   "url": "https://www.newswire.lk/2026/12/01/slopaganda-named-oxford-word-of-the-year-2026/"
   }
  ]
 }

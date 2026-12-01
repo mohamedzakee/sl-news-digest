@@ -1,207 +1,204 @@
 {
- "generatedAt": 1796107413681,
- "generatedAtText": "Tue 1 Dec 2026, 12:13 PM",
+ "generatedAt": 1796125425920,
+ "generatedAtText": "Tue 1 Dec 2026, 5:13 PM",
  "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "Over 70 unions stage budget protest",
-   "summary": "More than 70 trade unions took industrial action demanding changes to the 2027 Budget, slowing some hospital, passport and ID services, while university non-academic staff began a two-day strike and teachers planned a protest near Parliament. The government says services ran largely as normal; unions warn of a bigger strike before 15 December.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Over-70-trade-unions-protest-budget-Government-says-services-normal/108-356135"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Work begins on three expressway projects",
-   "summary": "President Dissanayake launched construction of the 38.5 km Kurunegala–Galewela stretch of the Central Expressway, while work also started on the Ruwanpura Expressway and the Galle Face entrance of the Port Access Elevated Highway. The highway's Colombo Port interchange opened to traffic today.",
+   "headline": "Govt to borrow Rs. 3.8 trillion in 2027",
+   "summary": "President Dissanayake said the state expects to borrow about Rs. 3,800 billion next year, with debt service alone taking Rs. 4,850 billion, and that the budget will not be changed under union pressure for salary and pension hikes.",
    "sources": [
     "Newswire",
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/01/govt-expects-to-borrow-rs-3800-billion-in-2027-to-cover-major-expenditure-president/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Colombo inflation climbs to 9.4%",
+   "summary": "Colombo consumer inflation rose to 9.4% in November from 8.3% in October, the highest this year, driven by vegetable prices, fuel and housing costs.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/business-news/Colombo-inflation-hits-9-4/273-356167"
+  },
+  {
+   "section": "Top stories",
+   "headline": "US$291m power plant for Kerawalapitiya",
+   "summary": "The BOI has certified a deal for a 350 MW combined-cycle plant by Sahasdhanavi Limited, due within 42 months and expected to create about 1,100 jobs; it will start on diesel before moving to LNG.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/01/us-291-million-power-plant-to-create-over-1100-jobs-in-sri-lanka/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "82% of dental supplies out of stock",
+   "summary": "The Government Dental Surgeons' Association says most dental stock items are unavailable in state hospitals, halting services such as tooth-coloured fillings and braces.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/01/82-of-dental-supplies-out-of-stock-in-hospitals-govt-dental-surgeons-warn/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Expressway completion dates announced",
+   "summary": "The President said Central Expressway sections will be finished between 2027 and 2029, with the Kandy route due by 2029 and Rs. 110 billion allocated for the projects next year.",
+   "sources": [
+    "Newsfirst",
     "Daily Mirror",
-    "Newsfirst"
-   ],
-   "url": "https://www.newswire.lk/2026/12/01/president-inaugurates-construction-of-38-5-km-kurunegala-galewela-section-of-central-expressway/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Namal Rajapaksa remanded again in Krrish case",
-   "summary": "The Colombo Chief Magistrate's Court extended the remand of MP Namal Rajapaksa and former Krrish director Janaki Siriwardena until 15 December. His bail plea in the separate Airbus case goes before a three-judge bench tomorrow.",
-   "sources": [
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/01/krrish-scandal-namal-janaki-remanded-again"
-  },
-  {
-   "section": "Top stories",
-   "headline": "GMOA strike in three provinces tomorrow",
-   "summary": "Government doctors will hold a 24-hour token strike from 8 AM on 2 December in the Northern, North Central and North Western provinces. The GMOA says the government has ignored its five budget-related proposals.",
-   "sources": [
-    "Newsfirst",
     "Newswire"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/01/gmoa-to-launch-province-wide-strike-tomorrow"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Sanjeewa Dharmaratne named Acting IGP",
-   "summary": "Senior DIG Sanjeewa Dharmaratne has been appointed Acting Inspector General of Police.",
-   "sources": [
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/01/sanjeewa-dharmaratne-named-acting-inspector-general-of-police"
+   "url": "https://english.newsfirst.lk/2026/12/01/akd-reveals-expressway-completion-dates-kandy-route-by-2029-major-projects-by-2030"
   },
   {
    "section": "Politics & Government",
-   "headline": "Nearly 75,000 employers defaulted on EPF",
-   "summary": "A deputy labour minister told Parliament that 74,793 private and state institutions have failed to pay EPF contributions since 2015, with billions recovered through notices and court action. He said raising contribution rates is under discussion.",
+   "headline": "Contractor bills to be paid within 45 days",
+   "summary": "The President said the Treasury will settle certified bills from contractors within 45 days.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Staggering-74-793-private-and-state-institutions-have-defaulted-payment-of-EPF-Deputy-Minister/108-356130"
+   "url": "https://www.dailymirror.lk/breaking-news/Treasury-to-settle-certified-contractor-bills-within-45-days-President/108-356172"
   },
   {
    "section": "Politics & Government",
-   "headline": "Electoral reform report due by July 2027",
-   "summary": "The parliamentary committee on electoral systems is set to submit its final report by July 2027.",
+   "headline": "MP seeks action over anti-Tamil post",
+   "summary": "MP V. Radhakrishnan asked the government in Parliament to act against a three-wheeler driver whose social media post allegedly insulted the Tamil community.",
    "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Take-action-against-three-wheeler-driver-who-insulted-Tamil-community-MP/108-356183"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Allowance for disabled university students",
+   "summary": "A Rs. 5,000 monthly allowance has been approved for university students with disabilities, while free bus travel will be offered to persons with disabilities on 3 December.",
+   "sources": [
+    "Newswire",
     "Newsfirst"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/01/electoral-systems-committee-to-submit-final-report-by-july-2027"
+   "url": "https://www.newswire.lk/2026/12/01/rs-5000-monthly-allowance-approved-for-disabled-university-students/"
   },
   {
    "section": "Politics & Government",
-   "headline": "Sri Lanka urges Indian Ocean maritime cooperation",
-   "summary": "Sri Lanka called for stronger regional cooperation on maritime security in the Indian Ocean.",
+   "headline": "Gonamariya wetland gets protected status",
+   "summary": "The Gonamariya wetland has been declared Sri Lanka's 14th environmental protection area.",
    "sources": [
-    "Newswire"
+    "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/01/sri-lanka-calls-for-stronger-maritime-cooperation-in-indian-ocean-region/"
+   "url": "https://www.dailymirror.lk/breaking-news/Gonamariya-wetland-declared-Sri-Lankas-14th-environmental-protection-area/108-356170"
   },
   {
    "section": "Economy & Business",
-   "headline": "Current account slips to US$550m deficit",
-   "summary": "Central Bank data show a cumulative current account deficit of US$550 million for January–October, against a US$1.63 billion surplus a year earlier, driven by higher fuel and vehicle imports. Vehicle import spending fell sharply in October, and reserves stood at US$7.1 billion.",
+   "headline": "Rs. 4.87bn rehab for old Kelani rail bridge",
+   "summary": "Cabinet approved awarding Access Engineering the contract to rehabilitate the old Kelani railway bridge on the Main Line, the lowest of four compliant bids.",
    "sources": [
-    "Newswire"
+    "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/01/sri-lankas-current-account-deficit-hits-us-550-million-in-first-10-months-of-2026/"
+   "url": "https://www.dailymirror.lk/breaking-news/Old-Kelani-Railway-bridge-to-undergo-Rs-4-87Bn-rehabilitation/108-356186"
   },
   {
    "section": "Economy & Business",
-   "headline": "Pellawatte Sugar to offer voluntary retirement",
-   "summary": "A minister said the Pellawatte sugar factory will introduce a voluntary retirement scheme for excess staff.",
+   "headline": "Port–Ingurukade toll rates announced",
+   "summary": "Toll charges have been set for the Colombo Port–Ingurukade elevated highway section.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Pellawatte-Sugar-factory-to-introduce-VRS-for-excess-staff-Minister/108-356118"
+   "url": "https://www.dailymirror.lk/breaking-news/Colombo-PortIngurukade-toll-charges-announced/108-356176"
   },
   {
-   "section": "Local / Crime & Courts",
-   "headline": "AG says IGP ignored orders on illegal firearms",
-   "summary": "In a Court of Appeal case challenging a 2025 circular that issues guns to farmers to protect crops, the AG's office said the IGP had not acted on repeated instructions about unlawfully issued firearms. The court will rule on 9 February whether to issue notices.",
+   "section": "Economy & Business",
+   "headline": "WindForce plans Rs. 5.5bn rights issue",
+   "summary": "The renewable energy firm will raise funds through a rights issue to finance a 150 MW expansion.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/AG-tells-Court-IGP-failed-to-act-on-illegally-issued-firearms/108-356128"
+   "url": "https://www.dailymirror.lk/business-news/WindForce-plans-Rs-5-5bn-rights-issue-to-fund-150-MW-expansion/273-356163"
   },
   {
-   "section": "Local / Crime & Courts",
-   "headline": "Fire destroys 60 boats and huts in Oluvil",
-   "summary": "An overnight fire near the Oluvil fisheries harbour in Ampara destroyed about 60 boats and fishing huts and damaged a mosque. No one was hurt, and police suspect an electrical fault.",
+   "section": "Economy & Business",
+   "headline": "Vehicle imports drop sharply in October",
+   "summary": "Vehicle imports fell steeply in October after months of strong demand.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/01/massive-fire-destroys-60-boats-and-fishing-huts-in-oluvil/"
+   "url": "https://www.newswire.lk/2026/12/01/from-boom-to-slowdown-sri-lankanvehicle-imports-take-a-sharp-dive-in-october/"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Crane derails during Ragama train recovery",
-   "summary": "A crane brought in to re-rail a derailed fuel train at Ragama also came off the tracks.",
+   "headline": "Diana Gamage admits two more visa charges",
+   "summary": "The former State Minister pleaded guilty to two further counts of overstaying without a visa; sentencing is set for 14 January and trial on the remaining charges resumes 15 December.",
    "sources": [
-    "Newswire",
-    "Daily Mirror"
+    "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/01/crane-brought-to-re-rail-fuel-train-also-derails-in-ragama/"
+   "url": "https://www.newswire.lk/2026/12/01/diana-gamage-pleads-guilty-to-two-more-visa-related-charges/"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Dengue cases top 114,500 this year",
-   "summary": "Health officials report 114,500 dengue cases and 83 deaths so far this year, with mosquito larvae density rising in about 140 MOH divisions and a cluster of 80 patients in Thirukkovil.",
+   "headline": "Rs. 117m drug haul at Jaffna airport",
+   "summary": "Customs arrested a 24-year-old Indonesian arriving from Thailand via Chennai with 11.7 kg of drugs.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/01/indonesians-attempt-to-smuggle-drugs-worth-rs-117-mn-via-jaffna-foiled/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Getaway car found after Bloemendhal shooting",
+   "summary": "Police found a car believed used in last night's Bloemendhal shooting abandoned in Wattala; no one was hurt and no arrests have been reported.",
    "sources": [
     "Newsfirst"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/01/114-500-dengue-cases-and-83-deaths-reported-islandwide"
+   "url": "https://english.newsfirst.lk/2026/12/01/bloemendhal-shooting-suspected-getaway-car-discovered"
   },
   {
-   "section": "Weather & Disasters",
-   "headline": "Rain to intensify in four provinces",
-   "summary": "Heavier showers and thundershowers are expected over the next few days in the Northern, North Central, Eastern and Uva provinces, with winds of 30–40 km/h in some areas. The public is warned to watch for lightning.",
+   "section": "Local / Crime & Courts",
+   "headline": "Calls for reform after teacher cuts pupil's hair",
+   "summary": "A child rights activist urged a legal ban on corporal punishment after a teacher allegedly cut a Grade 2 girl's hair.",
    "sources": [
-    "Newswire",
-    "Newsfirst"
-   ],
-   "url": "https://www.newswire.lk/2026/12/01/rainy-weather-expected-to-intensify-in-4-provinces-from-today/"
-  },
-  {
-   "section": "Sports",
-   "headline": "Rising Stars Asia Cup champions home",
-   "summary": "Sri Lanka A returned home after winning the Emerging Teams Asia Cup for the first time in eight years.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/01/sri-lanka-a-return-home-as-rising-stars-asia-cup-champions-after-eight-year-wait"
-  },
-  {
-   "section": "Sports",
-   "headline": "Sri Lanka's Rumesh ranked eighth in world",
-   "summary": "Sri Lankan javelin thrower Rumesh was ranked eighth in World Athletics' annual standings as Dos Santos and Russell took Athlete of the Year honours.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Dos-Santos-Russell-named-World-Athletes-of-the-Year-Rumesh-ranked-eighth/108-356115"
-  },
-  {
-   "section": "Sports",
-   "headline": "National Games athletics set for 4–6 December",
-   "summary": "The 50th National Games Athletics Championship will be held from 4 to 6 December.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/sports/50th-National-Games-Athletics-Championship-from-December-4-to-6/244-356136"
-  },
-  {
-   "section": "International",
-   "headline": "Australia brings in US$1,000 onshore visa fee",
-   "summary": "Australia introduced a US$1,000 fee for onshore visa applications to curb migration and overstays, a change that affects Sri Lankan students there.",
-   "sources": [
-    "Newsfirst",
     "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/01/australia-imposes-us-1-000-onshore-visa-fee"
+   "url": "https://www.dailymirror.lk/breaking-news/Teacher-cuts-Grade-2-girls-hair-Child-Rights-activist-demands-ban-on-corporal-punishment/108-356185"
   },
   {
    "section": "International",
-   "headline": "Houthis strike Saudi gas station",
-   "summary": "Houthi forces attacked a gas station in Saudi Arabia as fighting in Yemen has displaced about 370,000 people.",
+   "headline": "Kim Jong-un arrives in Beijing",
+   "summary": "North Korea's leader reached China by train for his first state visit and talks with Xi Jinping.",
    "sources": [
+    "Newsfirst",
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/international/Houthis-attack-Saudi-gas-station-as-fighting-in-Yemen-displaces-370-000/107-356120"
+   "url": "https://english.newsfirst.lk/2026/12/01/kim-jong-un-s-train-reaches-beijing-for-his-first-state-visit-to-china"
   },
   {
    "section": "International",
-   "headline": "'Slopaganda' is Oxford Word of the Year",
-   "summary": "Oxford named 'slopaganda' its Word of the Year for 2026.",
+   "headline": "Pakistan asks Netflix to block Indian content",
+   "summary": "Pakistan made the request in response to curbs on Pakistani shows in India.",
    "sources": [
-    "Newswire",
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/international/Pakistan-asks-Netflix-to-block-Indian-content-in-tit-for-tat-move/107-356180"
+  },
+  {
+   "section": "International",
+   "headline": "India's industrial output jumps 13.2%",
+   "summary": "India's industrial production grew 13.2% in October, the highest in the current series.",
+   "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/01/slopaganda-named-oxford-word-of-the-year-2026/"
+   "url": "https://www.dailymirror.lk/international/Indias-industrial-output-hits-a-series-high-of-13-2-percent-in-October/107-356177"
+  },
+  {
+   "section": "International",
+   "headline": "US warns on doing business in China",
+   "summary": "Washington issued a rare advisory on the risks companies face operating in China.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/international/US-issues-rare-warning-over-risks-of-doing-business-in-China/107-356157"
   }
  ]
 }

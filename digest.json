@@ -1,140 +1,190 @@
 {
- "generatedAt": 1796143425952,
- "generatedAtText": "Tue 1 Dec 2026, 10:13 PM",
- "status": "Couldn't read: Daily News",
+ "generatedAt": 1796193860049,
+ "generatedAtText": "Wed 2 Dec 2026, 12:14 PM",
+ "status": "Couldn't read: Daily News (blocked)",
  "items": [
   {
    "section": "Top stories",
-   "headline": "GMOA token strike from Dec 2",
-   "summary": "Government doctors plan a token strike from tomorrow in the Northern, North Central and North Western provinces over unpaid allowances. The Cabinet spokesman rejected their demands for vehicle permits and offered half of the Rs. 50,000 allowance in two instalments.",
+   "headline": "IMF Board weighs Sri Lanka's seventh review",
+   "summary": "The IMF Executive Board meets today on the seventh review of the US$2.9bn bailout; approval would release about US$345m, taking total disbursements to US$2.7bn.",
+   "sources": [
+    "Newswire",
+    "Newsfirst"
+   ],
+   "url": "https://www.newswire.lk/2026/12/02/imf-executive-board-to-consider-sri-lankas-seventh-review-today/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "GMOA strike hits three provinces; govt rejects five demands",
+   "summary": "Government doctors began a one-day token strike in the Northern, North-Central and North-Western provinces, leaving patients stranded. The Health Minister said the government cannot grant five demands, including vehicle permits and a 75% tax cut, but remains open to talks.",
+   "sources": [
+    "Newswire",
+    "Newsfirst"
+   ],
+   "url": "https://www.newswire.lk/2026/12/02/govt-cannot-meet-five-gmoa-demands-at-this-time-health-minister/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "SriLankan cabin crew set Dec 7 deadline",
+   "summary": "The flight attendants' union has threatened industrial action if management does not restore allowances, layovers and other benefits by 7 December, raising the risk of holiday-season disruption.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/SriLankan-Airlines-cabin-crew-issue-ultimatum-threaten-to-strike/108-356210"
+  },
+  {
+   "section": "Top stories",
+   "headline": "O/L tuition ban starts tonight",
+   "summary": "Tuition classes, seminars and workshops for this year's O/L exam are banned from midnight until the exam ends; the exam runs 8–17 December at 3,519 centres.",
    "sources": [
     "Newsfirst"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/01/government-rejects-doctors%e2%80%99-vehicle-permit-demand-as-gmoa-prepares-strike"
+   "url": "https://english.newsfirst.lk/2026/12/02/o-l-tuition-ban-takes-effect-from-midnight-tonight"
   },
   {
    "section": "Top stories",
-   "headline": "Teachers, university staff protest near Parliament",
-   "summary": "Teachers' and principals' unions protested at Polduwa Junction over pay and allowances, and university non-academic staff marched from Rajagiriya for a separate protest. Earlier, the President said the budget would not be changed under pressure.",
+   "headline": "Heavy rain alert for 15 districts",
+   "summary": "The Met Department issued a yellow advisory for rainfall of around 100 mm in parts of the Northern, North-Central and Eastern provinces, valid until 10 AM tomorrow.",
    "sources": [
-    "Newsfirst",
     "Newswire"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/01/teachers-university-workers-protest-near-parliament-over-pay-and-allowance-cuts"
+   "url": "https://www.newswire.lk/2026/12/02/heavy-rainfall-of-around-100-mm-expected-in-three-provinces/"
   },
   {
-   "section": "Top stories",
-   "headline": "Kodagoda named Acting Chief Justice",
-   "summary": "Supreme Court Justice Yasantha Kodagoda will serve as Acting Chief Justice from 1 to 14 December while Chief Justice Preethi Padman Surasena is overseas.",
+   "section": "Politics & Government",
+   "headline": "Mahinda Rajapaksa marks 81st birthday",
+   "summary": "At a religious ceremony in Bellanwila marking his birthday and the SLPP's 10th anniversary, the former President said disparaging the war victory insults the nation and predicted new leaders like him will emerge.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/02/i-may-be-old-but-more-mahindas-will-emerge-in-the-future-mahinda-rajapaksa/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Ranil: BRICS+ and G20 reshaping globalisation",
+   "summary": "Speaking at a China-focused conference in Colombo, the former President said the groupings are shifting economic influence toward the Global South and rejected Western claims of Chinese overcapacity.",
    "sources": [
     "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Yasantha-Kodagoda-appointed-as-Acting-Chief-Justice/108-356199"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Police seek INTERPOL help on 41 fugitives",
-   "summary": "At the INTERPOL General Assembly in France, Sri Lanka's police chief is asking foreign agencies to find and return about 41 wanted Sri Lankans living abroad, with eight bilateral meetings planned.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/01/igp-at-interpol-assembly-seeks-help-to-bring-back-41-fugitives/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "708 new HIV cases this year",
-   "summary": "Sri Lanka recorded 708 new HIV infections up to September, 88 of them among 15–24-year-olds. Experts estimate about 3,000 people may be living with the virus without knowing it.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/01/sri-lanka-records-708-hiv-cases-this-year-as-infections-rise-among-young-people"
+   "url": "https://www.dailymirror.lk/breaking-news/BRICS-and-G20-reshaping-globalisation-Ranil/108-356222"
   },
   {
    "section": "Politics & Government",
-   "headline": "Rs. 3.6bn pumping station for Kolonnawa floods",
-   "summary": "The Cabinet approved a rainwater pumping project at Kalu Palama to ease frequent flooding in the Kolonnawa area of Colombo District.",
+   "headline": "CID complaint over SJB activist's video",
+   "summary": "A complaint has been lodged with the CID against an SJB activist over an old video recorded in Jaffna.",
    "sources": [
-    "Newswire",
-    "Daily Mirror"
+    "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/01/kalupalama-sluice-pump-project-approved-to-ease-kolonnawa-flooding/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Digital centre planned at Lotus Tower",
-   "summary": "A Rs. 650 million digital economy experience centre is to be set up at the Lotus Tower in Colombo.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/01/rs-650-million-digital-experience-centre-to-be-established-at-lotus-tower/"
+   "url": "https://www.newswire.lk/2026/12/02/cid-complaint-filed-against-sjb-activist-over-old-jaffna-video/"
   },
   {
    "section": "Economy & Business",
-   "headline": "Rice levy removed, sugar levy raised",
-   "summary": "The Cabinet will send Parliament rules removing the Rs. 65/kg levy on some rice imports and cutting levies on dried chillies and some fish imports, while raising the levy on sugar.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Government-to-remove-rice-import-levy-and-increase-sugar-levy/108-356187"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "W. M. Mendis directors probed over bribe",
-   "summary": "CIABOC is investigating three company directors over an alleged Rs. 21 million bribe paid to an Excise official in 2015–16 to cut a tax bill. The former official was remanded until 15 December.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/W-M-Mendis-directors-under-investigation-over-Rs-21Mn-bribe-to-Excise-official/108-356189"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "63 electrocution deaths this year",
-   "summary": "Sixty-three people died from electrocution in Sri Lanka in the first ten months of 2026.",
+   "headline": "25 'Mega Co-op City' complexes planned",
+   "summary": "The Trade Minister announced cooperative complexes with supermarkets, cinemas and fuel stations; the first, in Mahara, is estimated at Rs. 300m with construction due in 2027.",
    "sources": [
     "Newswire",
     "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/01/63-die-from-electrocution-in-sri-lanka-in-first-10-months-of-2026/"
+   "url": "https://www.newswire.lk/2026/12/02/supermarkets-to-cinemas-govt-plans-25-mega-co-op-city-complexes/"
   },
   {
-   "section": "Local / Crime & Courts",
-   "headline": "Heart transplant for 14-year-old",
-   "summary": "Colombo National Hospital performed its first heart transplant since 2017 on a 14-year-old patient, using the heart of a 19-year-old accident victim. The child is recovering well.",
+   "section": "Economy & Business",
+   "headline": "Excise Department beats 2026 revenue target",
+   "summary": "The department collected Rs. 253.7bn by 30 November against a Rs. 245bn target, a first for the institution.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/02/excise-department-makes-history-exceeds-2026-revenue-target"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Rupee steady against the dollar",
+   "summary": "The rupee held broadly unchanged against the US dollar in this morning's rates.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/01/sri-lanka-marks-third-heart-transplant-after-nine-year-gap/"
+   "url": "https://www.newswire.lk/2026/12/02/dollar-rate-today-sri-lankan-rupee-steady-against-us-dollar-3/"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Gnanasara robe petitions set for February",
-   "summary": "Petitions challenging the removal of Gnanasara Thera's robes are scheduled to be heard in February.",
+   "headline": "Over 3,000 undiagnosed HIV cases estimated",
+   "summary": "Health officials said more than 3,000 people in Sri Lanka are believed to be living with HIV without knowing it, on World AIDS Day follow-up.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Over-3-000-HIV-cases-remain-undiagnosed-in-Sri-Lanka/108-356209"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Negombo teacher arrested over cutting pupil's hair",
+   "summary": "A teacher was arrested after allegedly cutting the hair of a Grade 2 schoolgirl.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/01/petitions-challenging-removal-of-gnanasara-theras-robes-scheduled-for-february/"
+   "url": "https://www.newswire.lk/2026/12/02/teacher-arrested-over-cutting-of-grade-2-schoolgirls-hair-in-negombo/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Vehicle fraud arrests",
+   "summary": "Police seized a fraudulently registered BMW in Kohuwala and arrested a woman over an illegally assembled jeep.",
+   "sources": [
+    "Newsfirst",
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/02/police-seize-fraudulently-registered-bmw-in-kohuwala-raid"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Unidentified body in Kandy Lake; student death probed",
+   "summary": "Police are investigating an unidentified body found in Kandy Lake, and separately the unexplained death of a university student.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/02/mystery-surrounds-unidentified-body-found-in-kandy-lake/"
   },
   {
    "section": "International",
-   "headline": "Xi pledges support to Kim in Beijing",
-   "summary": "At talks with Kim Jong-un, Chinese President Xi Jinping promised continued backing for North Korea and called for closer trade and border cooperation.",
+   "headline": "Warren Buffett dies at 96",
+   "summary": "The US investor who led Berkshire Hathaway for decades has died.",
    "sources": [
+    "Newswire",
+    "Newsfirst",
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/China-North-Korea-share-common-destiny-Xi-says-in-meeting-with-Kim/108-356200"
+   "url": "https://english.newsfirst.lk/2026/12/02/legendary-investor-warren-buffett-dies-at-96"
   },
   {
    "section": "International",
-   "headline": "UN: Israel may have committed war crimes in Lebanon",
-   "summary": "A UN human rights report found grounds to believe Israel committed war crimes in Lebanon between March and June 2026, and that Hezbollah did so in northern Israel. Israel rejected the findings.",
+   "headline": "Sir Michael Caine dies at 93",
+   "summary": "The Oscar-winning British actor has died.",
+   "sources": [
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/02/british-icon-of-cinema-sir-michael-caine-dies-aged-93"
+  },
+  {
+   "section": "International",
+   "headline": "Over 220 migrants die off Mauritania",
+   "summary": "More than 220 migrants died after their boat capsized off the Mauritanian coast, an official said.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/international/Israel-might-have-committed-war-crimes-in-Lebanon-UN/107-356194"
+   "url": "https://www.dailymirror.lk/breaking-news/More-than-220-migrants-die-after-boat-capsizes-off-Mauritania-official-says/108-356204"
+  },
+  {
+   "section": "International",
+   "headline": "Pentagon says China tested space weapon",
+   "summary": "The Pentagon said China has tested a new space-based weapon.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/international/China-tested-a-new-space-based-weapon-Pentagon-says/107-356219"
   }
  ]
 }

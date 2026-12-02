@@ -1,190 +1,152 @@
 {
- "generatedAt": 1796193860049,
- "generatedAtText": "Wed 2 Dec 2026, 12:14 PM",
- "status": "Couldn't read: Daily News (blocked)",
+ "generatedAt": 1796211833217,
+ "generatedAtText": "Wed 2 Dec 2026, 5:13 PM",
+ "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "IMF Board weighs Sri Lanka's seventh review",
-   "summary": "The IMF Executive Board meets today on the seventh review of the US$2.9bn bailout; approval would release about US$345m, taking total disbursements to US$2.7bn.",
-   "sources": [
-    "Newswire",
-    "Newsfirst"
-   ],
-   "url": "https://www.newswire.lk/2026/12/02/imf-executive-board-to-consider-sri-lankas-seventh-review-today/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "GMOA strike hits three provinces; govt rejects five demands",
-   "summary": "Government doctors began a one-day token strike in the Northern, North-Central and North-Western provinces, leaving patients stranded. The Health Minister said the government cannot grant five demands, including vehicle permits and a 75% tax cut, but remains open to talks.",
-   "sources": [
-    "Newswire",
-    "Newsfirst"
-   ],
-   "url": "https://www.newswire.lk/2026/12/02/govt-cannot-meet-five-gmoa-demands-at-this-time-health-minister/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "SriLankan cabin crew set Dec 7 deadline",
-   "summary": "The flight attendants' union has threatened industrial action if management does not restore allowances, layovers and other benefits by 7 December, raising the risk of holiday-season disruption.",
+   "headline": "Namal Rajapaksa remanded till Dec 10",
+   "summary": "The Colombo Permanent High Court Trial-at-Bar extended Namal Rajapaksa's remand in the Airbus deal case to December 10, when the defence will raise jurisdiction and other preliminary objections.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/SriLankan-Airlines-cabin-crew-issue-ultimatum-threaten-to-strike/108-356210"
+   "url": "https://www.dailymirror.lk/breaking-news/Namal-Rajapaksa-further-remanded/108-356284"
   },
   {
    "section": "Top stories",
-   "headline": "O/L tuition ban starts tonight",
-   "summary": "Tuition classes, seminars and workshops for this year's O/L exam are banned from midnight until the exam ends; the exam runs 8–17 December at 3,519 centres.",
+   "headline": "Govt won't release failed dried chillies",
+   "summary": "Trade Minister Wasantha Samarasinghe said about 100 containers of dried chillies held at Colombo Port for failing moisture or aflatoxin standards will not be released despite a shortage; importers may re-dry and retest stock under Customs supervision. Health officials say 126 containers have been rejected so far.",
    "sources": [
+    "Daily Mirror",
+    "Newswire",
     "Newsfirst"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/02/o-l-tuition-ban-takes-effect-from-midnight-tonight"
+   "url": "https://www.dailymirror.lk/breaking-news/Government-refuses-to-release-cancer-linked-chillies-100-containers-held-at-port/108-356285"
   },
   {
    "section": "Top stories",
-   "headline": "Heavy rain alert for 15 districts",
-   "summary": "The Met Department issued a yellow advisory for rainfall of around 100 mm in parts of the Northern, North-Central and Eastern provinces, valid until 10 AM tomorrow.",
+   "headline": "158,000 public sector vacancies to be filled",
+   "summary": "Minister Wasantha Samarasinghe said the government plans to recruit about 158,000 public servants, the first large-scale hiring since recruitment was frozen in 2018, while urging greater efficiency from staff.",
    "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Government-to-fill-158-000-public-sector-vacancies/108-356273"
+  },
+  {
+   "section": "Top stories",
+   "headline": "'Choka Malli' sold assets before fleeing, SC told",
+   "summary": "Counsel for the aggrieved party told the Supreme Court that former minister Premalal Jayasekara sold his properties before leaving the country; the bench will view video of the 2015 rally shooting and resumes the appeal on January 19.",
+   "sources": [
+    "Newsfirst",
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/02/heavy-rainfall-of-around-100-mm-expected-in-three-provinces/"
+   "url": "https://english.newsfirst.lk/2026/12/02/choka-malli-sold-all-his-assets-before-leaving-the-country"
   },
   {
-   "section": "Politics & Government",
-   "headline": "Mahinda Rajapaksa marks 81st birthday",
-   "summary": "At a religious ceremony in Bellanwila marking his birthday and the SLPP's 10th anniversary, the former President said disparaging the war victory insults the nation and predicted new leaders like him will emerge.",
+   "section": "Top stories",
+   "headline": "Heavy rain and thunderstorms over next 36 hours",
+   "summary": "The Met Department says parts of the Northern, North-Central and Eastern provinces may get over 100mm of rain, with thundershowers elsewhere after 1 PM; heavy rain was already reported on the western slopes of the central hills.",
    "sources": [
-    "Newswire",
-    "Daily Mirror"
+    "Newsfirst",
+    "Daily Mirror",
+    "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/02/i-may-be-old-but-more-mahindas-will-emerge-in-the-future-mahinda-rajapaksa/"
+   "url": "https://english.newsfirst.lk/2026/12/02/thunderstorms-and-heavy-rain-to-hit-sri-lanka-over-the-next-36-hours"
   },
   {
    "section": "Politics & Government",
-   "headline": "Ranil: BRICS+ and G20 reshaping globalisation",
-   "summary": "Speaking at a China-focused conference in Colombo, the former President said the groupings are shifting economic influence toward the Global South and rejected Western claims of Chinese overcapacity.",
+   "headline": "Kapila Perera named ambassador to China",
+   "summary": "Prof. Kapila Perera, who quit as Transport Ministry Secretary in May after an adverse Supreme Court rights ruling, has been approved as Sri Lanka's new envoy to Beijing.",
    "sources": [
     "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/BRICS-and-G20-reshaping-globalisation-Ranil/108-356222"
+   "url": "https://www.newswire.lk/2026/12/02/months-after-resignation-kapila-perera-gets-key-diplomatic-posting-in-china/"
   },
   {
    "section": "Politics & Government",
-   "headline": "CID complaint over SJB activist's video",
-   "summary": "A complaint has been lodged with the CID against an SJB activist over an old video recorded in Jaffna.",
+   "headline": "Parent awareness week on education reforms",
+   "summary": "A nationwide week to brief parents on the new education reforms has begun.",
    "sources": [
+    "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/02/cid-complaint-filed-against-sjb-activist-over-old-jaffna-video/"
+   "url": "https://www.dailymirror.lk/breaking-news/Parent-awareness-week-on-new-education-reforms-begins/108-356282"
   },
   {
    "section": "Economy & Business",
-   "headline": "25 'Mega Co-op City' complexes planned",
-   "summary": "The Trade Minister announced cooperative complexes with supermarkets, cinemas and fuel stations; the first, in Mahara, is estimated at Rs. 300m with construction due in 2027.",
+   "headline": "Current account deficit narrows in October",
+   "summary": "The October current account gap shrank to US$130 million as exports rose 13%, though the January–October balance is a US$550 million deficit against a surplus a year earlier, driven largely by fuel imports.",
    "sources": [
-    "Newswire",
     "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/02/supermarkets-to-cinemas-govt-plans-25-mega-co-op-city-complexes/"
+   "url": "https://www.dailymirror.lk/business/Sri-Lankas-current-account-gap-narrows-in-October/215-356261"
   },
   {
    "section": "Economy & Business",
-   "headline": "Excise Department beats 2026 revenue target",
-   "summary": "The department collected Rs. 253.7bn by 30 November against a Rs. 245bn target, a first for the institution.",
+   "headline": "Little room for public pay hikes, says Advocata",
+   "summary": "Advocata CEO Dhananath Fernando argued that debt service, subsidies and wages leave scant fiscal space, and that any salary revision should come with cuts to non-essential posts.",
    "sources": [
     "Newsfirst"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/02/excise-department-makes-history-exceeds-2026-revenue-target"
+   "url": "https://english.newsfirst.lk/2026/12/02/limited-fiscal-space-leaves-little-room-for-public-sector-salary-increases-says-advocata-ceo"
   },
   {
-   "section": "Economy & Business",
-   "headline": "Rupee steady against the dollar",
-   "summary": "The rupee held broadly unchanged against the US dollar in this morning's rates.",
+   "section": "Local / Crime & Courts",
+   "headline": "Yoshitha case fixed for December 11",
+   "summary": "At a pre-trial conference in the Rs. 59 million money laundering case against Yoshitha Rajapaksa, the prosecution handed over documents and the defence sought time to study them.",
+   "sources": [
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/02/yoshitha-back-in-court-over-rs-59-million-deposits"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Gem businessman found dead in Belihuloya",
+   "summary": "A 52-year-old gem trader from Pelmadulla was found dead in a hotel room; a post-mortem will determine the cause.",
+   "sources": [
+    "Newsfirst",
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/02/gem-businessman-found-dead-in-belihuloya-hotel-room"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Stationery allowance deadline extended",
+   "summary": "The Education Ministry extended the deadline to enter beneficiary details for the 2027 school stationery allowance to December 25, with verification due by December 26.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Deadline-extended-for-2027-school-stationery-allowance-applications/108-356287"
+  },
+  {
+   "section": "Sports",
+   "headline": "Rs. 312m school cricket kit programme",
+   "summary": "Sri Lanka Cricket and the schools cricket association began distributing 1,237 equipment kits nationwide, starting with 115 Colombo District schools.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/02/dollar-rate-today-sri-lankan-rupee-steady-against-us-dollar-3/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Over 3,000 undiagnosed HIV cases estimated",
-   "summary": "Health officials said more than 3,000 people in Sri Lanka are believed to be living with HIV without knowing it, on World AIDS Day follow-up.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Over-3-000-HIV-cases-remain-undiagnosed-in-Sri-Lanka/108-356209"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Negombo teacher arrested over cutting pupil's hair",
-   "summary": "A teacher was arrested after allegedly cutting the hair of a Grade 2 schoolgirl.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/02/teacher-arrested-over-cutting-of-grade-2-schoolgirls-hair-in-negombo/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Vehicle fraud arrests",
-   "summary": "Police seized a fraudulently registered BMW in Kohuwala and arrested a woman over an illegally assembled jeep.",
-   "sources": [
-    "Newsfirst",
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/02/police-seize-fraudulently-registered-bmw-in-kohuwala-raid"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Unidentified body in Kandy Lake; student death probed",
-   "summary": "Police are investigating an unidentified body found in Kandy Lake, and separately the unexplained death of a university student.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/02/mystery-surrounds-unidentified-body-found-in-kandy-lake/"
+   "url": "https://www.newswire.lk/2026/12/02/slc-launches-rs-312-million-initiative-to-boost-school-cricket/"
   },
   {
    "section": "International",
-   "headline": "Warren Buffett dies at 96",
-   "summary": "The US investor who led Berkshire Hathaway for decades has died.",
+   "headline": "Lithuania to bolster Kaliningrad border",
+   "summary": "Lithuania plans to reinforce troops along its border with Russia's Kaliningrad region, citing a risk of provocations.",
    "sources": [
-    "Newswire",
-    "Newsfirst",
     "Daily Mirror"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/02/legendary-investor-warren-buffett-dies-at-96"
+   "url": "https://www.dailymirror.lk/international/Lithuania-to-reinforce-troops-along-Russias-Kaliningrad-border-amid-threat-of-provocations/107-356283"
   },
   {
    "section": "International",
-   "headline": "Sir Michael Caine dies at 93",
-   "summary": "The Oscar-winning British actor has died.",
-   "sources": [
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/02/british-icon-of-cinema-sir-michael-caine-dies-aged-93"
-  },
-  {
-   "section": "International",
-   "headline": "Over 220 migrants die off Mauritania",
-   "summary": "More than 220 migrants died after their boat capsized off the Mauritanian coast, an official said.",
+   "headline": "Ford to end car production in Germany",
+   "summary": "Ford will stop making cars in Germany after almost a century there.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/More-than-220-migrants-die-after-boat-capsizes-off-Mauritania-official-says/108-356204"
-  },
-  {
-   "section": "International",
-   "headline": "Pentagon says China tested space weapon",
-   "summary": "The Pentagon said China has tested a new space-based weapon.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/international/China-tested-a-new-space-based-weapon-Pentagon-says/107-356219"
+   "url": "https://www.dailymirror.lk/breaking-news/Ford-to-end-car-production-in-Germany-after-nearly-a-century/108-356281"
   }
  ]
 }

@@ -1,191 +1,144 @@
 {
- "generatedAt": 1796298253818,
- "generatedAtText": "Thu 3 Dec 2026, 5:14 PM",
+ "generatedAt": 1796316233026,
+ "generatedAtText": "Thu 3 Dec 2026, 10:13 PM",
  "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "Former MP Buddika Pathirana arrested",
-   "summary": "The CID arrested the former SJB MP over the suspected use of Matara Cooperative Society funds to redeem a forfeited property registered in his name. He is due before the Matara Magistrate's Court on December 4.",
+   "headline": "No fuel price cuts while subsidies last, govt tells IMF",
+   "summary": "In its Letter of Intent to the IMF, the government said fuel prices will stay unchanged while current subsidies run and that no fuel subsidies are planned for 2027. A narrower Q4 relief package covering auto diesel and extra Aswesuma payments is capped at Rs. 47 billion.",
    "sources": [
-    "Newswire",
     "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/03/former-mp-buddika-pathirana-arrested/"
+   "url": "https://www.dailymirror.lk/breaking-news/Govt-tells-IMF-no-fuel-price-cuts-while-subsidies-remain-rules-out-subsidies-in-2027/108-356396"
   },
   {
    "section": "Top stories",
-   "headline": "GMOA strikes in three more provinces tomorrow",
-   "summary": "Government doctors will hold a 24-hour token strike in the Central, Uva and Eastern provinces from 8 AM on December 4, after a similar action in three other provinces. The union is pressing 15 demands that the government says it cannot meet.",
-   "sources": [
-    "Newsfirst",
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/03/gmoa-to-launch-token-strike-across-three-provinces-tomorrow-over-unmet-demands"
-  },
-  {
-   "section": "Top stories",
-   "headline": "IMF report signals power tariff hike in early 2027",
-   "summary": "The government told the IMF a significant electricity tariff increase will likely be needed in Q1 2027 because of the El Niño drought. Tariffs have already risen 23.3% since February, and no figure has been set.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/03/imf-flags-likely-electricity-tariff-hike-in-sri-lanka-in-q1-2027/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Low-pressure system nears south coast",
-   "summary": "A low-pressure area southeast of the island is expected to move west close to the southern coast over the next few days. The Met Department warned of thundershowers, gusts up to 55 km/h and rough seas from Trincomalee to Galle.",
+   "headline": "Govt hails IMF review approval and 11 quarters of growth",
+   "summary": "The Finance Secretary called the IMF board's approval of the seventh EFF review, releasing about US$340 million, a validation of government policy. Total IMF receipts now reach roughly US$2.7 billion, with the final review expected in March 2027.",
    "sources": [
     "Newsfirst",
     "Newswire"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/03/watch-out-for-thunderstorms-rough-seas-as-low-pressure-system-approaches"
+   "url": "https://english.newsfirst.lk/2026/12/03/imf-approval-a-validation-of-government-s-economic-policies-finance-secretary-says"
   },
   {
    "section": "Top stories",
-   "headline": "Sri Lanka name squads for India white-ball tour",
-   "summary": "Kusal Mendis will captain in three ODIs (Dec 13–19) and three T20Is (Dec 22–27). Pathum Nissanka returns from injury, Wanindu Hasaranga plays only the ODIs, and Sonal Dinusha is added to the ODI squad.",
+   "headline": "SC orders human-elephant conflict plan within two months",
+   "summary": "The Supreme Court gave the Attorney General two months to submit a timeline for measures to prevent human-elephant conflict, including elephant deaths in train collisions. The case returns to court on 3 March.",
    "sources": [
-    "Newswire",
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/03/sc-gives-ag-two-months-to-submit-human-elephant-conflict-prevention-plan/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "36,000 tonnes of bitumen to restart stalled roads",
+   "summary": "The government will import about 36,000 tonnes of bitumen to resume halted road projects after Iranian supplies were disrupted by Strait of Hormuz tensions. It aims to send at least 5,000 tonnes to each district by December.",
+   "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/03/sonal-in-wanindu-only-for-odis-sri-lanka-unveil-squads-for-india-tour/"
+   "url": "https://www.dailymirror.lk/breaking-news/Government-to-import-36-000-metric-tonnes-of-bitumen-to-resume-stalled-road-projects/108-356395"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Nine Sri Lankans shortlisted for IPL 2027 auction",
+   "summary": "Nine Sri Lankan cricketers made the IPL 2027 auction shortlist, with Wanindu Hasaranga and Matheesha Pathirana at the top base price of INR 2 crore.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/03/9-sri-lankan-players-shortlisted-for-ipl-2027-auction/"
   },
   {
    "section": "Politics & Government",
-   "headline": "US delegation backs Colombo Port expansion",
-   "summary": "US Under Secretary of State Jason Scott Evans and Ambassador Eric Meyer toured Colombo Port and discussed the West Container Terminal, the breakwater and North Port plans. The SLPA says the US offered continued support.",
+   "headline": "Deputy Minister criticises Mano Ganesan over Wellawatte row",
+   "summary": "In Parliament, Deputy Foreign Minister Arun Hemachandra faulted MP Mano Ganesan's handling of the Wellawatte incident, noting the arrested man had already apologised. The government said it rejects racism and any attempt to exploit ethnic divisions.",
    "sources": [
-    "Newsfirst",
     "Newswire"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/03/us-signals-support-for-colombo-port-s-future-development-and-expansion"
+   "url": "https://www.newswire.lk/2026/12/03/deputy-minister-criticises-mano-ganesan-over-handling-of-wellawatte-racism-incident/"
   },
   {
    "section": "Politics & Government",
-   "headline": "China asked to help police fight cybercrime",
-   "summary": "At a police conference in Hong Kong, the IGP asked China's public security officials for technology and software to tackle online fraud, plus body cameras and drones. Police say talks are progressing.",
+   "headline": "Minister defends length of new Metro buses",
+   "summary": "Transport Minister Bimal Rathnayake told Parliament that bus lengths will depend on road widths, with 10.5-metre buses planned for Jaffna and Kandy. Longer buses for Colombo will be decided after studies and test runs.",
    "sources": [
-    "Newsfirst",
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/03/minister-rejects-claims-that-metro-buses-are-too-long-road-conditions-to-determine-lengths/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "GMOA official reports threatening letter",
+   "summary": "GMOA Assistant Secretary Dr. Palitha Rajapaksa said he received an unsigned intimidating letter linked to the doctors' strikes and will hand it to police. The union's 24-hour strike in three more provinces goes ahead tomorrow.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/03/gmoa-official-alleges-receiving-threatening-letter-over-strikes/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Israel jobs portal opens tomorrow",
+   "summary": "The SLBFE will open online applications on 4 December for 8,000 jobs in Israel's commercial and service sectors (6,400 men, 1,600 women). Applicants must be aged 25 to 45 with good spoken English.",
+   "sources": [
     "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/03/sri-lanka-seeks-chinese-technology-to-tackle-cybercrime-and-online-scams"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "New Northern Province Chief Secretary",
-   "summary": "A. Umamaheswaran has been appointed Chief Secretary of the Northern Province.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/03/a-umamaheswaran-appointed-northern-province-chief-secretary/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Disability caucus wins Zero Project Award",
-   "summary": "Parliament's Caucus for Persons with Disabilities, chaired by MP Sugath Wasantha de Silva, won the Zero Project Award 2027 for inclusive governance. It will be presented in Vienna in February.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-wins-Zero-Project-Award-2027/108-356389"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Extra vehicle import duty to end in December",
-   "summary": "According to the IMF report, the government has pledged to scrap the temporary surcharge that raised vehicle customs duty from 30% to 45% when it expires on December 31. That could ease prices from January, though nothing is guaranteed.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/03/vehicle-prices-to-come-down-in-january-imf-report-reveals-govt-commitment/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "ADB approves US$102.5m for agriculture",
-   "summary": "The Asian Development Bank package of loans and a grant will fund long-term credit for agribusinesses and smallholders in tea, spices, coconut, dairy, aquaculture and other sectors. It targets 670 SMEs and 3,000 farmers by 2031.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/03/adb-approves-us-102-5-mn-for-sri-lanka-s-agriculture-sector"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Study to link elevated highway with Marine Drive",
-   "summary": "The Transport Minister told Parliament that a feasibility study on connecting the Colombo elevated highway to Marine Drive will begin soon. A separate study will look at extending Marine Drive towards Moratuwa.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Feasibility-study-on-linking-elevated-highway-with-Marine-Drive-to-begin-soon/108-356388"
+   "url": "https://www.dailymirror.lk/breaking-news/Israel-jobs-portal-to-open-tomorrow-for-8-000-Sri-Lankans/108-356393"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Couple held over Rs. 150m Canada job scam",
-   "summary": "SLBFE investigators arrested a Bandaragama couple accused of taking about Rs. 150 million from 35 people for Canadian jobs that never materialised. They were remanded until December 16.",
+   "headline": "One injured in Madampe shooting",
+   "summary": "A shooting outside St. Sebastian's School in Madampe left one person injured, and police are investigating.",
    "sources": [
-    "Daily Mirror"
+    "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Couple-arrested-over-Rs-150-million-Canada-job-scam/108-356385"
+   "url": "https://www.newswire.lk/2026/12/03/shooting-incident-reported-in-madampe/"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "More property deals linked to Shiran Basik",
-   "summary": "Police told the Hulftsdorp court that the alleged drug kingpin bought land in his father's name and later passed it to his daughter. The court restricted transactions on property allegedly bought with drug money.",
+   "headline": "Four hurt in Pallekele bus collision",
+   "summary": "Two passenger buses collided head-on on the Kandy-Digana road at Pallekele, sending four people to Teldeniya hospital. Police suspect one bus crossed into the oncoming lane.",
    "sources": [
-    "Newsfirst",
     "Newswire"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/03/police-uncover-more-property-deals-linked-to-shiran-basik"
+   "url": "https://www.newswire.lk/2026/12/03/two-buses-collide-head-on-at-pallekele-four-admitted-to-hospital/"
   },
   {
-   "section": "Weather & Disasters",
-   "headline": "WMO: strong El Niño to last into 2027",
-   "summary": "The World Meteorological Organization says the record-strength El Niño will persist into next year, prolonging the risk of extreme weather.",
+   "section": "Local / Crime & Courts",
+   "headline": "Plastic-free drive for Sri Pada season",
+   "summary": "Authorities are preparing a waste-clearing programme for the upcoming Sri Pada pilgrimage season, with cleanups along the Nallathanniya and Ratnapura routes.",
    "sources": [
-    "Newswire",
     "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/03/record-breaking-el-nino-to-persist-into-2027-wmo/"
+   "url": "https://www.dailymirror.lk/breaking-news/Sri-Pada-pilgrimage-season-to-begin-with-plastic-free-initiative/108-356392"
   },
   {
    "section": "Sports",
-   "headline": "Survey: half of cricketers open to quitting contracts",
-   "summary": "A players' survey found that 51% would consider giving up national contracts for higher pay elsewhere.",
+   "headline": "Double gold at Lifesaving World Championships",
+   "summary": "Sri Lanka's men's and women's teams both won gold in the 12.5m Line Throw at the Lifesaving World Championships 2026, setting two national records.",
    "sources": [
-    "Newswire",
-    "Daily Mirror"
+    "Newsfirst"
    ],
-   "url": "https://www.newswire.lk/2026/12/03/51-of-cricketers-willing-to-consider-giving-up-national-contracts-for-higher-pay-survey/"
+   "url": "https://english.newsfirst.lk/2026/12/03/sri-lanka-makes-history-at-the-lifesaving-world-championships-2026"
+  },
+  {
+   "section": "Sports",
+   "headline": "Sineth Jayawardena reportedly added to IPL auction",
+   "summary": "Batter Sineth Jayawardena was reportedly added to the IPL 2027 auction list at a franchise's request after his Rising Stars Asia Cup form.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/03/sineth-jayawardena-reportedly-added-to-ipl-2027-auction-list/"
   },
   {
    "section": "International",
-   "headline": "Sri Lankan sailor stuck on Iran-seized ship",
-   "summary": "A Sri Lankan crew member is among those still aboard two MSC-linked cargo ships that Iran seized near the Strait of Hormuz in April. He told CNN the crew are coping.",
-   "sources": [
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/03/sri-lankan-seafarer-among-crew-stranded-on-ships-seized-by-iran-for-more-than-seven-months"
-  },
-  {
-   "section": "International",
-   "headline": "Warren Buffett dies at 96",
-   "summary": "The veteran US investor and long-time Berkshire Hathaway chief has died.",
+   "headline": "Norway drops Nobel Peace Prize committee chair",
+   "summary": "Norway's Labour party will not renew Jørgen Watne Frydnes as Nobel committee chair, the first such removal in the prize's history, raising concerns over the committee's independence.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/business/Investing-titan-Warren-Buffett-dies-at-96/215-356361"
-  },
-  {
-   "section": "International",
-   "headline": "Nepal raises August flood death toll",
-   "summary": "Nepal confirmed thousands more deaths from its August floods.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Nepal-confirms-thousands-more-deaths-from-August-floods/108-356383"
+   "url": "https://www.dailymirror.lk/international/Norway-ousts-Nobel-Peace-Prize-chair-in-rare-move/107-356399"
   }
  ]
 }

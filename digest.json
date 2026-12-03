@@ -1,180 +1,191 @@
 {
- "generatedAt": 1796280243447,
- "generatedAtText": "Thu 3 Dec 2026, 12:14 PM",
+ "generatedAt": 1796298253818,
+ "generatedAtText": "Thu 3 Dec 2026, 5:14 PM",
  "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "IMF approves US$340m after seventh review",
-   "summary": "The IMF board completed Sri Lanka's seventh EFF review, releasing about US$340 million and bringing disbursements to roughly US$2.7 billion of the US$2.9 billion programme due to end in March 2027; the Fund praised the recovery but flagged slowing reforms and geopolitical risks to growth.",
-   "sources": [
-    "Newswire",
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/03/sri-lanka-passes-seventh-imf-review-unlocking-us340-million/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Foreign Terrorist Fighters Act takes effect",
-   "summary": "The Speaker certified the Prevention of Foreign Terrorist Fighters Bill, making it law today; it gives effect to UN Security Council Resolution 2178 on foreign terrorist fighters.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Prevention-of-Foreign-Terrorist-Fighters-Bill-comes-into-force/108-356316"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Amber heavy-rain alert for 17 districts",
-   "summary": "The Met Department warned of rain above 100 mm in parts of the Northern, North Central, Eastern and Uva provinces and several hill and southern districts until 10:30 AM Friday, after an overnight alert of 150 mm-plus falls in the North.",
+   "headline": "Former MP Buddika Pathirana arrested",
+   "summary": "The CID arrested the former SJB MP over the suspected use of Matara Cooperative Society funds to redeem a forfeited property registered in his name. He is due before the Matara Magistrate's Court on December 4.",
    "sources": [
     "Newswire",
     "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/03/amber-weather-alert-heavy-rains-above-100-mm-expected-in-several-areas/"
+   "url": "https://www.newswire.lk/2026/12/03/former-mp-buddika-pathirana-arrested/"
   },
   {
    "section": "Top stories",
-   "headline": "Navy arrests 24 Indian fishermen off Delft",
-   "summary": "The Navy detained 17 Indian fishermen with a trawler near Delft Island, then seized two more boats and seven more fishermen in a separate operation.",
+   "headline": "GMOA strikes in three more provinces tomorrow",
+   "summary": "Government doctors will hold a 24-hour token strike in the Central, Uva and Eastern provinces from 8 AM on December 4, after a similar action in three other provinces. The union is pressing 15 demands that the government says it cannot meet.",
    "sources": [
     "Newsfirst",
-    "Daily Mirror",
-    "Newswire"
+    "Newswire",
+    "Daily Mirror"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/03/sri-lanka-navy-seizes-two-more-indian-fishing-boats-seven-fishermen-arrested"
+   "url": "https://english.newsfirst.lk/2026/12/03/gmoa-to-launch-token-strike-across-three-provinces-tomorrow-over-unmet-demands"
   },
   {
    "section": "Top stories",
-   "headline": "Asha de Vos named UN Champion of the Earth",
-   "summary": "Sri Lankan marine biologist Dr. Asha de Vos is one of four 2026 Champions of the Earth, the UN's top environmental honour.",
-   "sources": [
-    "Newsfirst",
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/03/sri-lanka-s-asha-de-vos-named-2026-champion-of-the-earth"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Sajith raises privilege issue over commemoration remark",
-   "summary": "The Opposition Leader asked that Minister Samantha Vidyarathna's claim blaming the whole opposition for an alleged commemoration of fallen fighters in an opposition office be referred to a parliamentary committee.",
+   "headline": "IMF report signals power tariff hike in early 2027",
+   "summary": "The government told the IMF a significant electricity tariff increase will likely be needed in Q1 2027 because of the El Niño drought. Tariffs have already risen 23.3% since February, and no figure has been set.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/03/parliament-commemoration-controversy-sajith-raises-privilege-issue-against-minister-samantha/"
+   "url": "https://www.newswire.lk/2026/12/03/imf-flags-likely-electricity-tariff-hike-in-sri-lanka-in-q1-2027/"
   },
   {
-   "section": "Politics & Government",
-   "headline": "Teachers' union takes intimidation claim to UN",
-   "summary": "The Ceylon Teachers' Union asked the UN Human Rights Council for an independent inquiry, alleging principals and teachers, mainly in the North, were intimidated over the November 30 salary-anomaly protest.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Teachers-union-appeals-to-UN-over-alleged-Government-intimidation/108-356310"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "GMOA to decide on next union action",
-   "summary": "The doctors' union executive meets today to decide its next move after a 24-hour token strike in three provinces against Budget 2027 proposals.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/03/gmoa-to-decide-on-further-trade-union-action-today/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Sri Lanka and France discuss maritime security",
-   "summary": "Officials from both countries held talks on strengthening cooperation on Indian Ocean security.",
+   "section": "Top stories",
+   "headline": "Low-pressure system nears south coast",
+   "summary": "A low-pressure area southeast of the island is expected to move west close to the southern coast over the next few days. The Met Department warned of thundershowers, gusts up to 55 km/h and rough seas from Trincomalee to Galle.",
    "sources": [
     "Newsfirst",
     "Newswire"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/03/sri-lanka-france-hold-talks-on-indian-ocean-security"
+   "url": "https://english.newsfirst.lk/2026/12/03/watch-out-for-thunderstorms-rough-seas-as-low-pressure-system-approaches"
   },
   {
-   "section": "Economy & Business",
-   "headline": "Official poverty line rises to Rs. 17,814",
-   "summary": "The Census Department set the minimum monthly spending per person for October at Rs. 17,814, Rs. 72 more than September and about 8.5% higher than a year earlier.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/03/cost-of-living-sri-lankans-need-rs-17814-a-month-to-meet-basic-needs/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Tourist arrivals at nine-month high",
-   "summary": "November brought 220,539 visitors, up 3.6% year on year and led by India, taking the 11-month total past 2.08 million.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/03/sri-lankas-tourist-arrivals-hit-nine-month-high-in-november/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Sri Lanka 91st in Human Development Report",
-   "summary": "The 2026 UNDP report ranks Sri Lanka 91st as global development progress slows.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/03/sri-lanka-ranks-91st-in-2026-human-development-report-as-global-progress-slows/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Premalal Jayasekara sold assets before leaving, SC told",
-   "summary": "Counsel for the aggrieved party told the Supreme Court that the former minister, wanted on arrest warrants in the Kahawatta shooting case, sold all his property before going abroad; the appeal resumes January 19.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Premalal-Jayasekara-sold-all-his-properties-before-leaving-country-Aggrieved-party-counsel/108-356306"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "CCTV exposes staged accident scam",
-   "summary": "Police warned motorists after CCTV footage in Dehiwala revealed a fake road accident set up to extort drivers.",
+   "section": "Top stories",
+   "headline": "Sri Lanka name squads for India white-ball tour",
+   "summary": "Kusal Mendis will captain in three ODIs (Dec 13–19) and three T20Is (Dec 22–27). Pathum Nissanka returns from injury, Wanindu Hasaranga plays only the ODIs, and Sonal Dinusha is added to the ODI squad.",
    "sources": [
     "Newswire",
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Motorists-warned-of-staged-accident-scams/108-356304"
+   "url": "https://www.newswire.lk/2026/12/03/sonal-in-wanindu-only-for-odis-sri-lanka-unveil-squads-for-india-tour/"
   },
   {
-   "section": "Local / Crime & Courts",
-   "headline": "Teacher in child hair-cutting case bailed",
-   "summary": "A teacher accused of cutting a seven-year-old girl's hair was released on bail.",
+   "section": "Politics & Government",
+   "headline": "US delegation backs Colombo Port expansion",
+   "summary": "US Under Secretary of State Jason Scott Evans and Ambassador Eric Meyer toured Colombo Port and discussed the West Container Terminal, the breakwater and North Port plans. The SLPA says the US offered continued support.",
+   "sources": [
+    "Newsfirst",
+    "Newswire"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/03/us-signals-support-for-colombo-port-s-future-development-and-expansion"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "China asked to help police fight cybercrime",
+   "summary": "At a police conference in Hong Kong, the IGP asked China's public security officials for technology and software to tackle online fraud, plus body cameras and drones. Police say talks are progressing.",
+   "sources": [
+    "Newsfirst",
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/03/sri-lanka-seeks-chinese-technology-to-tackle-cybercrime-and-online-scams"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "New Northern Province Chief Secretary",
+   "summary": "A. Umamaheswaran has been appointed Chief Secretary of the Northern Province.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/03/a-umamaheswaran-appointed-northern-province-chief-secretary/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Disability caucus wins Zero Project Award",
+   "summary": "Parliament's Caucus for Persons with Disabilities, chaired by MP Sugath Wasantha de Silva, won the Zero Project Award 2027 for inclusive governance. It will be presented in Vienna in February.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Teacher-accused-of-cutting-seven-year-old-girls-hair-released-on-bail/108-356305"
+   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-wins-Zero-Project-Award-2027/108-356389"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Extra vehicle import duty to end in December",
+   "summary": "According to the IMF report, the government has pledged to scrap the temporary surcharge that raised vehicle customs duty from 30% to 45% when it expires on December 31. That could ease prices from January, though nothing is guaranteed.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/03/vehicle-prices-to-come-down-in-january-imf-report-reveals-govt-commitment/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "ADB approves US$102.5m for agriculture",
+   "summary": "The Asian Development Bank package of loans and a grant will fund long-term credit for agribusinesses and smallholders in tea, spices, coconut, dairy, aquaculture and other sectors. It targets 670 SMEs and 3,000 farmers by 2031.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/03/adb-approves-us-102-5-mn-for-sri-lanka-s-agriculture-sector"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Study to link elevated highway with Marine Drive",
+   "summary": "The Transport Minister told Parliament that a feasibility study on connecting the Colombo elevated highway to Marine Drive will begin soon. A separate study will look at extending Marine Drive towards Moratuwa.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Feasibility-study-on-linking-elevated-highway-with-Marine-Drive-to-begin-soon/108-356388"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Couple held over Rs. 150m Canada job scam",
+   "summary": "SLBFE investigators arrested a Bandaragama couple accused of taking about Rs. 150 million from 35 people for Canadian jobs that never materialised. They were remanded until December 16.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Couple-arrested-over-Rs-150-million-Canada-job-scam/108-356385"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "More property deals linked to Shiran Basik",
+   "summary": "Police told the Hulftsdorp court that the alleged drug kingpin bought land in his father's name and later passed it to his daughter. The court restricted transactions on property allegedly bought with drug money.",
+   "sources": [
+    "Newsfirst",
+    "Newswire"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/03/police-uncover-more-property-deals-linked-to-shiran-basik"
   },
   {
    "section": "Weather & Disasters",
-   "headline": "Five-day dengue drive from December 7",
-   "summary": "With cases rising, health authorities will run a special dengue control programme starting Monday.",
+   "headline": "WMO: strong El Niño to last into 2027",
+   "summary": "The World Meteorological Organization says the record-strength El Niño will persist into next year, prolonging the risk of extreme weather.",
    "sources": [
-    "Newsfirst",
-    "Newswire"
+    "Newswire",
+    "Daily Mirror"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/03/special-five-day-dengue-control-program-to-begin-on-the-7th"
+   "url": "https://www.newswire.lk/2026/12/03/record-breaking-el-nino-to-persist-into-2027-wmo/"
   },
   {
    "section": "Sports",
-   "headline": "Umpire says he faced threats after India's losses",
-   "summary": "A cricket umpire disclosed he received death threats, including against his children, following India's defeats.",
+   "headline": "Survey: half of cricketers open to quitting contracts",
+   "summary": "A players' survey found that 51% would consider giving up national contracts for higher pay elsewhere.",
    "sources": [
+    "Newswire",
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Cricket-umpire-reveals-death-threats-after-Indias-defeats-says-even-his-children-were-targeted/108-356308"
+   "url": "https://www.newswire.lk/2026/12/03/51-of-cricketers-willing-to-consider-giving-up-national-contracts-for-higher-pay-survey/"
   },
   {
    "section": "International",
-   "headline": "Russian strikes on Ukraine kill at least 21",
-   "summary": "A heavy Russian bombardment killed at least 21 people and damaged the German embassy in Kyiv.",
+   "headline": "Sri Lankan sailor stuck on Iran-seized ship",
+   "summary": "A Sri Lankan crew member is among those still aboard two MSC-linked cargo ships that Iran seized near the Strait of Hormuz in April. He told CNN the crew are coping.",
+   "sources": [
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/03/sri-lankan-seafarer-among-crew-stranded-on-ships-seized-by-iran-for-more-than-seven-months"
+  },
+  {
+   "section": "International",
+   "headline": "Warren Buffett dies at 96",
+   "summary": "The veteran US investor and long-time Berkshire Hathaway chief has died.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/German-embassy-damaged-as-Russia-pounds-Ukraine-killing-at-least-21/108-356302"
+   "url": "https://www.dailymirror.lk/business/Investing-titan-Warren-Buffett-dies-at-96/215-356361"
+  },
+  {
+   "section": "International",
+   "headline": "Nepal raises August flood death toll",
+   "summary": "Nepal confirmed thousands more deaths from its August floods.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Nepal-confirms-thousands-more-deaths-from-August-floods/108-356383"
   }
  ]
 }

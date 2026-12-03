@@ -1,107 +1,180 @@
 {
- "generatedAt": 1796229818560,
- "generatedAtText": "Wed 2 Dec 2026, 10:13 PM",
+ "generatedAt": 1796280243447,
+ "generatedAtText": "Thu 3 Dec 2026, 12:14 PM",
  "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "Namal's defence challenges CIABOC certificate",
-   "summary": "In the Airbus bribery case, Namal Rajapaksa's counsel argued that a CIABOC certificate restricting his liberty is invalid, while the prosecution defended it; the Trial-at-Bar adjourned to December 10 so the defence can study the Magistrate's order.",
+   "headline": "IMF approves US$340m after seventh review",
+   "summary": "The IMF board completed Sri Lanka's seventh EFF review, releasing about US$340 million and bringing disbursements to roughly US$2.7 billion of the US$2.9 billion programme due to end in March 2027; the Fund praised the recovery but flagged slowing reforms and geopolitical risks to growth.",
    "sources": [
+    "Newswire",
+    "Newsfirst",
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Defense-strongly-challenges-validity-of-CIABOC-certificate-in-Namals-Airbus-case/108-356296"
+   "url": "https://www.newswire.lk/2026/12/03/sri-lanka-passes-seventh-imf-review-unlocking-us340-million/"
   },
   {
    "section": "Top stories",
-   "headline": "Kaduwela Mayor attacked at council office",
-   "summary": "CCTV footage shows a woman attacking Kaduwela Mayor Ranjan Jayalal with an edged tool at the Athurugiriya office, causing minor injuries to him and a staffer. She has been remanded until December 4; the incident reportedly followed a dispute over relocating roaming cattle.",
+   "headline": "Foreign Terrorist Fighters Act takes effect",
+   "summary": "The Speaker certified the Prevention of Foreign Terrorist Fighters Bill, making it law today; it gives effect to UN Security Council Resolution 2178 on foreign terrorist fighters.",
    "sources": [
+    "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/02/cctv-footage-released-of-attack-on-kaduwela-mayor/"
+   "url": "https://www.dailymirror.lk/breaking-news/Prevention-of-Foreign-Terrorist-Fighters-Bill-comes-into-force/108-356316"
   },
   {
    "section": "Top stories",
-   "headline": "Boy, 13, swept away in Homagama canal",
-   "summary": "A 13-year-old was carried off by a strong current in a canal at Niyandagala, Homagama, reportedly after another child pushed him in. Police and residents are searching but he had not been found.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/02/13-year-old-boy-swept-away-by-strong-current-in-homagama-canal/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Tuition ban for O/L candidates from midnight",
-   "summary": "The Examinations Department banned tuition classes, lectures and seminars for 2026 O/L candidates from midnight tonight until the exam ends; the exam begins on December 8.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/02/o-l-examination-2026-notice-for-all-students/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Puttalam line trains running again",
-   "summary": "Train services on the Puttalam line resumed this evening, with the first train leaving at 5:45 PM, after a fuel train derailed near Ragama on November 29. Speeds on the repaired stretch are capped at 8 km/h.",
+   "headline": "Amber heavy-rain alert for 17 districts",
+   "summary": "The Met Department warned of rain above 100 mm in parts of the Northern, North Central, Eastern and Uva provinces and several hill and southern districts until 10:30 AM Friday, after an overnight alert of 150 mm-plus falls in the North.",
    "sources": [
     "Newswire",
     "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/02/train-services-resume-on-puttalam-line-after-derailment-in-ragama/"
+   "url": "https://www.newswire.lk/2026/12/03/amber-weather-alert-heavy-rains-above-100-mm-expected-in-several-areas/"
   },
   {
-   "section": "Politics & Government",
-   "headline": "MP urges halt to LTTE commemorations",
-   "summary": "MP Suranga Ratnayake told Parliament the government should stop events displaying LTTE flags and Prabhakaran videos, while saying Tamils' right to remember relatives who died in the war is not in question.",
+   "section": "Top stories",
+   "headline": "Navy arrests 24 Indian fishermen off Delft",
+   "summary": "The Navy detained 17 Indian fishermen with a trawler near Delft Island, then seized two more boats and seven more fishermen in a separate operation.",
    "sources": [
-    "Daily Mirror"
+    "Newsfirst",
+    "Daily Mirror",
+    "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Govt-should-have-backbone-to-stop-LTTE-commemorations-MP/108-356297"
+   "url": "https://english.newsfirst.lk/2026/12/03/sri-lanka-navy-seizes-two-more-indian-fishing-boats-seven-fishermen-arrested"
   },
   {
-   "section": "Politics & Government",
-   "headline": "Claim of cheap sale of Chilaw coconut lands",
-   "summary": "MP Hector Appuhamy told Parliament that state coconut land in Chilaw is still being sold for about Rs. 5,000 an acre, responding to a minister's remarks about a historical estate sale.",
+   "section": "Top stories",
+   "headline": "Asha de Vos named UN Champion of the Earth",
+   "summary": "Sri Lankan marine biologist Dr. Asha de Vos is one of four 2026 Champions of the Earth, the UN's top environmental honour.",
    "sources": [
-    "Daily Mirror"
+    "Newsfirst",
+    "Daily Mirror",
+    "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/State-owned-coconut-lands-in-Chilaw-sold-for-Rs-5-000-an-acre-MP/108-356295"
+   "url": "https://english.newsfirst.lk/2026/12/03/sri-lanka-s-asha-de-vos-named-2026-champion-of-the-earth"
   },
   {
    "section": "Politics & Government",
-   "headline": "Visa waivers, underwater gallery among tourism ideas",
-   "summary": "A presidential tourism task force chaired by Minister Vijitha Herath discussed visa waivers for some countries, an underwater art gallery and a dedicated tourist police unit; no countries or timelines were given.",
+   "headline": "Sajith raises privilege issue over commemoration remark",
+   "summary": "The Opposition Leader asked that Minister Samantha Vidyarathna's claim blaming the whole opposition for an alleged commemoration of fallen fighters in an opposition office be referred to a parliamentary committee.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/02/from-visa-exemptions-to-an-underwater-art-gallery-sri-lankas-latest-tourism-plans/"
+   "url": "https://www.newswire.lk/2026/12/03/parliament-commemoration-controversy-sajith-raises-privilege-issue-against-minister-samantha/"
   },
   {
-   "section": "Economy & Business",
-   "headline": "CSE ends four-day losing streak",
-   "summary": "The ASPI edged up 0.02% to 21,092.05 while the S&P SL20 slipped; turnover fell to about Rs. 806 million, far below this year's daily average.",
+   "section": "Politics & Government",
+   "headline": "Teachers' union takes intimidation claim to UN",
+   "summary": "The Ceylon Teachers' Union asked the UN Human Rights Council for an independent inquiry, alleging principals and teachers, mainly in the North, were intimidated over the November 30 salary-anomaly protest.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/CSE-stabilizes-as-ASPI-snaps-four-session-losing-streak/108-356292"
+   "url": "https://www.dailymirror.lk/breaking-news/Teachers-union-appeals-to-UN-over-alleged-Government-intimidation/108-356310"
   },
   {
-   "section": "Economy & Business",
-   "headline": "Colombo real estate pitched to South Indian investors",
-   "summary": "Sri Lanka promoted luxury property, including a Port City residential project, to investors at a Chennai investor forum.",
+   "section": "Politics & Government",
+   "headline": "GMOA to decide on next union action",
+   "summary": "The doctors' union executive meets today to decide its next move after a 24-hour token strike in three provinces against Budget 2027 proposals.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/02/sri-lanka-eyes-south-indian-investment-in-colombos-luxury-real-estate-sector/"
+   "url": "https://www.newswire.lk/2026/12/03/gmoa-to-decide-on-further-trade-union-action-today/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Sri Lanka and France discuss maritime security",
+   "summary": "Officials from both countries held talks on strengthening cooperation on Indian Ocean security.",
+   "sources": [
+    "Newsfirst",
+    "Newswire"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/03/sri-lanka-france-hold-talks-on-indian-ocean-security"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Official poverty line rises to Rs. 17,814",
+   "summary": "The Census Department set the minimum monthly spending per person for October at Rs. 17,814, Rs. 72 more than September and about 8.5% higher than a year earlier.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/03/cost-of-living-sri-lankans-need-rs-17814-a-month-to-meet-basic-needs/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Tourist arrivals at nine-month high",
+   "summary": "November brought 220,539 visitors, up 3.6% year on year and led by India, taking the 11-month total past 2.08 million.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/03/sri-lankas-tourist-arrivals-hit-nine-month-high-in-november/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Sri Lanka 91st in Human Development Report",
+   "summary": "The 2026 UNDP report ranks Sri Lanka 91st as global development progress slows.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/03/sri-lanka-ranks-91st-in-2026-human-development-report-as-global-progress-slows/"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Plan ordered for Colombo traffic hotspots",
-   "summary": "A parliamentary committee asked for a five-year road development plan within three months; officials named 19 congested Colombo junctions and said 11 Baseline Road junctions will be upgraded by next August.",
+   "headline": "Premalal Jayasekara sold assets before leaving, SC told",
+   "summary": "Counsel for the aggrieved party told the Supreme Court that the former minister, wanted on arrest warrants in the Kahawatta shooting case, sold all his property before going abroad; the appeal resumes January 19.",
    "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Premalal-Jayasekara-sold-all-his-properties-before-leaving-country-Aggrieved-party-counsel/108-356306"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "CCTV exposes staged accident scam",
+   "summary": "Police warned motorists after CCTV footage in Dehiwala revealed a fake road accident set up to extort drivers.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Motorists-warned-of-staged-accident-scams/108-356304"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Teacher in child hair-cutting case bailed",
+   "summary": "A teacher accused of cutting a seven-year-old girl's hair was released on bail.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Teacher-accused-of-cutting-seven-year-old-girls-hair-released-on-bail/108-356305"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Five-day dengue drive from December 7",
+   "summary": "With cases rising, health authorities will run a special dengue control programme starting Monday.",
+   "sources": [
+    "Newsfirst",
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/02/19-traffic-hotspots-identified-in-colombo-new-measures-planned/"
+   "url": "https://english.newsfirst.lk/2026/12/03/special-five-day-dengue-control-program-to-begin-on-the-7th"
+  },
+  {
+   "section": "Sports",
+   "headline": "Umpire says he faced threats after India's losses",
+   "summary": "A cricket umpire disclosed he received death threats, including against his children, following India's defeats.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Cricket-umpire-reveals-death-threats-after-Indias-defeats-says-even-his-children-were-targeted/108-356308"
+  },
+  {
+   "section": "International",
+   "headline": "Russian strikes on Ukraine kill at least 21",
+   "summary": "A heavy Russian bombardment killed at least 21 people and damaged the German embassy in Kyiv.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/German-embassy-damaged-as-Russia-pounds-Ukraine-killing-at-least-21/108-356302"
   }
  ]
 }

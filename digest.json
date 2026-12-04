@@ -1,186 +1,136 @@
 {
- "generatedAt": 1796384614304,
- "generatedAtText": "Fri 4 Dec 2026, 5:13 PM",
+ "generatedAt": 1796402589006,
+ "generatedAtText": "Fri 4 Dec 2026, 10:20 PM",
  "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "IMF clears about US$340mn for Sri Lanka",
-   "summary": "The IMF Executive Board completed the seventh review of the Extended Fund Facility, releasing roughly US$340 million and granting three waivers for missed targets. Total disbursements under the US$3bn programme now reach about US$2.7bn.",
+   "headline": "Amber advisory as low-pressure area nears south coast",
+   "summary": "The Met Department warned that a low-pressure system south-east of the island may track west near the southern coast, bringing showers to several provinces until 5 December. Seas from Batticaloa to Galle and Colombo to Kankesanthurai may turn rough with gusts up to 55 kmph, and fishers are urged to stay alert.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/04/amber-advisory-issued-as-low-pressure-area-moves-towards-southern-coast/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Police seek suspect in 333kg 'Ice' haul",
+   "summary": "Police appealed for public help to trace a man wanted over the seizure of more than 333kg of crystal methamphetamine in Mirissa on 28 November. The Police Narcotics Bureau is leading the probe.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/business/IMF-clears-US-340mn-for-Sri-Lanka/215-356448"
+   "url": "https://www.dailymirror.lk/breaking-news/Police-widen-hunt-for-suspect-linked-to-333kg-Ice-seizure/108-356474"
   },
   {
    "section": "Top stories",
-   "headline": "Prosecution wraps key submissions in Keheliya medicine case",
-   "summary": "In the Trial-at-Bar against former Health Minister Keheliya Rambukwella and 11 others over allegedly fake immunoglobulin vials, the prosecution argued all accused acted with a common intention and the charges were proved. Submissions continue on Monday.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/04/%e2%80%9call-12-accused-acted-together%e2%80%9d-prosecution-makes-strong-submission-in-keheliya-case"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Ex-MP Buddhika Pathirana remanded until 18 December",
-   "summary": "The former MP, arrested on Thursday, was remanded by the Matara Magistrate's Court over an alleged Rs. 300 million fraud at the Matara District Co-operative Rural Bank Union.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Buddhika-Pathirana-remanded-until-December-18/108-356463"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Supreme Court presses Government on human-elephant conflict",
-   "summary": "Hearing several rights petitions, the court asked the state to explain its conflict committee's goals and timeline, report on the Animal Welfare Bill and on steps to stop train collisions with elephants; the case returns on 3 March. Separately, Minister Wasantha Samarasinghe expressed regret over remarks read as backing the killing of wild elephants.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Supreme-Court-puts-Government-on-the-spot-over-human-elephant-conflict/108-356420"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Severe lightning alert for five western and southern districts",
-   "summary": "The Met Department warned of severe lightning tonight in Colombo, Gampaha, Kalutara, Galle and Matara, with some places likely to get over 75 mm of rain and strong gusts at sea.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Severe-lightning-alert-issued-for-five-districts-heavy-rain-expected/108-356455"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Namal criticises Government's farm policy",
-   "summary": "SLPP MP Namal Rajapaksa told Parliament that farmers face low paddy prices and delayed fertiliser, citing food inflation rising to 11.4% in November.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/04/namal-criticises-govt-over-agricultural-policy-rising-food-prices/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Rs. 12bn for local authority machinery",
-   "summary": "A new programme to equip local councils with vehicles and machinery was launched in Colombo, starting with 75 motor graders.",
+   "headline": "Islandwide security for O/L exam",
+   "summary": "Police have put security arrangements in place for the 2026 G.C.E. O/L examination, which runs from 8 to 17 December at 3,519 centres.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Rs-12-000-million-allocated-to-strengthen-local-authorities/108-356458"
+   "url": "https://www.dailymirror.lk/breaking-news/Police-deploy-islandwide-security-for-G-C-E-OL-examination/108-356475"
   },
   {
-   "section": "Politics & Government",
-   "headline": "100 Chinese-funded electric buses by 2028",
-   "summary": "Metro Bus Company officials told a parliamentary committee about 75 e-buses should run by end-2027 and all 100 by April 2028. The Ruwanpura Expressway will stop at Ingiriya after failed feasibility studies, the RDA told the same committee process.",
+   "section": "Top stories",
+   "headline": "Sri Lanka, Indonesia sign defence letter of intent",
+   "summary": "The two countries signed a letter of intent in Jakarta to widen cooperation on military training, maritime security and the defence industry. Their navies will hold first-ever staff talks from 8 to 11 December.",
    "sources": [
     "Newswire",
     "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/04/100-electric-buses-to-be-introduced-in-sri-lanka-under-chinese-grant/"
+   "url": "https://www.newswire.lk/2026/12/04/sri-lanka-and-indonesia-sign-letter-of-intent-on-defence-cooperation/"
   },
   {
-   "section": "Economy & Business",
-   "headline": "ADB approves US$102.5mn for agriculture",
-   "summary": "The package of loans and grants aims to expand long-term credit to at least 670 agri-SMEs and 3,000 smallholder farmers by 2031.",
+   "section": "Top stories",
+   "headline": "Forensic report ordered in Chemmani mass grave case",
+   "summary": "The Jaffna Magistrate directed the Judicial Medical Officer to proceed with a forensic anthropology report on the Chemmani site, with funding already approved. Carbon dating and DNA work will be discussed at a meeting on 14 December.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/04/chemmani-mass-grave-case-jaffna-magistrate-orders-forensic-anthropology-report/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Marathon Parliament sitting on Saturday",
+   "summary": "Parliament will sit from 9.30am to 9pm on 5 December, debating the Sports and Women's Affairs ministry estimates before taking up the Sports Bill.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/business/ADB-approves-US-102-5mn-for-Sri-Lankas-agriculture-sector/215-356446"
+   "url": "https://www.dailymirror.lk/breaking-news/Marathon-Parliament-session-tomorrow/108-356465"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Opposition MP dismisses minister's elephant apology",
+   "summary": "Opposition MP Ajith P. Perera said Minister Wasantha Samarasinghe's regret over his elephant remarks means little without better wildlife management by the Government.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Minister-Wasantha-Samarasinghes-apology-wont-do-any-good-MP/108-356468"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Army says ration allowances not scrapped",
+   "summary": "The Army denied reports that ration allowances were abolished, saying eligible personnel will keep receiving them while it returns to an earlier meal system to ensure balanced nutrition.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Army-denies-abolishing-ration-allowances-for-military-personnel/108-356466"
   },
   {
    "section": "Economy & Business",
-   "headline": "Browns to buy Finlay-linked tea firms in Argentina and US",
-   "summary": "Browns Investments will pay at least US$15mn through its Kenyan arm for three tea and plantation companies, pending Argentine approvals.",
+   "headline": "COPF backs pay revision for PUCSL members",
+   "summary": "Parliament's Committee on Public Finance approved revised pay, gratuities and allowances for the utilities regulator's chairman and members. It also urged the Finance Ministry to build a uniform pay framework across state commissions.",
    "sources": [
-    "Newswire",
-    "Daily Mirror"
+    "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/04/browns-investments-to-acquire-three-tea-companies-in-argentina-and-us-in-us-15-million-deal/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "No power cuts expected in early 2027",
-   "summary": "The National System Operator says it can meet peak demand of about 3,350 MW in the first quarter and plans around 700 MW of battery storage by end-2027.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/04/nso-says-it-expects-to-meet-electricity-demand-without-power-cuts-in-early-2027/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Contaminated chillies kept off the market",
-   "summary": "The Trade Minister said imported dried chillies with aflatoxin will be re-exported or destroyed; only 62 of 221 recent containers have been cleared so far.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Aflatoxin-contaminated-chillies-will-not-be-released-to-market-Minister/108-356459"
+   "url": "https://www.newswire.lk/2026/12/04/copf-approves-pay-revision-proposal-for-pucsl-members/"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Patients stranded as GMOA strike continues",
-   "summary": "Patients in the three affected provinces reported long trips to hospitals with no doctors. A GMOA official in Badulla said he received an anonymous threatening letter urging him to strike.",
+   "headline": "Newborn's body found at Siyambalanduwa Hospital",
+   "summary": "A sanitary worker found the body of a baby girl, believed to be about a day old, in a bag in a hospital toilet. Police are investigating who left the infant there.",
    "sources": [
-    "Newsfirst",
     "Daily Mirror"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/04/%e2%80%9cwe-came-all-this-way-but-there-are-no-doctors%e2%80%9d-patients-bear-the-brunt-of-gmoa-strike"
+   "url": "https://www.dailymirror.lk/breaking-news/Newborn-baby-girls-body-found-in-bag-at-Siyambalanduwa-Hospital/108-356481"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "STF seizes smuggled phones and laptops",
-   "summary": "Five people were arrested in raids including one in Katunayake, with 31 phones and 21 laptops allegedly brought in without paying duty.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/04/stf-seizes-31-mobile-phones-and-21-laptops-in-raids-five-arrested"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Badulla train service to resume by 15 January",
-   "summary": "Repairs to the disaster-damaged upcountry line are expected to let trains reach Badulla again by mid-January.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/04/train-services-to-badulla-expected-to-resume-by-january-15/"
-  },
-  {
-   "section": "Sports",
-   "headline": "Croospulle left out of India tour squads",
-   "summary": "Rising Stars Asia Cup player of the series Lasith Croospulle missed both ODI and T20I squads for India; Wanindu Hasaranga returns to the ODI side.",
+   "headline": "Yal Devi to run daily from 8 December",
+   "summary": "Sri Lanka Railways will operate the Colombo–Kankesanthurai Yal Devi every day instead of three days a week, citing demand and school holidays. Reservations open at 10am on 5 December.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/sports/Croospulle-sidelined-for-Indian-series/322-356450"
+   "url": "https://www.dailymirror.lk/recomended-news/Yal-Devi-train-to-operate-daily-from-December-8/277-356470"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Injured blind elephant moved to Lunugamvehera",
+   "summary": "Wildlife officials relocated 'Haldummulla Rani', a blind elephant wounded by gunfire, to Lunugamvehera National Park and fitted her with a GPS collar to track her recovery.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/04/wildlife-officials-relocate-haldummulla-rani-to-lunugamvehera-national-park/"
   },
   {
    "section": "Sports",
-   "headline": "Former SLC official Janaka Pathirana dies",
-   "summary": "The ex-SLC executive committee member and long-time Kandy Sports Club official passed away in Melbourne.",
+   "headline": "Colombo to host Asian U19 Rugby Championship",
+   "summary": "Sri Lanka will host Hong Kong and Chinese Taipei at the CR&FC ground on 11, 15 and 19 December, with Shan Altaf named captain.",
    "sources": [
-    "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/sports/Ex-SLC-member-Janaka-Pathirana-no-more/322-356452"
+   "url": "https://www.newswire.lk/2026/12/04/sri-lanka-to-host-2026-asian-under-19-rugby-championship-at-crfc-ground/"
   },
   {
    "section": "International",
-   "headline": "El Niño threatens 756 million jobs in Asia-Pacific",
-   "summary": "The ILO warned that a strong El Niño could put a huge share of the region's jobs at risk.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/04/el-ni%c3%b1o-threatens-756-million-jobs-across-asia-and-the-pacific-ilo-warns"
-  },
-  {
-   "section": "International",
-   "headline": "US senators grill Nvidia chief over chips to China",
-   "summary": "Senators questioned Jensen Huang over alleged diversion of AI chips to China, while Bitcoin fell to a two-year low on AI-related encryption fears.",
+   "headline": "Five killed in blast at Russian nuclear research centre",
+   "summary": "An explosives accident at the VNIIEF centre in Sarov killed five workers; officials said it occurred at a non-nuclear facility and posed no radiation risk.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/international/Senators-grill-Nvidia-CEO-Jensen-Huang-over-alleged-AI-chip-diversion-to-China/107-356447"
+   "url": "https://www.dailymirror.lk/international/Five-killed-in-explosives-accident-at-Russian-nuclear-centre-officials-say/107-356480"
   }
  ]
 }

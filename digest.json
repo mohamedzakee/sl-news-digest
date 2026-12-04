@@ -1,211 +1,186 @@
 {
- "generatedAt": 1796366588798,
- "generatedAtText": "Fri 4 Dec 2026, 12:13 PM",
+ "generatedAt": 1796384614304,
+ "generatedAtText": "Fri 4 Dec 2026, 5:13 PM",
  "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "Heavy rain over 100 mm forecast as low-pressure area nears",
-   "summary": "The Met Department says a low-pressure area south-east of the island is moving west toward the southern coast. Rain above 100 mm is likely in the Eastern and Uva provinces and several central and southern districts, with gusty winds and lightning.",
+   "headline": "IMF clears about US$340mn for Sri Lanka",
+   "summary": "The IMF Executive Board completed the seventh review of the Extended Fund Facility, releasing roughly US$340 million and granting three waivers for missed targets. Total disbursements under the US$3bn programme now reach about US$2.7bn.",
    "sources": [
-    "Newswire"
+    "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/04/heavy-rain-above-100-mm-expected-as-low-pressure-area-moves-closer-to-sri-lanka/"
+   "url": "https://www.dailymirror.lk/business/IMF-clears-US-340mn-for-Sri-Lanka/215-356448"
   },
   {
    "section": "Top stories",
-   "headline": "GMOA strikes for 24 hours in three provinces",
-   "summary": "Government doctors began a token strike in the Central, Uva and Eastern provinces at 8 am today, running until 8 am Saturday, as the second phase of action over pay and other demands.",
+   "headline": "Prosecution wraps key submissions in Keheliya medicine case",
+   "summary": "In the Trial-at-Bar against former Health Minister Keheliya Rambukwella and 11 others over allegedly fake immunoglobulin vials, the prosecution argued all accused acted with a common intention and the charges were proved. Submissions continue on Monday.",
    "sources": [
-    "Newsfirst",
-    "Daily Mirror"
+    "Newsfirst"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/GMOA-launches-24-hour-token-strike-in-three-provinces/108-356413"
+   "url": "https://english.newsfirst.lk/2026/12/04/%e2%80%9call-12-accused-acted-together%e2%80%9d-prosecution-makes-strong-submission-in-keheliya-case"
   },
   {
    "section": "Top stories",
-   "headline": "IMF urges end to blanket energy subsidies",
-   "summary": "IMF mission chief Evan Papageorgiou said fuel and electricity support should be targeted at low-income households rather than given to everyone. He also warned against slowing reforms before the programme's final review and flagged rising inflation.",
+   "headline": "Ex-MP Buddhika Pathirana remanded until 18 December",
+   "summary": "The former MP, arrested on Thursday, was remanded by the Matara Magistrate's Court over an alleged Rs. 300 million fraud at the Matara District Co-operative Rural Bank Union.",
    "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/04/imf-explains-why-sri-lanka-must-end-broad-energy-subsidies-%e2%80%9csupport-should-go-to-those-who-need-it%e2%80%9d"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Best November ever for tourist arrivals",
-   "summary": "Sri Lanka received 220,539 visitors in November, a record for the month. The country is on course to pass last year's record of 2.36 million arrivals.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/04/sri-lanka-records-highest-ever-november-tourist-arrivals"
-  },
-  {
-   "section": "Top stories",
-   "headline": "12-hour water cut in Colombo suburbs tonight",
-   "summary": "Water will be cut from 8 pm today to 8 am tomorrow in areas including Nugegoda, Dehiwala, Mount Lavinia, Ratmalana and Moratuwa for maintenance. Residents are advised to store water.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/12-hour-water-cut-in-several-Colombo-suburbs-from-tonight/108-356417"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Lalkantha defends his controversial remarks",
-   "summary": "Agriculture Minister K.D. Lalkantha said he makes provocative statements deliberately to push social change. He also said farmers should not rely on paddy alone and his ministry will promote crops such as corn and kurakkan.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/I-make-controversial-statements-to-change-society-Lalkantha/108-356416"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Colombo MC passes 2027 budget",
-   "summary": "The Colombo Municipal Council approved its 2027 budget by a majority of eight votes.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/04/colombo-municipal-councils-2027-budget-passed-with-majority-of-8-votes/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Sajith questions Kaduwela MC over fire services",
-   "summary": "Opposition Leader Sajith Premadasa asked why the Kaduwela Municipal Council has no firefighting unit despite earning about Rs. 1.8 billion in revenue.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/04/rs-1-8-billion-in-revenue-but-no-firefighting-unit-sajith-questions-kaduwela-mc/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Third school term ends today",
-   "summary": "Government schools close for the term today, and the new academic year begins on 4 January.",
-   "sources": [
-    "Newswire",
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/04/third-school-term-of-2026-ends-today-new-academic-year-to-begin-on-january-4"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Urea shipments arrive from China",
-   "summary": "Two ships carrying about 60,000 tonnes of urea in total are unloading at Colombo Port for the Maha season. Officials say about 100,000 tonnes have already gone to farmers.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/04/two-ships-carrying-60-000-metric-tons-of-urea-fertilizer-arrive-from-china"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Land given to 23 investors for Rs. 3.7bn projects",
-   "summary": "Plots in regional industrial estates in four provinces were leased for 35 years to 23 investors. The projects are expected to create 953 direct jobs.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/04/land-allocated-to-23-investors-for-rs-3-7-billion-in-new-industrial-projects/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Central Bank warns of fake AI videos of Governor",
-   "summary": "The CBSL says AI-generated videos and adverts on social media are impersonating the Governor to push misleading investment schemes. It urged the public to verify information through official channels.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/04/central-bank-warns-of-fake-ai-generated-videos-impersonating-cbsl-governor/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Rupee edges up against the dollar",
-   "summary": "The rupee appreciated slightly against the US dollar in today's Central Bank rates.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/04/dollar-rate-today-sri-lankan-rupee-appreciates-slightly-against-usd-6/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Madampe shooting linked to drug rivalry",
-   "summary": "Police say yesterday's shooting near a school in Madampe stemmed from a clash between rival drug gangs. The 27-year-old victim from Negombo is in intensive care.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/04/shooting-near-st-sebastian-s-school-in-madampe-linked-to-rival-drug-traffickers"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Ananda Palitha remanded until 11 December",
-   "summary": "The SJB trade union leader, accused of misusing Rs. 3.1 million in CPC staff overtime payments, had his remand extended by the Colombo Magistrate, who will rule on bail next week.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/04/sjb-tu-leader-ananda-palitha-further-remanded-until-december-11/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Woman accused of stabbing Kaduwela Mayor stays in remand",
-   "summary": "The 40-year-old suspect in the 1 December attack on Mayor Ranjan Jayalal was remanded until 11 December.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/04/woman-accused-of-attacking-kaduwela-mayor-further-remanded/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Audit finds cancer drug delays at Apeksha Hospital",
-   "summary": "A National Audit Office report says some essential medicines reached Maharagama Apeksha Hospital up to 281 days late, forcing reliance on donations. Thirteen of 42 drugs reviewed never arrived.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Apeksha-Hospital-cancer-patients-depend-on-donations-due-to-drug-shortages/108-356409"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Fishers and navy told to stay alert",
-   "summary": "With the low-pressure system approaching, naval and fishing communities have been advised to remain vigilant at sea.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/04/low-pressure-system-naval-and-fishing-communities-advised-to-remain-vigilant/"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Four tourists rescued off southern beaches",
-   "summary": "Four foreign tourists were saved from drowning off Ahungalla and Hikkaduwa.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/04/four-foreign-tourists-rescued-from-drowning-off-ahungalla-and-hikkaduwa-beaches/"
-  },
-  {
-   "section": "Sports",
-   "headline": "Tharanga questions SLC over Lahiru Kumara",
-   "summary": "Former chief selector Upul Tharanga criticised SLC for reportedly keeping the fit fast bowler out of domestic four-day cricket, noting the next Test is not until February.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/04/fit-but-not-allowed-to-play-domestic-cricket-tharanga-questions-slc-over-lahiru-kumara/"
-  },
-  {
-   "section": "Sports",
-   "headline": "Kaitlyn De Zilwa breaks national swim record",
-   "summary": "The swimmer broke a Sri Lankan record that had stood for about a decade.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/04/sri-lankas-kaitlyn-de-zilwa-breaks-decade-old-national-swimming-record/"
-  },
-  {
-   "section": "International",
-   "headline": "Indonesia finds rare earths worth over $200bn",
-   "summary": "Indonesia's president announced the discovery of rare earth reserves valued at more than US$200 billion.",
-   "sources": [
-    "Newsfirst",
     "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/04/indonesia-discovers-over-200-bn-in-rare-earth-reserves"
+   "url": "https://www.dailymirror.lk/breaking-news/Buddhika-Pathirana-remanded-until-December-18/108-356463"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Supreme Court presses Government on human-elephant conflict",
+   "summary": "Hearing several rights petitions, the court asked the state to explain its conflict committee's goals and timeline, report on the Animal Welfare Bill and on steps to stop train collisions with elephants; the case returns on 3 March. Separately, Minister Wasantha Samarasinghe expressed regret over remarks read as backing the killing of wild elephants.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Supreme-Court-puts-Government-on-the-spot-over-human-elephant-conflict/108-356420"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Severe lightning alert for five western and southern districts",
+   "summary": "The Met Department warned of severe lightning tonight in Colombo, Gampaha, Kalutara, Galle and Matara, with some places likely to get over 75 mm of rain and strong gusts at sea.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Severe-lightning-alert-issued-for-five-districts-heavy-rain-expected/108-356455"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Namal criticises Government's farm policy",
+   "summary": "SLPP MP Namal Rajapaksa told Parliament that farmers face low paddy prices and delayed fertiliser, citing food inflation rising to 11.4% in November.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/04/namal-criticises-govt-over-agricultural-policy-rising-food-prices/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Rs. 12bn for local authority machinery",
+   "summary": "A new programme to equip local councils with vehicles and machinery was launched in Colombo, starting with 75 motor graders.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Rs-12-000-million-allocated-to-strengthen-local-authorities/108-356458"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "100 Chinese-funded electric buses by 2028",
+   "summary": "Metro Bus Company officials told a parliamentary committee about 75 e-buses should run by end-2027 and all 100 by April 2028. The Ruwanpura Expressway will stop at Ingiriya after failed feasibility studies, the RDA told the same committee process.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/04/100-electric-buses-to-be-introduced-in-sri-lanka-under-chinese-grant/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "ADB approves US$102.5mn for agriculture",
+   "summary": "The package of loans and grants aims to expand long-term credit to at least 670 agri-SMEs and 3,000 smallholder farmers by 2031.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/business/ADB-approves-US-102-5mn-for-Sri-Lankas-agriculture-sector/215-356446"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Browns to buy Finlay-linked tea firms in Argentina and US",
+   "summary": "Browns Investments will pay at least US$15mn through its Kenyan arm for three tea and plantation companies, pending Argentine approvals.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/04/browns-investments-to-acquire-three-tea-companies-in-argentina-and-us-in-us-15-million-deal/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "No power cuts expected in early 2027",
+   "summary": "The National System Operator says it can meet peak demand of about 3,350 MW in the first quarter and plans around 700 MW of battery storage by end-2027.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/04/nso-says-it-expects-to-meet-electricity-demand-without-power-cuts-in-early-2027/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Contaminated chillies kept off the market",
+   "summary": "The Trade Minister said imported dried chillies with aflatoxin will be re-exported or destroyed; only 62 of 221 recent containers have been cleared so far.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Aflatoxin-contaminated-chillies-will-not-be-released-to-market-Minister/108-356459"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Patients stranded as GMOA strike continues",
+   "summary": "Patients in the three affected provinces reported long trips to hospitals with no doctors. A GMOA official in Badulla said he received an anonymous threatening letter urging him to strike.",
+   "sources": [
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/04/%e2%80%9cwe-came-all-this-way-but-there-are-no-doctors%e2%80%9d-patients-bear-the-brunt-of-gmoa-strike"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "STF seizes smuggled phones and laptops",
+   "summary": "Five people were arrested in raids including one in Katunayake, with 31 phones and 21 laptops allegedly brought in without paying duty.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/04/stf-seizes-31-mobile-phones-and-21-laptops-in-raids-five-arrested"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Badulla train service to resume by 15 January",
+   "summary": "Repairs to the disaster-damaged upcountry line are expected to let trains reach Badulla again by mid-January.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/04/train-services-to-badulla-expected-to-resume-by-january-15/"
+  },
+  {
+   "section": "Sports",
+   "headline": "Croospulle left out of India tour squads",
+   "summary": "Rising Stars Asia Cup player of the series Lasith Croospulle missed both ODI and T20I squads for India; Wanindu Hasaranga returns to the ODI side.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/sports/Croospulle-sidelined-for-Indian-series/322-356450"
+  },
+  {
+   "section": "Sports",
+   "headline": "Former SLC official Janaka Pathirana dies",
+   "summary": "The ex-SLC executive committee member and long-time Kandy Sports Club official passed away in Melbourne.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/sports/Ex-SLC-member-Janaka-Pathirana-no-more/322-356452"
+  },
+  {
+   "section": "International",
+   "headline": "El Niño threatens 756 million jobs in Asia-Pacific",
+   "summary": "The ILO warned that a strong El Niño could put a huge share of the region's jobs at risk.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/04/el-ni%c3%b1o-threatens-756-million-jobs-across-asia-and-the-pacific-ilo-warns"
+  },
+  {
+   "section": "International",
+   "headline": "US senators grill Nvidia chief over chips to China",
+   "summary": "Senators questioned Jensen Huang over alleged diversion of AI chips to China, while Bitcoin fell to a two-year low on AI-related encryption fears.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/international/Senators-grill-Nvidia-CEO-Jensen-Huang-over-alleged-AI-chip-diversion-to-China/107-356447"
   }
  ]
 }

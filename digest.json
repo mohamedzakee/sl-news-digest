@@ -1,214 +1,156 @@
 {
- "generatedAt": 1796452990566,
- "generatedAtText": "Sat 5 Dec 2026, 12:13 PM",
+ "generatedAt": 1796470988466,
+ "generatedAtText": "Sat 5 Dec 2026, 5:13 PM",
  "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "119 foreigners held in Colombo cybercrime raids",
-   "summary": "Police arrested 79 Vietnamese, 38 Chinese and 2 Cambodian nationals in Colombo raids over suspected cybercrime, seizing hundreds of computers and over 1,000 phones. The Public Security Minister told Parliament the suspects were due in court today.",
+   "headline": "MP Archchuna resigns from Parliament",
+   "summary": "Independent Jaffna MP Ramanathan Archchuna announced his resignation; no official reason was given, but a Court of Appeal petition challenging his 2024 eligibility resumes on 16 December. His lawyer Kaushalya Narendran, next on the preference list, is expected to succeed him.",
    "sources": [
     "Newswire",
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/119-foreign-nationals-arrested-in-cybercrime-raid-in-Colombo/108-356493"
+   "url": "https://www.newswire.lk/2026/12/05/why-did-archchuna-resign-court-case-and-likely-successor-in-focus/"
   },
   {
    "section": "Top stories",
-   "headline": "169kg of heroin found under Kelaniya house floor",
-   "summary": "Western Province North Crime Division officers acting on a tip-off found 169kg of heroin hidden beneath the tiled bedroom floor of a house in Kohalwila, Kelaniya. A 48-year-old resident was arrested.",
+   "headline": "IMF backs follow-up programme as bailout nears end",
+   "summary": "After the seventh review released US$340 million (about US$2.7 billion in total), the IMF mission chief said a successor programme could keep reforms on track once the current facility ends in March. Five of 17 structural benchmarks were missed, including the electricity tariff methodology and Aswesuma recertification.",
    "sources": [
-    "Newswire",
     "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/05/beneath-the-tiles-169-kg-of-heroin-uncovered-in-kelaniya-house-video/"
+   "url": "https://www.dailymirror.lk/latest-news/IMF-sets-out-case-for-follow-up-programme-as-Sri-Lanka-bailout-nears-end/342-356526"
   },
   {
    "section": "Top stories",
-   "headline": "Harshitha Samarawickrama named women's captain",
-   "summary": "Sri Lanka Cricket appointed Harshitha Samarawickrama captain of the women's ODI and T20I sides, replacing Chamari Athapaththu, who stays in the squad as a mentor. Her first assignment is Australia's upcoming tour.",
+   "headline": "Doctors' strike disrupts hospitals in three provinces",
+   "summary": "A GMOA 24-hour token strike, joined by government dental surgeons, halted clinics and outpatient services in Uva, Central and Eastern provinces, with emergency care maintained. The unions say the 2027 Budget failed to meet their demands.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Patients-turned-away-as-doctors-strike-disrupts-hospital-services-in-three-provinces/108-356477"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Amber heavy-rain alert; Deduru Oya gates opened",
+   "summary": "The Met Department warned of over 100mm of rain in parts of Eastern and Uva provinces and several central and southern districts until 10:30 AM on 6 December. Six Deduru Oya spill gates were opened as inflows rose, and downstream residents were told to stay alert.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/05/weather-amber-level-advisory-for-heavy-rain-issued/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "SLBFE reopens Israel jobs portal on 8 December",
+   "summary": "Men aged 25 to 50 can apply online for manufacturing jobs in Israel from noon on 8 December, with the first 8,000 applications accepted.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/SLBFE-to-reopen-portal-for-Israel-jobs-on-December-8/108-356527"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Navy Chief of Staff retires",
+   "summary": "Rear Admiral Ravindra Tissera retired on his 55th birthday after more than three decades of service, receiving a guard of honour.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Navy-Chief-of-Staff-retires-on-his-55th-birthday/108-356541"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "CoPF approves Rs. 31.8bn transport estimate",
+   "summary": "The Committee on Public Finance cleared a supplementary estimate for the Ruwanpura Expressway's first phase, the Central Expressway's Kurunegala–Dambulla section and rural roads.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/05/rs-31-8-billion-supplementary-estimate-approved-by-copf-for-development-projects/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Harin urges SriLankan to restore staff benefits",
+   "summary": "Former minister Harin Fernando backed SriLankan Airlines staff seeking restoration of pandemic-era cuts; the flight attendants' union has set a 7 December deadline before possible industrial action.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/05/harin-backs-srilankan-airlines-staff-urges-management-to-restore-cut-benefits/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Inflation to ease by late 2027, says deputy minister",
+   "summary": "Deputy Finance Minister Anil Jayantha Fernando said inflation, driven by the Middle East conflict and high fuel prices, may stay elevated for months before returning to the 5% target in the second half of 2027.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/latest-news/Inflation-to-ease-by-second-half-of-2027-Anil-Jayantha/342-356513"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "23 investors get land for Rs. 3.7bn industrial projects",
+   "summary": "The industry ministry handed over 35-year leases in regional industrial estates across four provinces, for projects expected to create 953 jobs.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Over-20-investors-receive-land-for-Rs-3-7bn-industrial-projects/108-356521"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Plan to double fish export revenue by 2030",
+   "summary": "The government has set a target to double earnings from fish exports by the end of the decade.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/05/sri-lanka-targets-doubling-fish-export-revenue-by-2030/"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "One lane reopens on Kandy–Mahiyanganaya road",
+   "summary": "Following this morning's rockfall, authorities have reopened one lane to traffic while clearing continues.",
    "sources": [
     "Newswire",
+    "Newsfirst"
+   ],
+   "url": "https://www.newswire.lk/2026/12/05/one-lane-reopened-on-kandy-mahiyanganaya-road-after-rockfall/"
+  },
+  {
+   "section": "Sports",
+   "headline": "Rumesh Tharanga sets National Games javelin record",
+   "summary": "Rumesh Tharanga threw 81.94m in qualifying at the 50th National Sports Festival, a meet record, to reach tomorrow's final. Rasara Wijesuriya won the first gold of the golden-jubilee athletics.",
+   "sources": [
     "Newsfirst",
     "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/05/harshitha-samarawickrama-replaces-chamari-athapaththu-as-sri-lanka-captain/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Met chief warns of El Niño water shortages",
-   "summary": "The Meteorology Director General warned of possible months-long water shortages as a very strong El Niño brings hotter, drier weather in early 2027. The North, North Central and East face the greatest drought risk if monsoon rains fall short.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Drought-fears-grow-as-powerful-El-Niño-grips-Sri-Lanka/108-356476"
-  },
-  {
-   "section": "Top stories",
-   "headline": "SC orders Borella officers to pay for custodial torture",
-   "summary": "The Supreme Court found two Borella police officers violated a young man's rights by torturing him in custody in 2024, ordering them to pay Rs. 700,000 personally. The IGP must also open a criminal probe under the anti-torture law within three months.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Supreme-Court-orders-police-officers-to-pay-Rs-700-000-for-torturing-suspect-in-custody/108-356471"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Sri Lanka elected vice-president of landmine convention",
-   "summary": "Sri Lanka was elected a vice-president of the global Mine Ban Convention's meeting of states parties.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/05/sri-lanka-elected-vice-president-of-global-landmine-convention/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Officials train in India on digital tax and cyber fraud",
-   "summary": "Twenty-five Sri Lankan officials are undergoing training in India covering areas from digital taxation to cyber fraud.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/05/digital-taxation-to-cyber-fraud-25-sri-lankan-officials-undergo-training-in-india/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Litro gas prices unchanged for December",
-   "summary": "Litro Gas said domestic LP gas prices will stay the same this month.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Litro-Gas-prices-remain-unchanged-for-December/108-356491"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "9% rise in power demand prompts renewables call",
-   "summary": "A 9% increase in electricity demand has prompted calls to speed up renewable energy expansion.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/05/9-rise-in-electricity-demand-sparks-call-for-renewable-energy-expansion"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Talks with eBay to boost SME exports",
-   "summary": "Sri Lanka is exploring a partnership with eBay to help small and medium enterprises sell abroad online.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/05/sri-lanka-explores-partnership-with-ebay-to-boost-sme-digital-exports/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Puttalam Salt to focus on high-value products",
-   "summary": "Puttalam Salt Limited plans to modernise and shift towards higher-value salt production.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Puttalam-Salt-Limited-to-focus-on-high-value-salt-production-modernisation/108-356486"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Man killed after Kalutara musical show",
-   "summary": "A 43-year-old man died after allegedly being struck with an iron bar as a musical show at the Kalutara Municipal Council grounds wound down early today. No arrests yet; a Kosgoda resident has been linked to the attack.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Musical-show-ends-in-fatal-clash-in-Kalutara/108-356484"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "60-year-old killed in Mahawa axe attack",
-   "summary": "A man from Divullewa died in an axe attack during a clash between two groups in Yaddigama, Mahawa; another person was injured. Two suspects were arrested.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/05/60-year-old-man-killed-in-mahawa-clash"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Woman, 74, dies in Beruwala house fire",
-   "summary": "A 74-year-old woman died when fire broke out at a house in Beruwala.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/05/74-year-old-woman-dies-in-beruwala-house-fire/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "1,218 dengue cases in first three days of December",
-   "summary": "Health authorities recorded 1,218 dengue cases in just the first three days of the month.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/05/1-218-dengue-cases-reported-in-first-three-days-of-december"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Heavy rain over 100mm forecast",
-   "summary": "The Met Department expects over 100mm of rain in parts of Eastern and Uva provinces and several districts including Polonnaruwa, Hambantota, Matale and Nuwara Eliya. A low-pressure area is moving towards the south coast, and seas from Batticaloa to Galle may turn rough.",
-   "sources": [
-    "Newswire",
-    "Newsfirst"
-   ],
-   "url": "https://www.newswire.lk/2026/12/05/weather-heavy-showers-expected-across-several-provinces-today/"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Rockfall blocks Kandy–Mahiyanganaya road",
-   "summary": "A landslide and rockfall blocked the Kandy–Mahiyanganaya road this morning; authorities have begun clearing it.",
-   "sources": [
-    "Newswire",
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/05/authorities-begin-clearing-kandymahiyanganayaroad-after-landlside"
+   "url": "https://english.newsfirst.lk/2026/12/05/rumesh-tharanga-sets-new-meet-record-at-50th-national-games-2026"
   },
   {
    "section": "Sports",
-   "headline": "Women win first Carrom World Championship team title",
-   "summary": "Sri Lanka's women beat India 2–1 in the team final in Italy for their first world title; the men's team took silver.",
+   "headline": "PM Harini honours title-winning teams",
+   "summary": "PM Harini Amarasuriya honoured the women's and Sri Lanka A teams after their recent titles; players are receiving Rs. 1.25 million each.",
    "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-women-make-history-with-first-Carrom-World-Championship-title/108-356490"
-  },
-  {
-   "section": "Sports",
-   "headline": "Rs. 1.25m reward for Sri Lanka A and women's players",
-   "summary": "Players from the Sri Lanka 'A' and women's teams will each receive Rs. 1.25 million following their recent title wins.",
-   "sources": [
+    "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/05/sri-lanka-a-sri-lanka-womens-team-players-rewarded-with-rs-1-25-million-each/"
-  },
-  {
-   "section": "Sports",
-   "headline": "Sri Lanka to host Asia Rugby U19 Championship",
-   "summary": "Sri Lanka will stage the Asia Rugby Under-19 Championship at the CR&FC grounds.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/sports/Sri-Lanka-to-host-Asia-Rugby-Under-19-Championship/244-356494"
+   "url": "https://www.dailymirror.lk/breaking-news/Harini-honours-womens-and-Sri-Lanka-A-teams-after-title-wins/108-356539"
   },
   {
    "section": "International",
-   "headline": "US F-16 crashes near Strait of Hormuz",
-   "summary": "A US fighter jet went down near the Strait of Hormuz; the pilot was rescued.",
+   "headline": "Trump names Mike Waltz press secretary",
+   "summary": "US President Donald Trump appointed UN ambassador Mike Waltz as White House press secretary.",
    "sources": [
-    "Newswire",
-    "Daily Mirror"
+    "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/international/Pilot-rescued-after-US-fighter-jet-went-down-near-Strait-of-Hormuz/107-356483"
+   "url": "https://www.newswire.lk/2026/12/05/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/"
   },
   {
    "section": "International",
-   "headline": "26 dead in China highway tunnel fire",
-   "summary": "A vehicle fire in a highway tunnel in eastern China killed 26 people.",
+   "headline": "US Supreme Court won't halt firing-squad execution",
+   "summary": "The court declined to stop the execution of the Fort Hood attacker by firing squad.",
    "sources": [
-    "Daily Mirror"
+    "Daily Mirror",
+    "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/international/26-dead-following-vehicle-fire-in-East-China-highway-tunnel/107-356489"
+   "url": "https://www.dailymirror.lk/international/US-Supreme-Court-will-not-stop-Fort-Hood-attackers-execution/107-356538"
   }
  ]
 }

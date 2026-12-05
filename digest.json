@@ -1,156 +1,111 @@
 {
- "generatedAt": 1796470988466,
- "generatedAtText": "Sat 5 Dec 2026, 5:13 PM",
+ "generatedAt": 1796488981645,
+ "generatedAtText": "Sat 5 Dec 2026, 10:13 PM",
  "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "MP Archchuna resigns from Parliament",
-   "summary": "Independent Jaffna MP Ramanathan Archchuna announced his resignation; no official reason was given, but a Court of Appeal petition challenging his 2024 eligibility resumes on 16 December. His lawyer Kaushalya Narendran, next on the preference list, is expected to succeed him.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/05/why-did-archchuna-resign-court-case-and-likely-successor-in-focus/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "IMF backs follow-up programme as bailout nears end",
-   "summary": "After the seventh review released US$340 million (about US$2.7 billion in total), the IMF mission chief said a successor programme could keep reforms on track once the current facility ends in March. Five of 17 structural benchmarks were missed, including the electricity tariff methodology and Aswesuma recertification.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/latest-news/IMF-sets-out-case-for-follow-up-programme-as-Sri-Lanka-bailout-nears-end/342-356526"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Doctors' strike disrupts hospitals in three provinces",
-   "summary": "A GMOA 24-hour token strike, joined by government dental surgeons, halted clinics and outpatient services in Uva, Central and Eastern provinces, with emergency care maintained. The unions say the 2027 Budget failed to meet their demands.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Patients-turned-away-as-doctors-strike-disrupts-hospital-services-in-three-provinces/108-356477"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Amber heavy-rain alert; Deduru Oya gates opened",
-   "summary": "The Met Department warned of over 100mm of rain in parts of Eastern and Uva provinces and several central and southern districts until 10:30 AM on 6 December. Six Deduru Oya spill gates were opened as inflows rose, and downstream residents were told to stay alert.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/05/weather-amber-level-advisory-for-heavy-rain-issued/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "SLBFE reopens Israel jobs portal on 8 December",
-   "summary": "Men aged 25 to 50 can apply online for manufacturing jobs in Israel from noon on 8 December, with the first 8,000 applications accepted.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/SLBFE-to-reopen-portal-for-Israel-jobs-on-December-8/108-356527"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Navy Chief of Staff retires",
-   "summary": "Rear Admiral Ravindra Tissera retired on his 55th birthday after more than three decades of service, receiving a guard of honour.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Navy-Chief-of-Staff-retires-on-his-55th-birthday/108-356541"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "CoPF approves Rs. 31.8bn transport estimate",
-   "summary": "The Committee on Public Finance cleared a supplementary estimate for the Ruwanpura Expressway's first phase, the Central Expressway's Kurunegala–Dambulla section and rural roads.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/05/rs-31-8-billion-supplementary-estimate-approved-by-copf-for-development-projects/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Harin urges SriLankan to restore staff benefits",
-   "summary": "Former minister Harin Fernando backed SriLankan Airlines staff seeking restoration of pandemic-era cuts; the flight attendants' union has set a 7 December deadline before possible industrial action.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/05/harin-backs-srilankan-airlines-staff-urges-management-to-restore-cut-benefits/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Inflation to ease by late 2027, says deputy minister",
-   "summary": "Deputy Finance Minister Anil Jayantha Fernando said inflation, driven by the Middle East conflict and high fuel prices, may stay elevated for months before returning to the 5% target in the second half of 2027.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/latest-news/Inflation-to-ease-by-second-half-of-2027-Anil-Jayantha/342-356513"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "23 investors get land for Rs. 3.7bn industrial projects",
-   "summary": "The industry ministry handed over 35-year leases in regional industrial estates across four provinces, for projects expected to create 953 jobs.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Over-20-investors-receive-land-for-Rs-3-7bn-industrial-projects/108-356521"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Plan to double fish export revenue by 2030",
-   "summary": "The government has set a target to double earnings from fish exports by the end of the decade.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/05/sri-lanka-targets-doubling-fish-export-revenue-by-2030/"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "One lane reopens on Kandy–Mahiyanganaya road",
-   "summary": "Following this morning's rockfall, authorities have reopened one lane to traffic while clearing continues.",
-   "sources": [
-    "Newswire",
-    "Newsfirst"
-   ],
-   "url": "https://www.newswire.lk/2026/12/05/one-lane-reopened-on-kandy-mahiyanganaya-road-after-rockfall/"
-  },
-  {
-   "section": "Sports",
-   "headline": "Rumesh Tharanga sets National Games javelin record",
-   "summary": "Rumesh Tharanga threw 81.94m in qualifying at the 50th National Sports Festival, a meet record, to reach tomorrow's final. Rasara Wijesuriya won the first gold of the golden-jubilee athletics.",
+   "headline": "Parliament passes Sri Lanka Cricket Bill",
+   "summary": "After an evening debate, Parliament approved the Sri Lanka Cricket Bill with amendments and without a vote; the law aims to overhaul cricket administration and governance following corruption concerns. Sports Minister Sunil Gamage said further amendments would follow soon.",
    "sources": [
     "Newsfirst",
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/05/sri-lanka-cricket-bill-passed-in-parliament-with-amendments-without-a-vote"
+  },
+  {
+   "section": "Top stories",
+   "headline": "More details on 187kg Kiribathgoda heroin bust",
+   "summary": "Police say over 187kg of heroin was found in an underground bunker at a house in Koholwila, Kiribathgoda. Three suspects are now in custody, including one stopped at Katunayake airport while allegedly trying to leave the country.",
+   "sources": [
+    "Newswire",
     "Daily Mirror"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/05/rumesh-tharanga-sets-new-meet-record-at-50th-national-games-2026"
+   "url": "https://www.newswire.lk/2026/12/05/massive-heroin-bust-underground-bunker-airport-arrest-police-release-more-details/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Over 1,000 foreigners arrested in cybercrime crackdown this year",
+   "summary": "Police said more than 1,000 foreign nationals have been arrested this year in cybercrime and immigration operations, with suspects linked to six countries including China, Vietnam and India. This follows today's Colombo raid in which 119 foreigners were detained.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/05/over-1-000-foreign-nationals-arrested-six-countries-identified-in-cybercrime-investigations"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Anojan, once facing death sentence in Saudi Arabia, freed",
+   "summary": "Anojan Sivarasa has been released from Saudi custody and is due to land at Katunayake on Sunday morning. The Deputy Foreign Minister credited sustained legal and diplomatic efforts.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/05/sri-lankas-anojan-who-faced-death-sentence-in-saudi-arabia-released-from-custody-returning-home-sunday/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Election Commission notified of Archchuna vacancy",
+   "summary": "Parliament's Secretary-General formally informed the Election Commission of the Jaffna seat vacated by MP Ramanathan Archchuna, starting the process to name his successor.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Election-Commission-notified-of-Archchunas-parliamentary-vacancy/108-356545"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "New Navy Chief of Staff appointed",
+   "summary": "President Dissanayake named Rear Admiral Dammika Wijewardana, also the Navy's Chief Hydrographer, as Navy Chief of Staff with immediate effect, after his predecessor retired today.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Rear-Admiral-Dammika-Wijewardana-appointed-Navy-Chief-of-Staff/108-356544"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Higher thresholds for Cabinet approval of public contracts",
+   "summary": "The National Procurement Commission raised the contract values that require Cabinet approval and widened community participation in regional projects, citing rising material costs and the need for faster procurement.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/05/government-relaxes-financial-limits-for-awarding-public-contracts/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Man shot dead in Matara",
+   "summary": "Two gunmen on a motorcycle shot a rider on Beach Road, Eliyakanda in Matara; he later died in hospital.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/05/one-killed-in-shooting-in-matara/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Police set rules for festive-season shows",
+   "summary": "Organisers of concerts and carnivals must get police permits for loudspeakers, which are allowed only until 10 PM on weekdays and later on weekends; violators risk equipment seizure.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/05/festive-season-musical-shows-police-announce-guidelines-and-time-limits/"
   },
   {
    "section": "Sports",
-   "headline": "PM Harini honours title-winning teams",
-   "summary": "PM Harini Amarasuriya honoured the women's and Sri Lanka A teams after their recent titles; players are receiving Rs. 1.25 million each.",
+   "headline": "Weekly fair venues to double as sports halls",
+   "summary": "The Deputy Sports Minister told Parliament that weekly market premises will host indoor sports such as netball and martial arts on non-market days, with outdoor gym equipment also planned.",
    "sources": [
-    "Daily Mirror",
-    "Newswire"
+    "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Harini-honours-womens-and-Sri-Lanka-A-teams-after-title-wins/108-356539"
+   "url": "https://www.dailymirror.lk/breaking-news/Weekly-fair-premises-to-host-sports-activities-on-non-market-days/108-356548"
   },
   {
    "section": "International",
-   "headline": "Trump names Mike Waltz press secretary",
-   "summary": "US President Donald Trump appointed UN ambassador Mike Waltz as White House press secretary.",
+   "headline": "Militants attack Pakistan's Reko Diq mine",
+   "summary": "Five people were killed and around 30 workers, including foreigners, taken hostage in an attack on the Balochistan mining project claimed by a separatist group.",
    "sources": [
-    "Newswire"
+    "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/05/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/"
-  },
-  {
-   "section": "International",
-   "headline": "US Supreme Court won't halt firing-squad execution",
-   "summary": "The court declined to stop the execution of the Fort Hood attacker by firing squad.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/international/US-Supreme-Court-will-not-stop-Fort-Hood-attackers-execution/107-356538"
+   "url": "https://www.dailymirror.lk/international/Five-killed-and-foreign-hostages-seized-in-militant-attack-on-Pakistan-mine/107-356549"
   }
  ]
 }

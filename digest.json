@@ -1,136 +1,214 @@
 {
- "generatedAt": 1796402589006,
- "generatedAtText": "Fri 4 Dec 2026, 10:20 PM",
+ "generatedAt": 1796452990566,
+ "generatedAtText": "Sat 5 Dec 2026, 12:13 PM",
  "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "Amber advisory as low-pressure area nears south coast",
-   "summary": "The Met Department warned that a low-pressure system south-east of the island may track west near the southern coast, bringing showers to several provinces until 5 December. Seas from Batticaloa to Galle and Colombo to Kankesanthurai may turn rough with gusts up to 55 kmph, and fishers are urged to stay alert.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/04/amber-advisory-issued-as-low-pressure-area-moves-towards-southern-coast/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Police seek suspect in 333kg 'Ice' haul",
-   "summary": "Police appealed for public help to trace a man wanted over the seizure of more than 333kg of crystal methamphetamine in Mirissa on 28 November. The Police Narcotics Bureau is leading the probe.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Police-widen-hunt-for-suspect-linked-to-333kg-Ice-seizure/108-356474"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Islandwide security for O/L exam",
-   "summary": "Police have put security arrangements in place for the 2026 G.C.E. O/L examination, which runs from 8 to 17 December at 3,519 centres.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Police-deploy-islandwide-security-for-G-C-E-OL-examination/108-356475"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Sri Lanka, Indonesia sign defence letter of intent",
-   "summary": "The two countries signed a letter of intent in Jakarta to widen cooperation on military training, maritime security and the defence industry. Their navies will hold first-ever staff talks from 8 to 11 December.",
+   "headline": "119 foreigners held in Colombo cybercrime raids",
+   "summary": "Police arrested 79 Vietnamese, 38 Chinese and 2 Cambodian nationals in Colombo raids over suspected cybercrime, seizing hundreds of computers and over 1,000 phones. The Public Security Minister told Parliament the suspects were due in court today.",
    "sources": [
     "Newswire",
     "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/04/sri-lanka-and-indonesia-sign-letter-of-intent-on-defence-cooperation/"
+   "url": "https://www.dailymirror.lk/breaking-news/119-foreign-nationals-arrested-in-cybercrime-raid-in-Colombo/108-356493"
   },
   {
    "section": "Top stories",
-   "headline": "Forensic report ordered in Chemmani mass grave case",
-   "summary": "The Jaffna Magistrate directed the Judicial Medical Officer to proceed with a forensic anthropology report on the Chemmani site, with funding already approved. Carbon dating and DNA work will be discussed at a meeting on 14 December.",
+   "headline": "169kg of heroin found under Kelaniya house floor",
+   "summary": "Western Province North Crime Division officers acting on a tip-off found 169kg of heroin hidden beneath the tiled bedroom floor of a house in Kohalwila, Kelaniya. A 48-year-old resident was arrested.",
    "sources": [
-    "Newswire"
+    "Newswire",
+    "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/04/chemmani-mass-grave-case-jaffna-magistrate-orders-forensic-anthropology-report/"
+   "url": "https://www.newswire.lk/2026/12/05/beneath-the-tiles-169-kg-of-heroin-uncovered-in-kelaniya-house-video/"
   },
   {
-   "section": "Politics & Government",
-   "headline": "Marathon Parliament sitting on Saturday",
-   "summary": "Parliament will sit from 9.30am to 9pm on 5 December, debating the Sports and Women's Affairs ministry estimates before taking up the Sports Bill.",
+   "section": "Top stories",
+   "headline": "Harshitha Samarawickrama named women's captain",
+   "summary": "Sri Lanka Cricket appointed Harshitha Samarawickrama captain of the women's ODI and T20I sides, replacing Chamari Athapaththu, who stays in the squad as a mentor. Her first assignment is Australia's upcoming tour.",
+   "sources": [
+    "Newswire",
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/05/harshitha-samarawickrama-replaces-chamari-athapaththu-as-sri-lanka-captain/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Met chief warns of El Niño water shortages",
+   "summary": "The Meteorology Director General warned of possible months-long water shortages as a very strong El Niño brings hotter, drier weather in early 2027. The North, North Central and East face the greatest drought risk if monsoon rains fall short.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Marathon-Parliament-session-tomorrow/108-356465"
+   "url": "https://www.dailymirror.lk/breaking-news/Drought-fears-grow-as-powerful-El-Niño-grips-Sri-Lanka/108-356476"
+  },
+  {
+   "section": "Top stories",
+   "headline": "SC orders Borella officers to pay for custodial torture",
+   "summary": "The Supreme Court found two Borella police officers violated a young man's rights by torturing him in custody in 2024, ordering them to pay Rs. 700,000 personally. The IGP must also open a criminal probe under the anti-torture law within three months.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Supreme-Court-orders-police-officers-to-pay-Rs-700-000-for-torturing-suspect-in-custody/108-356471"
   },
   {
    "section": "Politics & Government",
-   "headline": "Opposition MP dismisses minister's elephant apology",
-   "summary": "Opposition MP Ajith P. Perera said Minister Wasantha Samarasinghe's regret over his elephant remarks means little without better wildlife management by the Government.",
+   "headline": "Sri Lanka elected vice-president of landmine convention",
+   "summary": "Sri Lanka was elected a vice-president of the global Mine Ban Convention's meeting of states parties.",
    "sources": [
-    "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Minister-Wasantha-Samarasinghes-apology-wont-do-any-good-MP/108-356468"
+   "url": "https://www.newswire.lk/2026/12/05/sri-lanka-elected-vice-president-of-global-landmine-convention/"
   },
   {
    "section": "Politics & Government",
-   "headline": "Army says ration allowances not scrapped",
-   "summary": "The Army denied reports that ration allowances were abolished, saying eligible personnel will keep receiving them while it returns to an earlier meal system to ensure balanced nutrition.",
+   "headline": "Officials train in India on digital tax and cyber fraud",
+   "summary": "Twenty-five Sri Lankan officials are undergoing training in India covering areas from digital taxation to cyber fraud.",
    "sources": [
-    "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Army-denies-abolishing-ration-allowances-for-military-personnel/108-356466"
+   "url": "https://www.newswire.lk/2026/12/05/digital-taxation-to-cyber-fraud-25-sri-lankan-officials-undergo-training-in-india/"
   },
   {
    "section": "Economy & Business",
-   "headline": "COPF backs pay revision for PUCSL members",
-   "summary": "Parliament's Committee on Public Finance approved revised pay, gratuities and allowances for the utilities regulator's chairman and members. It also urged the Finance Ministry to build a uniform pay framework across state commissions.",
+   "headline": "Litro gas prices unchanged for December",
+   "summary": "Litro Gas said domestic LP gas prices will stay the same this month.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Litro-Gas-prices-remain-unchanged-for-December/108-356491"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "9% rise in power demand prompts renewables call",
+   "summary": "A 9% increase in electricity demand has prompted calls to speed up renewable energy expansion.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/05/9-rise-in-electricity-demand-sparks-call-for-renewable-energy-expansion"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Talks with eBay to boost SME exports",
+   "summary": "Sri Lanka is exploring a partnership with eBay to help small and medium enterprises sell abroad online.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/04/copf-approves-pay-revision-proposal-for-pucsl-members/"
+   "url": "https://www.newswire.lk/2026/12/05/sri-lanka-explores-partnership-with-ebay-to-boost-sme-digital-exports/"
   },
   {
-   "section": "Local / Crime & Courts",
-   "headline": "Newborn's body found at Siyambalanduwa Hospital",
-   "summary": "A sanitary worker found the body of a baby girl, believed to be about a day old, in a bag in a hospital toilet. Police are investigating who left the infant there.",
+   "section": "Economy & Business",
+   "headline": "Puttalam Salt to focus on high-value products",
+   "summary": "Puttalam Salt Limited plans to modernise and shift towards higher-value salt production.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Newborn-baby-girls-body-found-in-bag-at-Siyambalanduwa-Hospital/108-356481"
+   "url": "https://www.dailymirror.lk/breaking-news/Puttalam-Salt-Limited-to-focus-on-high-value-salt-production-modernisation/108-356486"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Yal Devi to run daily from 8 December",
-   "summary": "Sri Lanka Railways will operate the Colombo–Kankesanthurai Yal Devi every day instead of three days a week, citing demand and school holidays. Reservations open at 10am on 5 December.",
+   "headline": "Man killed after Kalutara musical show",
+   "summary": "A 43-year-old man died after allegedly being struck with an iron bar as a musical show at the Kalutara Municipal Council grounds wound down early today. No arrests yet; a Kosgoda resident has been linked to the attack.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/recomended-news/Yal-Devi-train-to-operate-daily-from-December-8/277-356470"
+   "url": "https://www.dailymirror.lk/breaking-news/Musical-show-ends-in-fatal-clash-in-Kalutara/108-356484"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Injured blind elephant moved to Lunugamvehera",
-   "summary": "Wildlife officials relocated 'Haldummulla Rani', a blind elephant wounded by gunfire, to Lunugamvehera National Park and fitted her with a GPS collar to track her recovery.",
+   "headline": "60-year-old killed in Mahawa axe attack",
+   "summary": "A man from Divullewa died in an axe attack during a clash between two groups in Yaddigama, Mahawa; another person was injured. Two suspects were arrested.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/05/60-year-old-man-killed-in-mahawa-clash"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Woman, 74, dies in Beruwala house fire",
+   "summary": "A 74-year-old woman died when fire broke out at a house in Beruwala.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/04/wildlife-officials-relocate-haldummulla-rani-to-lunugamvehera-national-park/"
+   "url": "https://www.newswire.lk/2026/12/05/74-year-old-woman-dies-in-beruwala-house-fire/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "1,218 dengue cases in first three days of December",
+   "summary": "Health authorities recorded 1,218 dengue cases in just the first three days of the month.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/05/1-218-dengue-cases-reported-in-first-three-days-of-december"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Heavy rain over 100mm forecast",
+   "summary": "The Met Department expects over 100mm of rain in parts of Eastern and Uva provinces and several districts including Polonnaruwa, Hambantota, Matale and Nuwara Eliya. A low-pressure area is moving towards the south coast, and seas from Batticaloa to Galle may turn rough.",
+   "sources": [
+    "Newswire",
+    "Newsfirst"
+   ],
+   "url": "https://www.newswire.lk/2026/12/05/weather-heavy-showers-expected-across-several-provinces-today/"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Rockfall blocks Kandy–Mahiyanganaya road",
+   "summary": "A landslide and rockfall blocked the Kandy–Mahiyanganaya road this morning; authorities have begun clearing it.",
+   "sources": [
+    "Newswire",
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/05/authorities-begin-clearing-kandymahiyanganayaroad-after-landlside"
   },
   {
    "section": "Sports",
-   "headline": "Colombo to host Asian U19 Rugby Championship",
-   "summary": "Sri Lanka will host Hong Kong and Chinese Taipei at the CR&FC ground on 11, 15 and 19 December, with Shan Altaf named captain.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/04/sri-lanka-to-host-2026-asian-under-19-rugby-championship-at-crfc-ground/"
-  },
-  {
-   "section": "International",
-   "headline": "Five killed in blast at Russian nuclear research centre",
-   "summary": "An explosives accident at the VNIIEF centre in Sarov killed five workers; officials said it occurred at a non-nuclear facility and posed no radiation risk.",
+   "headline": "Women win first Carrom World Championship team title",
+   "summary": "Sri Lanka's women beat India 2–1 in the team final in Italy for their first world title; the men's team took silver.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/international/Five-killed-in-explosives-accident-at-Russian-nuclear-centre-officials-say/107-356480"
+   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-women-make-history-with-first-Carrom-World-Championship-title/108-356490"
+  },
+  {
+   "section": "Sports",
+   "headline": "Rs. 1.25m reward for Sri Lanka A and women's players",
+   "summary": "Players from the Sri Lanka 'A' and women's teams will each receive Rs. 1.25 million following their recent title wins.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/05/sri-lanka-a-sri-lanka-womens-team-players-rewarded-with-rs-1-25-million-each/"
+  },
+  {
+   "section": "Sports",
+   "headline": "Sri Lanka to host Asia Rugby U19 Championship",
+   "summary": "Sri Lanka will stage the Asia Rugby Under-19 Championship at the CR&FC grounds.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/sports/Sri-Lanka-to-host-Asia-Rugby-Under-19-Championship/244-356494"
+  },
+  {
+   "section": "International",
+   "headline": "US F-16 crashes near Strait of Hormuz",
+   "summary": "A US fighter jet went down near the Strait of Hormuz; the pilot was rescued.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/international/Pilot-rescued-after-US-fighter-jet-went-down-near-Strait-of-Hormuz/107-356483"
+  },
+  {
+   "section": "International",
+   "headline": "26 dead in China highway tunnel fire",
+   "summary": "A vehicle fire in a highway tunnel in eastern China killed 26 people.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/international/26-dead-following-vehicle-fire-in-East-China-highway-tunnel/107-356489"
   }
  ]
 }

@@ -1,182 +1,202 @@
 {
- "generatedAt": 1796625780498,
- "generatedAtText": "Mon 7 Dec 2026, 12:13 PM",
+ "generatedAt": 1796643789598,
+ "generatedAtText": "Mon 7 Dec 2026, 5:13 PM",
  "status": "Couldn't read: Daily News (blocked)",
  "items": [
   {
    "section": "Top stories",
-   "headline": "Depression near south coast triggers red sea alert",
-   "summary": "A low-pressure system has deepened into a depression about 300 km southeast of Hambantota and is expected to strengthen further while tracking past the southern coast. The Met Department has issued a red warning for seas from Pottuvil to Galle until at least 11 AM tomorrow, and says adverse weather may last three days.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/07/red-alert-issued-as-low-pressure-area-intensifies-into-depression-near-sri-lanka/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Part of Deeghawapi Stupa collapses after heavy rain",
-   "summary": "Part of the historic stupa, which is under renovation, gave way after heavy rain. Buddhasasana Minister Hiniduma Sunil Senevi told Parliament that experts are assessing the damage and rejected claims that substandard bricks were used. Opposition Leader Sajith Premadasa called for an inquiry into earlier cracks, brick quality and weather planning.",
-   "sources": [
-    "Newswire",
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/07/minister-makes-statement-in-parliament-on-deeghawapiya-stupa-collapse/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Health unions begin three-day hospital protests over Budget 2027",
-   "summary": "Nursing, radiology and other health unions are protesting at selected hospitals from today through 9 December, demanding the restoration of reduced allowances. They warn of an islandwide hospital strike after 9 December and a larger protest on 14 December, when the Budget is due to be passed.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Health-unions-launch-three-day-protests-from-today-over-Budget-2027/108-356600"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Reservoir spill gates opened as rivers rise",
-   "summary": "Spill gates have been opened at Upper Kotmale, Kala Wewa and Nachchaduwa reservoirs, and residents downstream and along the Mahaweli and Nilwala rivers are urged to stay alert. A rock and earth slip has also blocked the Kandy–Mahiyanganaya road.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/07/upper-kotmale-and-kala-wewa-reservoir-spill-gates-opened/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "O/L exam starts tomorrow with weather contingency plans",
-   "summary": "The 2026 G.C.E. O/L exam runs from 8 to 17 December at 3,519 centres. A joint emergency mechanism is in place, and students who cannot reach their centre can call 117 or 1911 for help.",
+   "headline": "Depression strengthens; heavy rain and gusty winds forecast",
+   "summary": "The depression about 300 km southeast of Hambantota is expected to intensify as it skirts the south coast, with around 100 mm of rain possible in several provinces and winds of 40–50 km/h islandwide. Rough seas are also forecast.",
    "sources": [
     "Newswire",
     "Newsfirst"
    ],
-   "url": "https://www.newswire.lk/2026/12/07/o-l-exam-begins-tomorrow-under-special-arrangements/"
+   "url": "https://www.newswire.lk/2026/12/07/depression-intensifies-100mm-rainfall-forecast-in-several-provinces/"
   },
   {
-   "section": "Politics & Government",
-   "headline": "CID freezes former MP Buddhika Pathirana's properties",
-   "summary": "Investigators have suspended dealings in a 22-acre property in Teldeniya and a house in Madiwela linked to the remanded SJB figure. The step is part of a money-laundering probe into more than Rs. 110 million obtained from a Matara cooperative society.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/07/cid-freezes-buddhika-pathirana-s-assets"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Islandwide dengue control drive launched",
-   "summary": "Health authorities have started special dengue control programmes after mosquito larval density rose.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/07/special-dengue-control-programs-launched-islandwide-amid-rising-larval-density"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Reserves reach $7.1 billion as remittances and tourism grow",
-   "summary": "Central Bank data show gross official reserves of about US$7.1 billion at the end of October. Remittances for January to October rose 16.5% to US$7.6 billion, and November tourist arrivals reached 220,539.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/07/tourists-keep-coming-remittances-grow-reserves-strengthen-to-7-1-billion"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Imported dried chilli passes Rs. 2,600 a kilo",
-   "summary": "Retail prices of imported dried chillies have risen sharply.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Imported-dried-chilli-prices-surge-past-Rs-2-600-a-kilo/108-356596"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Vehicle importers say leasing curbs hurt first-time buyers",
-   "summary": "The vehicle importers' association says Central Bank restrictions on leasing are shutting first-time buyers out of the market.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Central-Banks-vehicle-leasing-restrictions-hit-first-time-buyers-VIASL/108-356582"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Arrest over fatal assault at Kalutara musical show",
-   "summary": "Police arrested a 25-year-old from Balapitiya over the 4 December killing of a man at a musical show in Kalutara town. Officers detained him while he was being treated at Balapitiya Base Hospital.",
+   "section": "Top stories",
+   "headline": "Landslide red alert: evacuation ordered in ten divisions",
+   "summary": "The NBRI has issued a red alert until noon tomorrow for ten divisions in Kandy, Matale and Nuwara Eliya districts, telling residents to evacuate. Amber and yellow alerts cover further areas in six districts.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/07/suspect-arrested-over-fatal-assault-during-musical-show-in-kalutara/"
+   "url": "https://www.newswire.lk/2026/12/07/landslide-warning-evacuation-ordered-in-parts-of-kandy-matale-and-nuwara-eliya/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "GMOA 24-hour token strike tomorrow in three provinces",
+   "summary": "Government doctors will strike from 8 AM Monday to 8 AM Tuesday at state hospitals in the Western, Sabaragamuwa and Southern provinces over allowances and benefits. Cancer, children's and mental health hospitals are exempt.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/07/gmoa-to-launch-24-hour-token-strike-in-three-provinces-tomorrow/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Flood warning along Amban Ganga after Moragahakanda release",
+   "summary": "Spill-gate releases damaged a temporary bund at the Elahera anicut, and flooding is possible within 24 hours in Elahera, Thamankaduwa and Dimbulagala. Eight Deduru Oya spill gates have also been opened.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/07/flood-warning-issued-for-areas-along-amban-ganga-after-moragahakanda-water-release/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "President orders islandwide Economic Census",
+   "summary": "A gazette notice directs a nationwide census of agriculture, industry, trade and services covering 2026–2027.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/President-orders-islandwide-Economic-Census/108-356647"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Sri Lanka wins first seat on WFP Executive Board",
+   "summary": "Sri Lanka was elected to the UN World Food Programme board for the first time, sharing the 2027–2029 term with Indonesia and holding the seat in 2027.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/07/sri-lanka-makes-history-with-first-ever-election-to-un-world-food-programme-board"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Namal Rajapaksa questions budget figures given to IMF",
+   "summary": "In Parliament, the SLPP MP asked whether tax and fuel-relief figures in the budget speech matched those in the IMF letter, and accused the government of delaying provincial council polls.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/07/namal-questions-contradictions-between-presidents-budget-speech-and-imf-letter/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Embassy details effort behind Anojan's release in Saudi Arabia",
+   "summary": "The Foreign Ministry said the embassy spent five months on the case of Anojan Sivarasa, who faced proceedings over a social media post and returned to Colombo on Saturday.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/07/271203/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Mine-free Sri Lanka targeted by 2032",
+   "summary": "The Foreign Minister met Swiss and GICHD officials on technical and funding support to finish landmine clearance by 2032.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-targets-mine-free-status-by-2032/108-356653"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Private credit growth nearly halves in October",
+   "summary": "Private sector credit grew by about Rs. 128 billion in October, roughly half the figure a year earlier.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/business-news/October-private-credit-nearly-halves-from-a-year-ago-to-Rs-128bn/273-356625"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "IMF flags bank control gaps and inflation volatility",
+   "summary": "IMF documents say CBSL checks found control weaknesses at banks used to move NDB fraud funds, and rank Sri Lanka's inflation as the most volatile among 34 inflation-targeting countries.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/business-main/CBSL-checks-find-control-gaps-at-banks-used-to-route-NDB-fraud-funds-IMF/245-356626"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Cabinet approval thresholds for contracts raised",
+   "summary": "The government has raised the contract values that need Cabinet approval by two-thirds, citing rising costs.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/business-news/Govt-raises-Cabinet-approval-thresholds-for-contracts-by-two-thirds-amid-cost-escalation/273-356620"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Police warn holidaymakers and fireworks users",
-   "summary": "Police advised the public not to share holiday travel plans openly, and to take care with fireworks during the festive season.",
+   "headline": "Pillayan further remanded over 2008 killings",
+   "summary": "Former Eastern Chief Minister Sivanesathurai Chandrakanthan and another suspect were remanded until December 14 over five shooting deaths in Batticaloa District.",
    "sources": [
-    "Daily Mirror",
-    "Newsfirst"
+    "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Police-urge-holiday-makers-to-keep-their-plans-private/108-356593"
+   "url": "https://www.newswire.lk/2026/12/07/pillayan-remanded-until-dec-14-over-five-killings-in-eastern-province/"
   },
   {
-   "section": "Weather & Disasters",
-   "headline": "Air quality falls in Colombo and other areas",
-   "summary": "Air quality has worsened again in several regions, and sensitive groups are advised to wear masks.",
+   "section": "Local / Crime & Courts",
+   "headline": "Rs. 63 million in drug trafficker's assets frozen",
+   "summary": "Police froze assets worth Rs. 63 million linked to a major drug trafficker known as 'Lakshman'.",
    "sources": [
-    "Newswire",
-    "Newsfirst",
     "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/07/air-quality-drops-in-colombo-and-several-other-areas-masks-recommended-for-sensitive-groups/"
+   "url": "https://www.dailymirror.lk/breaking-news/Police-freeze-Rs-63-Mn-assets-of-major-drug-trafficker-Lakshman/108-356652"
   },
   {
-   "section": "Weather & Disasters",
-   "headline": "Heavy rain disrupts roads in several districts",
-   "summary": "Flooding and slips have disrupted traffic on roads in several districts as heavy rain continues.",
+   "section": "Local / Crime & Courts",
+   "headline": "Constable interdicted over viral abuse video",
+   "summary": "A Hidogama police constable was interdicted after a video showed him verbally abusing women.",
    "sources": [
     "Newswire",
     "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/07/heavy-rain-disrupts-traffic-on-roads-in-several-districts/"
+   "url": "https://www.newswire.lk/2026/12/07/police-constable-interdicted-over-video-showing-verbal-abuse-of-women/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Justice Mayadunne Corea named acting Court of Appeal President",
+   "summary": "He has been appointed Acting President of the Court of Appeal.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/07/justice-mayadunne-corea-appointed-acting-president-of-court-of-appeal/"
   },
   {
    "section": "Sports",
-   "headline": "Rumesh Tharanga gets record Rs. 125 million award",
-   "summary": "The javelin thrower and Nadeesha Dilhani were named best athletes at the 50th National Sports Festival. Tharanga received Rs. 125 million for his Asian and Commonwealth Games medals, the largest cash award ever given to a Sri Lankan athlete.",
+   "headline": "Sri Lanka women win first World Carrom team gold",
+   "summary": "Sri Lanka's women's team won the World Carrom Team Championship for the first time.",
    "sources": [
-    "Daily Mirror",
-    "Newsfirst",
-    "Newswire"
+    "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Tharanga-makes-history-with-record-Rs-125-Mn-sports-award/108-356578"
+   "url": "https://www.dailymirror.lk/sports/Sri-Lanka-Women-Create-History-with-First-World-Carrom-Team-Championship-Gold/244-356635"
   },
   {
-   "section": "International",
-   "headline": "MI6 chief urges action on AI-driven threats",
-   "summary": "The head of the UK's MI6 warned that AI-enabled weapons and cyber attacks could cause major disruption without urgent action.",
+   "section": "Sports",
+   "headline": "Lisath Indusara wins lifesaving bronze",
+   "summary": "He won Sri Lanka's first medal at the Under-19 Junior Lifesaving World Championships.",
    "sources": [
-    "Newswire",
     "Newsfirst"
    ],
-   "url": "https://www.newswire.lk/2026/12/07/act-now-on-ai-weapons-threat-warns-uk-spy-chief/"
+   "url": "https://english.newsfirst.lk/2026/12/07/sri-lanka-s-lisath-indusara-wins-historic-bronze-at-under-19-junior-lifesaving-world-championships"
   },
   {
-   "section": "International",
-   "headline": "US says jet downed near Hormuz was friendly fire",
-   "summary": "The US military said a fighter jet lost near the Strait of Hormuz was shot down by friendly fire. Separately, Houthis struck a skyscraper in Saudi Arabia as regional tensions rise.",
+   "section": "Sports",
+   "headline": "Harshitha Samarawickrama to captain women against Australia",
+   "summary": "She will lead Sri Lanka in the upcoming women's series against Australia, her first major captaincy role.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/international/Fighter-jet-downed-near-Hormuz-was-friendly-fire-incident-US-military-says/107-356591"
+   "url": "https://www.dailymirror.lk/sports/Sri-Lanka-Women-Australia-Women-Series-Harshitha-Samarawickrama-to-lead-in-maiden-major-assignment/244-356629"
   },
   {
    "section": "International",
-   "headline": "Expired flavouring found at Muralitharan-linked bottler",
-   "summary": "Indian inspectors found expired flavouring at a Reliance bottling plant linked to former cricketer Muttiah Muralitharan.",
+   "headline": "DR Congo expels 42 Chinese nationals",
+   "summary": "The expulsions are part of a crackdown on illegal mining.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/international/India-finds-expired-flavouring-at-Reliance-bottler-of-ex-cricketer-Muralitharan/107-356604"
+   "url": "https://www.dailymirror.lk/international/DR-Congo-expels-42-Chinese-nationals-in-mining-sector-crackdown/107-356619"
+  },
+  {
+   "section": "International",
+   "headline": "Carney expected at Modi rally in Toronto",
+   "summary": "Canada's prime minister is likely to attend the Indian leader's Toronto rally as ties between the two countries improve.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/07/canadian-pm-carney-likely-to-attend-indian-pm-modi-rally-in-toronto-amid-improving-ties/"
   }
  ]
 }

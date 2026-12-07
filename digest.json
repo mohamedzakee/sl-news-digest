@@ -1,202 +1,145 @@
 {
- "generatedAt": 1796643789598,
- "generatedAtText": "Mon 7 Dec 2026, 5:13 PM",
- "status": "Couldn't read: Daily News (blocked)",
+ "generatedAt": 1796661790531,
+ "generatedAtText": "Mon 7 Dec 2026, 10:20 PM",
+ "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "Depression strengthens; heavy rain and gusty winds forecast",
-   "summary": "The depression about 300 km southeast of Hambantota is expected to intensify as it skirts the south coast, with around 100 mm of rain possible in several provinces and winds of 40–50 km/h islandwide. Rough seas are also forecast.",
+   "headline": "Deduru Oya nears flood level; amber warning issued",
+   "summary": "Heavy upstream rain has pushed the Deduru Oya close to flood level as the reservoir releases about 19,400 cusecs, with minor flooding possible in low-lying downstream areas of nine divisions until Tuesday evening. Yan Oya and Inginimitiya reservoirs have also increased spill releases.",
    "sources": [
-    "Newswire",
-    "Newsfirst"
+    "Daily Mirror",
+    "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/07/depression-intensifies-100mm-rainfall-forecast-in-several-provinces/"
+   "url": "https://www.dailymirror.lk/breaking-news/Deduru-Oya-nears-flood-level-as-reservoir-releases-19-400-cusecs/108-356665"
   },
   {
    "section": "Top stories",
-   "headline": "Landslide red alert: evacuation ordered in ten divisions",
-   "summary": "The NBRI has issued a red alert until noon tomorrow for ten divisions in Kandy, Matale and Nuwara Eliya districts, telling residents to evacuate. Amber and yellow alerts cover further areas in six districts.",
+   "headline": "Police open weather emergency operations centre",
+   "summary": "Police have set up a special operations centre at headquarters to coordinate responses to severe weather, with officers, boats and divers on standby. People in disaster-prone areas are urged to move to safety and call 119, 118 or 117 for help.",
    "sources": [
-    "Newswire"
+    "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/07/landslide-warning-evacuation-ordered-in-parts-of-kandy-matale-and-nuwara-eliya/"
+   "url": "https://www.dailymirror.lk/breaking-news/Police-set-up-special-operations-centre-to-respond-to-weather-emergencies/108-356668"
   },
   {
    "section": "Top stories",
-   "headline": "GMOA 24-hour token strike tomorrow in three provinces",
-   "summary": "Government doctors will strike from 8 AM Monday to 8 AM Tuesday at state hospitals in the Western, Sabaragamuwa and Southern provinces over allowances and benefits. Cancer, children's and mental health hospitals are exempt.",
+   "headline": "O/L exam begins tomorrow as scheduled",
+   "summary": "Exam authorities confirmed the GCE O/L examination starts on Tuesday as planned despite the weather and asked the public to ignore false social media claims. Special arrangements are being made for candidates in flood- and landslide-hit areas.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/07/gmoa-to-launch-24-hour-token-strike-in-three-provinces-tomorrow/"
+   "url": "https://www.newswire.lk/2026/12/07/gce-o-l-examination-2026-special-notice-for-all-students/"
   },
   {
    "section": "Top stories",
-   "headline": "Flood warning along Amban Ganga after Moragahakanda release",
-   "summary": "Spill-gate releases damaged a temporary bund at the Elahera anicut, and flooding is possible within 24 hours in Elahera, Thamankaduwa and Dimbulagala. Eight Deduru Oya spill gates have also been opened.",
+   "headline": "Israel confirms $12.8 million drone deal",
+   "summary": "Israel says BlueBird Aero Systems will supply four drones to the Sri Lanka Air Force for maritime surveillance and disaster response in a government-to-government deal. A parliamentary committee had earlier raised concerns about the absence of competitive bidding.",
    "sources": [
-    "Newswire",
-    "Daily Mirror"
+    "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/07/flood-warning-issued-for-areas-along-amban-ganga-after-moragahakanda-water-release/"
+   "url": "https://www.newswire.lk/2026/12/07/israel-confirms-12-8-million-drone-deal-with-sri-lanka/"
   },
   {
    "section": "Top stories",
-   "headline": "President orders islandwide Economic Census",
-   "summary": "A gazette notice directs a nationwide census of agriculture, industry, trade and services covering 2026–2027.",
+   "headline": "Rabies and dog registration bill passed",
+   "summary": "Parliament passed the Elimination of Rabies and Registration of Dogs Bill with amendments, making dog vaccination mandatory and regulating commercial breeding. It replaces the old rabies and dog registration ordinances.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/President-orders-islandwide-Economic-Census/108-356647"
+   "url": "https://www.dailymirror.lk/recomended-news/Rabies-eradication-and-dog-registration-bill-passed-in-Parliament/277-356663"
   },
   {
    "section": "Politics & Government",
-   "headline": "Sri Lanka wins first seat on WFP Executive Board",
-   "summary": "Sri Lanka was elected to the UN World Food Programme board for the first time, sharing the 2027–2029 term with Indonesia and holding the seat in 2027.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/07/sri-lanka-makes-history-with-first-ever-election-to-un-world-food-programme-board"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Namal Rajapaksa questions budget figures given to IMF",
-   "summary": "In Parliament, the SLPP MP asked whether tax and fuel-relief figures in the budget speech matched those in the IMF letter, and accused the government of delaying provincial council polls.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/07/namal-questions-contradictions-between-presidents-budget-speech-and-imf-letter/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Embassy details effort behind Anojan's release in Saudi Arabia",
-   "summary": "The Foreign Ministry said the embassy spent five months on the case of Anojan Sivarasa, who faced proceedings over a social media post and returned to Colombo on Saturday.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/07/271203/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Mine-free Sri Lanka targeted by 2032",
-   "summary": "The Foreign Minister met Swiss and GICHD officials on technical and funding support to finish landmine clearance by 2032.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-targets-mine-free-status-by-2032/108-356653"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Private credit growth nearly halves in October",
-   "summary": "Private sector credit grew by about Rs. 128 billion in October, roughly half the figure a year earlier.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/business-news/October-private-credit-nearly-halves-from-a-year-ago-to-Rs-128bn/273-356625"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "IMF flags bank control gaps and inflation volatility",
-   "summary": "IMF documents say CBSL checks found control weaknesses at banks used to move NDB fraud funds, and rank Sri Lanka's inflation as the most volatile among 34 inflation-targeting countries.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/business-main/CBSL-checks-find-control-gaps-at-banks-used-to-route-NDB-fraud-funds-IMF/245-356626"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Cabinet approval thresholds for contracts raised",
-   "summary": "The government has raised the contract values that need Cabinet approval by two-thirds, citing rising costs.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/business-news/Govt-raises-Cabinet-approval-thresholds-for-contracts-by-two-thirds-amid-cost-escalation/273-356620"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Pillayan further remanded over 2008 killings",
-   "summary": "Former Eastern Chief Minister Sivanesathurai Chandrakanthan and another suspect were remanded until December 14 over five shooting deaths in Batticaloa District.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/07/pillayan-remanded-until-dec-14-over-five-killings-in-eastern-province/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Rs. 63 million in drug trafficker's assets frozen",
-   "summary": "Police froze assets worth Rs. 63 million linked to a major drug trafficker known as 'Lakshman'.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Police-freeze-Rs-63-Mn-assets-of-major-drug-trafficker-Lakshman/108-356652"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Constable interdicted over viral abuse video",
-   "summary": "A Hidogama police constable was interdicted after a video showed him verbally abusing women.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/07/police-constable-interdicted-over-video-showing-verbal-abuse-of-women/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Justice Mayadunne Corea named acting Court of Appeal President",
-   "summary": "He has been appointed Acting President of the Court of Appeal.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/07/justice-mayadunne-corea-appointed-acting-president-of-court-of-appeal/"
-  },
-  {
-   "section": "Sports",
-   "headline": "Sri Lanka women win first World Carrom team gold",
-   "summary": "Sri Lanka's women's team won the World Carrom Team Championship for the first time.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/sports/Sri-Lanka-Women-Create-History-with-First-World-Carrom-Team-Championship-Gold/244-356635"
-  },
-  {
-   "section": "Sports",
-   "headline": "Lisath Indusara wins lifesaving bronze",
-   "summary": "He won Sri Lanka's first medal at the Under-19 Junior Lifesaving World Championships.",
+   "headline": "Sajith and minister clash over Deegawapiya stupa",
+   "summary": "Opposition Leader Sajith Premadasa called for a probe into claims that rejected bricks were used in restoring the partly collapsed Deegawapiya stupa. The minister said around 200,000 substandard bricks had been removed and none reused.",
    "sources": [
     "Newsfirst"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/07/sri-lanka-s-lisath-indusara-wins-historic-bronze-at-under-19-junior-lifesaving-world-championships"
+   "url": "https://english.newsfirst.lk/2026/12/07/%e2%80%98deegawapiya-is-important-to-me%e2%80%99-sajith-clashes-with-deputy-speaker"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Mahinda Rajapaksa's former residence to house national AI centre",
+   "summary": "The former official residence in Colombo 07 has been handed to the Digital Affairs Ministry to become a national AI development centre, following the law that ended official residences for former presidents.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Mahindas-former-residence-to-become-national-AI-centre/108-356664"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Three new labour bills due in early 2027",
+   "summary": "A deputy minister told Parliament that bills on labour standards, occupational safety and industrial relations will be presented early next year.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/New-labour-laws-to-be-introduced-next-year/108-356659"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "SLBFE opens Israel factory jobs portal tomorrow",
+   "summary": "Online applications for Israeli manufacturing jobs open at noon on Tuesday for men aged 25 to 50, closing automatically after 8,000 applications.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Israel-manufacturing-sector-job-applications-to-open-tomorrow/108-356670"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Chemmani mass grave remains under forensic examination",
+   "summary": "Forensic anthropologists began a ten-day examination of selected skeletal remains at the University of Jaffna to determine victims' identities and causes of death, under court-ordered restrictions.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/07/forensic-anthropologists-begin-10-day-examination-of-chemmani-mass-grave/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Schoolboy, 11, killed in Poddala lorry accident",
+   "summary": "A Grade 6 student died after his bicycle collided with a tipper lorry near Meepawala, Poddala; the driver has been arrested.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/07/11-year-old-schoolboy-dies-in-tipper-lorry-accident/"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "India issues weather travel advisory for Sri Lanka",
+   "summary": "The Indian High Commission advised its citizens to avoid unnecessary travel to affected areas and sea-based activities as the Bay of Bengal depression brings bad weather.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/07/india-issues-travel-advisory-for-sri-lanka-amid-adverse-weather/"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Caution urged for Nuwara Eliya travellers",
+   "summary": "Visitors are warned of landslides and slope failures on roads into the district, where red alerts are in force in some areas; a falling tree injured six family members in Walapane.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/07/travelling-to-nuwara-eliya-important-advice-for-visitors/"
   },
   {
    "section": "Sports",
-   "headline": "Harshitha Samarawickrama to captain women against Australia",
-   "summary": "She will lead Sri Lanka in the upcoming women's series against Australia, her first major captaincy role.",
+   "headline": "Cricket bill strips Sports Minister of selection approval",
+   "summary": "Under the newly passed Sri Lanka Cricket Bill, the Sports Minister will no longer approve national squads, keeping only limited oversight such as corruption probes.",
    "sources": [
-    "Daily Mirror"
+    "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/sports/Sri-Lanka-Women-Australia-Women-Series-Harshitha-Samarawickrama-to-lead-in-maiden-major-assignment/244-356629"
+   "url": "https://www.newswire.lk/2026/12/07/sri-lanka-sports-minister-to-lose-power-over-cricket-team-selections-under-landmark-new-law/"
   },
   {
-   "section": "International",
-   "headline": "DR Congo expels 42 Chinese nationals",
-   "summary": "The expulsions are part of a crackdown on illegal mining.",
+   "section": "Sports",
+   "headline": "SLC explains coaches' absence before India tour",
+   "summary": "Kumar Sangakkara said head coach Gary Kirsten is on leave and will join the squad in India; the team leaves on Tuesday for three ODIs and three T20Is starting 13 December.",
    "sources": [
-    "Daily Mirror"
+    "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/international/DR-Congo-expels-42-Chinese-nationals-in-mining-sector-crackdown/107-356619"
-  },
-  {
-   "section": "International",
-   "headline": "Carney expected at Modi rally in Toronto",
-   "summary": "Canada's prime minister is likely to attend the Indian leader's Toronto rally as ties between the two countries improve.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/07/canadian-pm-carney-likely-to-attend-indian-pm-modi-rally-in-toronto-amid-improving-ties/"
+   "url": "https://www.newswire.lk/2026/12/07/sri-lanka-coaching-staff-absent-during-india-tour-preparations-slc-explains-arrangements/"
   }
  ]
 }

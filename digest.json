@@ -1,12 +1,182 @@
-{"generatedAt": 1796575303769,
- "generatedAtText": "Sun 6 Dec 2026, 10:11 PM",
- "status": "Couldn't read: Daily News",
+{
+ "generatedAt": 1796625780498,
+ "generatedAtText": "Mon 7 Dec 2026, 12:13 PM",
+ "status": "Couldn't read: Daily News (blocked)",
  "items": [
-  {"section": "Top stories", "headline": "Flood warnings for 15 areas on Mahaweli and Nilwala", "summary": "The Irrigation Department issued amber alerts for minor flooding in low-lying areas within 48 hours, covering places from Kinniya and Muttur to Akuressa and Kamburupitiya. Parts of the Batticaloa–Polonnaruwa road near Gallella may also go under water.", "sources": ["Newswire", "Daily Mirror"], "url": "https://www.newswire.lk/2026/12/06/flood-warnings-issued-for-15-areas-as-mahaweli-and-nilwala-rivers-rise/"},
-  {"section": "Top stories", "headline": "Landslide warnings in six districts, red alert in Nuwara Eliya", "summary": "The NBRI issued landslide warnings until 4 PM Monday for Badulla, Kandy, Kegalle, Kurunegala, Matale and Nuwara Eliya. Walapane, Mathurata and Nildandahinna are at the highest (red) level.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Landslide-warnings-issued-for-vulnerable-areas-in-six-districts/108-356570"},
-  {"section": "Top stories", "headline": "Rs. 150 million reward for javelin star Rumesh Tharanga", "summary": "The Sports Minister announced Rs. 125 million for Tharanga and Rs. 25 million for his coach, the largest cash award in Sri Lankan athletics. Tharanga also set a National Sports Festival record of 89.40m at Diyagama today.", "sources": ["Newswire", "Daily Mirror"], "url": "https://www.newswire.lk/2026/12/06/rumesh-tharanga-awarded-biggest-cash-reward-in-sri-lankan-athletics-history/"},
-  {"section": "Top stories", "headline": "Activist asks Election Commission to delay filling Archchuna's seat", "summary": "Oshala Herath argued the Court of Appeal case on Archchuna's eligibility, due back on 16 December, survives his resignation. He asked the Commission to hold off gazetting a successor until after the hearing.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Oshala-Herath-urges-Elections-Commission-to-hold-off-on-filing-Archchunas-seat/108-356576"},
-  {"section": "Top stories", "headline": "Vehicle importers wait on 50% surcharge decision", "summary": "Importers say prices could ease moderately if the duty surcharge is scrapped, but expect no government decision before 31 December. They also criticised Central Bank loan-to-value limits on vehicle loans.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Vehicle-importers-await-decision-on-50-duty-surcharge/108-356569"},
-  {"section": "Local / Crime & Courts", "headline": "DR.RASHEL trademark case against textile firms dropped", "summary": "The Mahara Magistrate's Court ended proceedings against Thilakawardhana Textiles and Kandy Textiles on the Attorney General's advice. The firms had argued only the registered trademark owner could bring the case.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/DR-RASHEL-trademark-case-Court-proceedings-against-Thilakawardhana-Kandy-Textiles-terminated/108-356572"},
-  {"section": "International", "headline": "Delhi High Court notice to AR Rahman and 'Ramayana' makers", "summary": "An Indian court issued notice to the composer and the film's producers in a dispute over the upcoming production.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/international/Delhi-High-Court-issues-notice-to-AR-Rahman-and-Ramayana-makers/107-356574"}
- ]}
+  {
+   "section": "Top stories",
+   "headline": "Depression near south coast triggers red sea alert",
+   "summary": "A low-pressure system has deepened into a depression about 300 km southeast of Hambantota and is expected to strengthen further while tracking past the southern coast. The Met Department has issued a red warning for seas from Pottuvil to Galle until at least 11 AM tomorrow, and says adverse weather may last three days.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/07/red-alert-issued-as-low-pressure-area-intensifies-into-depression-near-sri-lanka/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Part of Deeghawapi Stupa collapses after heavy rain",
+   "summary": "Part of the historic stupa, which is under renovation, gave way after heavy rain. Buddhasasana Minister Hiniduma Sunil Senevi told Parliament that experts are assessing the damage and rejected claims that substandard bricks were used. Opposition Leader Sajith Premadasa called for an inquiry into earlier cracks, brick quality and weather planning.",
+   "sources": [
+    "Newswire",
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/07/minister-makes-statement-in-parliament-on-deeghawapiya-stupa-collapse/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Health unions begin three-day hospital protests over Budget 2027",
+   "summary": "Nursing, radiology and other health unions are protesting at selected hospitals from today through 9 December, demanding the restoration of reduced allowances. They warn of an islandwide hospital strike after 9 December and a larger protest on 14 December, when the Budget is due to be passed.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Health-unions-launch-three-day-protests-from-today-over-Budget-2027/108-356600"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Reservoir spill gates opened as rivers rise",
+   "summary": "Spill gates have been opened at Upper Kotmale, Kala Wewa and Nachchaduwa reservoirs, and residents downstream and along the Mahaweli and Nilwala rivers are urged to stay alert. A rock and earth slip has also blocked the Kandy–Mahiyanganaya road.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/07/upper-kotmale-and-kala-wewa-reservoir-spill-gates-opened/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "O/L exam starts tomorrow with weather contingency plans",
+   "summary": "The 2026 G.C.E. O/L exam runs from 8 to 17 December at 3,519 centres. A joint emergency mechanism is in place, and students who cannot reach their centre can call 117 or 1911 for help.",
+   "sources": [
+    "Newswire",
+    "Newsfirst"
+   ],
+   "url": "https://www.newswire.lk/2026/12/07/o-l-exam-begins-tomorrow-under-special-arrangements/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "CID freezes former MP Buddhika Pathirana's properties",
+   "summary": "Investigators have suspended dealings in a 22-acre property in Teldeniya and a house in Madiwela linked to the remanded SJB figure. The step is part of a money-laundering probe into more than Rs. 110 million obtained from a Matara cooperative society.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/07/cid-freezes-buddhika-pathirana-s-assets"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Islandwide dengue control drive launched",
+   "summary": "Health authorities have started special dengue control programmes after mosquito larval density rose.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/07/special-dengue-control-programs-launched-islandwide-amid-rising-larval-density"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Reserves reach $7.1 billion as remittances and tourism grow",
+   "summary": "Central Bank data show gross official reserves of about US$7.1 billion at the end of October. Remittances for January to October rose 16.5% to US$7.6 billion, and November tourist arrivals reached 220,539.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/07/tourists-keep-coming-remittances-grow-reserves-strengthen-to-7-1-billion"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Imported dried chilli passes Rs. 2,600 a kilo",
+   "summary": "Retail prices of imported dried chillies have risen sharply.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Imported-dried-chilli-prices-surge-past-Rs-2-600-a-kilo/108-356596"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Vehicle importers say leasing curbs hurt first-time buyers",
+   "summary": "The vehicle importers' association says Central Bank restrictions on leasing are shutting first-time buyers out of the market.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Central-Banks-vehicle-leasing-restrictions-hit-first-time-buyers-VIASL/108-356582"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Arrest over fatal assault at Kalutara musical show",
+   "summary": "Police arrested a 25-year-old from Balapitiya over the 4 December killing of a man at a musical show in Kalutara town. Officers detained him while he was being treated at Balapitiya Base Hospital.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/07/suspect-arrested-over-fatal-assault-during-musical-show-in-kalutara/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Police warn holidaymakers and fireworks users",
+   "summary": "Police advised the public not to share holiday travel plans openly, and to take care with fireworks during the festive season.",
+   "sources": [
+    "Daily Mirror",
+    "Newsfirst"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Police-urge-holiday-makers-to-keep-their-plans-private/108-356593"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Air quality falls in Colombo and other areas",
+   "summary": "Air quality has worsened again in several regions, and sensitive groups are advised to wear masks.",
+   "sources": [
+    "Newswire",
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/07/air-quality-drops-in-colombo-and-several-other-areas-masks-recommended-for-sensitive-groups/"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Heavy rain disrupts roads in several districts",
+   "summary": "Flooding and slips have disrupted traffic on roads in several districts as heavy rain continues.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/07/heavy-rain-disrupts-traffic-on-roads-in-several-districts/"
+  },
+  {
+   "section": "Sports",
+   "headline": "Rumesh Tharanga gets record Rs. 125 million award",
+   "summary": "The javelin thrower and Nadeesha Dilhani were named best athletes at the 50th National Sports Festival. Tharanga received Rs. 125 million for his Asian and Commonwealth Games medals, the largest cash award ever given to a Sri Lankan athlete.",
+   "sources": [
+    "Daily Mirror",
+    "Newsfirst",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Tharanga-makes-history-with-record-Rs-125-Mn-sports-award/108-356578"
+  },
+  {
+   "section": "International",
+   "headline": "MI6 chief urges action on AI-driven threats",
+   "summary": "The head of the UK's MI6 warned that AI-enabled weapons and cyber attacks could cause major disruption without urgent action.",
+   "sources": [
+    "Newswire",
+    "Newsfirst"
+   ],
+   "url": "https://www.newswire.lk/2026/12/07/act-now-on-ai-weapons-threat-warns-uk-spy-chief/"
+  },
+  {
+   "section": "International",
+   "headline": "US says jet downed near Hormuz was friendly fire",
+   "summary": "The US military said a fighter jet lost near the Strait of Hormuz was shot down by friendly fire. Separately, Houthis struck a skyscraper in Saudi Arabia as regional tensions rise.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/international/Fighter-jet-downed-near-Hormuz-was-friendly-fire-incident-US-military-says/107-356591"
+  },
+  {
+   "section": "International",
+   "headline": "Expired flavouring found at Muralitharan-linked bottler",
+   "summary": "Indian inspectors found expired flavouring at a Reliance bottling plant linked to former cricketer Muttiah Muralitharan.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/international/India-finds-expired-flavouring-at-Reliance-bottler-of-ex-cricketer-Muralitharan/107-356604"
+  }
+ ]
+}

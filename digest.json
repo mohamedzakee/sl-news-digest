@@ -1,189 +1,213 @@
 {
- "generatedAt": 1796712195965,
- "generatedAtText": "Tue 8 Dec 2026, 12:13 PM",
+ "generatedAt": 1796730189814,
+ "generatedAtText": "Tue 8 Dec 2026, 5:13 PM",
  "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "Red alert as depression may become a cyclone",
-   "summary": "The Met Department issued a red alert over a deep depression in the southwest Bay of Bengal, about 300 km south of Hambantota, which could strengthen into a cyclonic storm by Wednesday. Around 100 mm of rain is possible in parts of the North Central Province, with 40–50 km/h winds in many areas.",
+   "headline": "Cyclone forecast for tomorrow, severe storm by Friday",
+   "summary": "The deep depression about 310 km south-east of Hambantota is expected to become a cyclone by Wednesday evening and a severe cyclonic storm on Friday as it tracks west toward the Maldives. A red warning is in force and fishing from Pottuvil to Galle is barred until further notice.",
    "sources": [
-    "Daily Mirror",
-    "Newsfirst",
-    "Newswire"
+    "Newswire",
+    "Newsfirst"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Red-alert-issued-over-deep-depression-in-Southwest-Bay-of-Bengal/108-356699"
+   "url": "https://www.newswire.lk/2026/12/08/cyclone-expected-tomorrow-severe-cyclonic-storm-by-friday-met-department/"
   },
   {
    "section": "Top stories",
-   "headline": "Deduru Oya releases raised to 35,200 cusecs",
-   "summary": "Irrigation officials widened all eight Deduru Oya spill gates, sharply raising releases from about 25,000 cusecs earlier this morning, and told riverside residents to stay alert. An amber flood warning is also in force for the Kala Oya basin until Thursday morning as Rajanganaya releases over 20,000 cusecs.",
+   "headline": "All eight Deduru Oya spill gates open",
+   "summary": "Releases from Deduru Oya rose to about 51,500 cusecs after all eight gates were opened, up from 35,200 cusecs this morning. People in low-lying areas are told to avoid the river and stay alert for flooding.",
    "sources": [
-    "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Deduru-Oya-spill-gate-releases-increased-to-35-200-cusecs/108-356703"
+   "url": "https://www.newswire.lk/2026/12/08/8-spill-gates-opened-at-deduru-oya-reservoir-public-warned-of-flooding-risks/"
   },
   {
    "section": "Top stories",
-   "headline": "Minister lists reopened high-profile investigations",
-   "summary": "Public Security Minister Ananda Wijepala told Parliament the CID and FCID have reopened probes including the Lasantha Wickrematunge and Wasim Thajudeen killings and the MiG aircraft deal. He also said the inquiry into the Easter Sunday attacks' mastermind is in its final stages.",
+   "headline": "No tsunami threat after Weligama sea recession",
+   "summary": "Fishermen in Weligama reported the sea pulling back around 75 metres and turning unusually calm, something they said they had not seen in decades. The Disaster Management Centre said there is no tsunami threat.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/No-tsunami-threat-following-unusual-sea-conditions-in-Weligama-DMC/108-356774"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Ex-SriLankan chairman to be indicted",
+   "summary": "The Bribery Commission told the Colombo Chief Magistrate it has finished its probe and will indict Nishantha Wickremesinghe over alleged losses from 2014 flight changes and use of public funds for an election rally.",
+   "sources": [
+    "Newswire",
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/08/nishantha-wickremesinghe-faces-indictment-as-ciaboc-concludes-probe"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Health Minister calls GMOA strike political",
+   "summary": "As the doctors' strike continued in three provinces, Health Minister Nalinda Jayatissa described it as politically motivated and said the union strikes when non-Rajapaksa governments are in power.",
    "sources": [
     "Newswire",
     "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/08/lasantha-thajudeen-mig-deal-minister-reveals-list-of-reopened-investigations/"
+   "url": "https://www.dailymirror.lk/breaking-news/Nalinda-slams-GMOA-strike-as-politically-motivated/108-356768"
   },
   {
-   "section": "Top stories",
-   "headline": "Doctors and dentists strike in three provinces",
-   "summary": "The GMOA and government dental surgeons began 24-hour strikes at 8 a.m. in the Western, Sabaragamuwa and Southern provinces over unresolved pay and allowance demands, including in the 2027 Budget.",
+   "section": "Politics & Government",
+   "headline": "President to lead Clean Colombo committee",
+   "summary": "Cabinet approved a high-level committee chaired by the President to drive the transformation of Colombo under the Clean Colombo initiative.",
    "sources": [
-    "Daily Mirror",
-    "Newswire"
+    "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/GMOA-dental-surgeons-launch-24-hour-strikes-in-three-provinces-today/108-356685"
+   "url": "https://www.dailymirror.lk/breaking-news/President-to-chair-high-level-committee-to-transform-Colombo-under-Clean-Colombo-initiative/108-356770"
   },
   {
-   "section": "Top stories",
-   "headline": "GCE O/L exam begins amid bad weather",
-   "summary": "The 2026 O/L examination started today at 3,519 centres as scheduled, with police and officials arranging safe transport for candidates in flood-hit areas.",
+   "section": "Politics & Government",
+   "headline": "Seven cybersecurity projects approved",
+   "summary": "Cabinet cleared seven new projects under the national cybersecurity strategy.",
    "sources": [
-    "Newsfirst",
     "Newswire",
     "Daily Mirror"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/08/2026-g-c-e-o-l-examination-begins-today-across-3-519-centres"
+   "url": "https://www.newswire.lk/2026/12/08/cabinet-approves-seven-new-cybersecurity-projects-under-national-strategy/"
   },
   {
    "section": "Politics & Government",
-   "headline": "Energy-crisis warning raised in Parliament",
-   "summary": "MP Sujeewa Senasinghe read out a Daily Mirror report from June warning of Sri Lanka's exposure to a global energy shock and urged the government to act preventively.",
+   "headline": "Sri Lanka joins WFP Executive Board",
+   "summary": "Sri Lanka has been elected to the UN World Food Programme's Executive Board for the first time.",
    "sources": [
+    "Newswire",
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Daily-Mirror-energy-shock-story-raised-in-Parliament/108-356707"
+   "url": "https://www.newswire.lk/2026/12/08/sri-lanka-elected-to-world-food-programme-executive-board-for-the-first-time/"
   },
   {
    "section": "Politics & Government",
-   "headline": "Sri Lanka rises 11 places in passport ranking",
-   "summary": "Sri Lanka moved to 118th from 129th in Immigrant Invest's 360° Passport Ranking, which also weighs quality of life and asset protection, not just visa-free access.",
+   "headline": "Rs. 2 bn ward complex for Apeksha Hospital",
+   "summary": "A seven-storey, 500-bed ward complex costing about Rs. 2 billion is planned for the national cancer hospital at Maharagama.",
    "sources": [
-    "Newswire"
+    "Newswire",
+    "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/08/sri-lanka-climbs-11-places-in-global-passport-ranking/"
+   "url": "https://www.dailymirror.lk/breaking-news/Rs-2Bn-500-bed-ward-complex-planned-for-Apeksha-Hospital/108-356769"
   },
   {
    "section": "Economy & Business",
-   "headline": "Vegetable prices surge before the holidays",
-   "summary": "Colombo prices of limes, carrots and dried chillies have more than doubled from a year ago, while raw white rice is about 8% cheaper.",
+   "headline": "Ceylon Steel buys Seylan Bank stake",
+   "summary": "Ceylon Steel is acquiring a 9.99% stake in Seylan Bank from the LOLC Group in a deal worth about Rs. 2.8 billion.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Vegetable-prices-soar-during-festive-season/108-356697"
+   "url": "https://www.dailymirror.lk/business-news/Ceylon-Steel-Buys-9-99-Stake-in-Seylan-Bank-PLC-from-LOLC-Group-in-Rs-2-8Bn-Deal/273-356762"
   },
   {
    "section": "Economy & Business",
-   "headline": "CAA raids fake-SLS bottled water factory",
-   "summary": "The Consumer Affairs Authority seized about 83,000 bottles and fake SLS labels at a Gampola factory allegedly supplying substandard water to hospitals, hotels and supermarkets.",
+   "headline": "Taisei to finish BIA terminal expansion",
+   "summary": "Japan's Taisei Corporation was awarded the contract for the remaining construction of the Bandaranaike International Airport terminal expansion.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Japans-Taisei-Corporation-awarded-BIA-terminal-expansion-contract/108-356758"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Sri Lanka up nine places in economic freedom index",
+   "summary": "Sri Lanka climbed nine places in the 2026 Economic Freedom of the World report.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/08/from-hospitals-to-luxury-hotels-caa-uncovers-substandard-bottled-water-racket/"
+   "url": "https://www.newswire.lk/2026/12/08/sri-lanka-climbs-nine-places-in-2026-economic-freedom-report/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "3,000 MT of raw cashew to be imported",
+   "summary": "The government will import 3,000 metric tonnes of raw cashew to meet local demand.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/08/3000-mt-of-raw-cashew-to-be-imported-to-meet-domestic-demand/"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Retired Navy officer arrested over 2010 abduction",
-   "summary": "A retired Navy petty officer was arrested over the white-van abduction and killing of Prageeth Nisansala in 2010, bringing arrests in the case to six. Police say he was held at an underground site at the Trincomalee naval base.",
+   "headline": "Diana Gamage pleads guilty to more visa charges",
+   "summary": "The former state minister admitted four more charges of staying in Sri Lanka without a valid visa, bringing the total to seven. Sentencing is set for January 14.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/08/271453/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Petition seeks framework for children with disabilities",
+   "summary": "A petition filed in the Court of Appeal asks for a national framework to support children with disabilities.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Court-of-appeal-petition-seeks-national-framework-for-children-with-disabilities/108-356760"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Scientist explains rare twin cyclones",
+   "summary": "An Australian-based oceanographer told Newsfirst that two cyclones on either side of the equator are feeding each other and moving west. He expects the main effects in Sri Lanka's south and south-east and linked the low southern sea levels to ocean conditions and the new moon.",
    "sources": [
     "Newsfirst"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/08/retired-navy-officer-arrested-over-2010-abduction-and-murder"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Two killed in separate Ambalangoda incidents",
-   "summary": "A 30-year-old man from Colombo and a 27-year-old woman who fled her home from attackers were found dead with cut injuries; police are investigating.",
-   "sources": [
-    "Newsfirst",
-    "Newswire"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/08/two-bodies-found-with-cut-injuries-in-separate-ambalangoda-incidents"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "15 Indian fishermen held off Delft",
-   "summary": "The Navy and Coast Guard detained 15 Indian fishermen and a trawler overnight for alleged poaching with banned bottom-trawling nets.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/08/15-indian-fishermen-apprehended-in-sri-lankan-waters-off-delft-island/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Arrest in alleged Rs. 4 bn investment fraud",
-   "summary": "Police arrested a man over an alleged Rs. 4 billion investment fraud, and separately a woman over a USD 4,260 online investment scam.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Man-arrested-over-alleged-Rs-4-Bn-investment-fraud/108-356701"
+   "url": "https://english.newsfirst.lk/2026/12/08/once-in-a-generation-cyclone-dance-extraordinary-twin-cyclones-spinning-below-sri-lanka"
   },
   {
    "section": "Weather & Disasters",
-   "headline": "Fishing banned from Galle to Pottuvil",
-   "summary": "Fishers and naval crews were told not to go to sea along the southern and eastern coast as the depression approaches.",
+   "headline": "Padeniya–Daladagama road closed",
+   "summary": "Flooding forced the closure of the Padeniya–Daladagama road. Motorists are advised to use other routes.",
    "sources": [
-    "Newsfirst",
-    "Newswire"
+    "Newswire",
+    "Newsfirst"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/08/fishing-banned-from-galle-to-pottuvil-due-to-heavy-rains"
+   "url": "https://english.newsfirst.lk/2026/12/08/major-road-closure-between-padeniya-and-daladagama"
   },
   {
    "section": "Weather & Disasters",
-   "headline": "Special trains as flooding cuts rail line",
-   "summary": "Railways are running special shuttle trains between Polonnaruwa and Manampitiya because of flooding.",
+   "headline": "Minor flood warning for Malwathu Oya",
+   "summary": "The Irrigation Department issued a minor flood warning for the Malwathu Oya basin.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Special-trains-between-Polonnaruwa-and-Manampitiya-due-to-flooding/108-356700"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Seven injured as tree falls on Walapane house",
-   "summary": "Seven members of one family were hurt when a tree crashed onto their home in Walapane.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Seven-family-members-injured-after-tree-crashes-onto-house-in-Walapane/108-356712"
+   "url": "https://www.dailymirror.lk/breaking-news/Minor-flood-warning-issued-for-Malwathu-Oya-basin/108-356755"
   },
   {
    "section": "Sports",
-   "headline": "Sangakkara admits political interference in selections",
-   "summary": "Kumar Sangakkara said politics influenced team selections during his career, without naming cases, and backed the new Cricket Bill that strips the Sports Minister of selection powers.",
+   "headline": "Question over Rumesh Tharanga at Sports Festival",
+   "summary": "D.V. Chanaka questioned why Rumesh Tharanga was used at the National Sports Festival.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/D-V-Chanaka-questions-use-of-Rumesh-Tharanga-at-National-Sports-Festival/108-356753"
+  },
+  {
+   "section": "International",
+   "headline": "Woman to command Indian Air Force unit",
+   "summary": "For the first time in its 94-year history, the Indian Air Force has named a woman officer to command a flying (helicopter) unit.",
    "sources": [
     "Newswire",
     "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/08/sangakkara-confirms-political-interference-in-team-selections-during-his-playing-career/"
+   "url": "https://www.dailymirror.lk/international/First-woman-officer-to-command-Indian-Air-Force-helicopter-unit/107-356772"
   },
   {
    "section": "International",
-   "headline": "UK under-16 social media ban to start in May",
-   "summary": "Britain will begin enforcing its social media ban for under-16s on 26 May 2027.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/international/UK-social-media-ban-for-under-16s-to-start-on-26-May/107-356680"
-  },
-  {
-   "section": "International",
-   "headline": "Oil prices extend decline",
-   "summary": "Crude fell further as oversupply worries outweighed concerns about shipping risks in the Strait of Hormuz.",
+   "headline": "Pentagon shutdown plan reported",
+   "summary": "A Pentagon directive reportedly lays out halting Ukraine aid and pulling troops from Europe if the US government shuts down.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Oil-extends-decline-as-surplus-concern-outweighs-Hormuz-shipping-risk/108-356687"
+   "url": "https://www.dailymirror.lk/international/Pentagon-prepares-to-pull-troops-from-Europe-and-halt-Ukraine-aid-if-US-government-shuts-down/107-356765"
+  },
+  {
+   "section": "International",
+   "headline": "AfD bids to lead a German state",
+   "summary": "Germany's AfD is seeking to form the first far-right state government since World War Two, in Saxony-Anhalt.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/international/Germanys-AfD-bids-for-first-far-right-state-government-since-World-War-Two/107-356764"
   }
  ]
 }

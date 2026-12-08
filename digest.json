@@ -1,213 +1,197 @@
 {
- "generatedAt": 1796730189814,
- "generatedAtText": "Tue 8 Dec 2026, 5:13 PM",
+ "generatedAt": 1796748189857,
+ "generatedAtText": "Tue 8 Dec 2026, 10:13 PM",
  "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "Cyclone forecast for tomorrow, severe storm by Friday",
-   "summary": "The deep depression about 310 km south-east of Hambantota is expected to become a cyclone by Wednesday evening and a severe cyclonic storm on Friday as it tracks west toward the Maldives. A red warning is in force and fishing from Pottuvil to Galle is barred until further notice.",
+   "headline": "O/L exams on Dec 9 and 10 postponed",
+   "summary": "The Examinations Department has postponed the GCE O/L papers set for Wednesday and Thursday because of the bad weather; new dates will be announced.",
+   "sources": [
+    "Daily Mirror",
+    "Newsfirst",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/OL-exams-scheduled-for-Dec-9-and-10-postponed/108-356781"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Major Mahaweli flood risk within 48 hours",
+   "summary": "Authorities warn of major flooding in 13 divisional secretariat areas along the Mahaweli, from Minipe and Mahiyanganaya to Kinniya and Muttur. At least 40 major and 34 medium reservoirs are now spilling.",
+   "sources": [
+    "Daily Mirror",
+    "Newsfirst",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Major-flood-risk-along-Mahaweli-River-within-next-48-hours/108-356782"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Cyclone Kaani heads towards the Maldives",
+   "summary": "The cyclone south of Sri Lanka is moving west-southwest and is forecast to reach the Maldives on December 10 or 11. Sri Lanka is not in its direct path, but fishermen are told to stay out of rough seas.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Cyclone-Kaani-expected-to-hit-Maldives-on-December-10-or-11/108-356790"
+  },
+  {
+   "section": "Top stories",
+   "headline": "SriLankan cabin crew call off strike",
+   "summary": "The Flight Attendants' Union dropped its planned trade union action after talks with management and the government settled several long-standing grievances.",
    "sources": [
     "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/08/srilankan-airlines-cabin-crew-call-off-planned-trade-union-action/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Only Rs. 87.6 bn of disaster relief funds spent",
+   "summary": "Officials told Parliament's Committee on Public Finance that only Rs. 87.6 bn of the Rs. 500 bn set aside for 2026 disaster relief has been used, blaming procurement delays. The committee approved a Rs. 260 bn supplementary estimate for 2027 rebuilding.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/08/only-rs-87-6-billion-spent-of-rs-500-billion-allocated-for-disaster-relief-in-2026/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Kowsalya Narenthiran named Jaffna MP",
+   "summary": "An extraordinary gazette names Kowsalya Narenthiran to the Jaffna seat left vacant by Ramanathan Archchuna's resignation.",
+   "sources": [
+    "Daily Mirror",
+    "Newsfirst",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Kowsalya-Narenthiran-replaces-Archchuna-as-Jaffna-MP/108-356788"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Four Israeli-made drones for US$12.8 mn",
+   "summary": "Sri Lanka will buy four BlueBird surveillance drones in a government-to-government deal for the Air Force's maritime and disaster work. The finance committee questioned the lack of competitive bidding.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-to-acquire-four-Israeli-made-drones-for-US-12-8-million/108-356780"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "US$15 mn US plan for digital infrastructure",
+   "summary": "The US Ambassador announced a $15 mn programme with the Digital Economy Ministry to upgrade government cloud systems and cybersecurity.",
+   "sources": [
+    "Newsfirst",
+    "Newswire"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/08/u-s-announces-15-million-initiative-to-modernise-sri-lanka%e2%80%99s-digital-infrastructure"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Mohan Peiris nominated for UN-linked award",
+   "summary": "The former Chief Justice has been nominated for a 'Power of One' award, recognising his work as Sri Lanka's UN envoy from 2021 to 2024.",
+   "sources": [
     "Newsfirst"
    ],
-   "url": "https://www.newswire.lk/2026/12/08/cyclone-expected-tomorrow-severe-cyclonic-storm-by-friday-met-department/"
+   "url": "https://english.newsfirst.lk/2026/12/08/former-chief-justice-mohan-peiris-nominated-for-prestigious-%e2%80%98power-of-one%e2%80%99-award-at-un"
   },
   {
-   "section": "Top stories",
-   "headline": "All eight Deduru Oya spill gates open",
-   "summary": "Releases from Deduru Oya rose to about 51,500 cusecs after all eight gates were opened, up from 35,200 cusecs this morning. People in low-lying areas are told to avoid the river and stay alert for flooding.",
+   "section": "Economy & Business",
+   "headline": "25 battery storage projects approved",
+   "summary": "Cabinet approved contracts for 25 standalone 10 MW/40 MWh battery storage projects, chosen from 217 bids. Lakdhanavi Limited was recommended for most sites.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/08/8-spill-gates-opened-at-deduru-oya-reservoir-public-warned-of-flooding-risks/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "No tsunami threat after Weligama sea recession",
-   "summary": "Fishermen in Weligama reported the sea pulling back around 75 metres and turning unusually calm, something they said they had not seen in decades. The Disaster Management Centre said there is no tsunami threat.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/No-tsunami-threat-following-unusual-sea-conditions-in-Weligama-DMC/108-356774"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Ex-SriLankan chairman to be indicted",
-   "summary": "The Bribery Commission told the Colombo Chief Magistrate it has finished its probe and will indict Nishantha Wickremesinghe over alleged losses from 2014 flight changes and use of public funds for an election rally.",
-   "sources": [
-    "Newswire",
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/08/nishantha-wickremesinghe-faces-indictment-as-ciaboc-concludes-probe"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Health Minister calls GMOA strike political",
-   "summary": "As the doctors' strike continued in three provinces, Health Minister Nalinda Jayatissa described it as politically motivated and said the union strikes when non-Rajapaksa governments are in power.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Nalinda-slams-GMOA-strike-as-politically-motivated/108-356768"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "President to lead Clean Colombo committee",
-   "summary": "Cabinet approved a high-level committee chaired by the President to drive the transformation of Colombo under the Clean Colombo initiative.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/President-to-chair-high-level-committee-to-transform-Colombo-under-Clean-Colombo-initiative/108-356770"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Seven cybersecurity projects approved",
-   "summary": "Cabinet cleared seven new projects under the national cybersecurity strategy.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/08/cabinet-approves-seven-new-cybersecurity-projects-under-national-strategy/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Sri Lanka joins WFP Executive Board",
-   "summary": "Sri Lanka has been elected to the UN World Food Programme's Executive Board for the first time.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/08/sri-lanka-elected-to-world-food-programme-executive-board-for-the-first-time/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Rs. 2 bn ward complex for Apeksha Hospital",
-   "summary": "A seven-storey, 500-bed ward complex costing about Rs. 2 billion is planned for the national cancer hospital at Maharagama.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Rs-2Bn-500-bed-ward-complex-planned-for-Apeksha-Hospital/108-356769"
+   "url": "https://www.newswire.lk/2026/12/08/cabinet-approves-contracts-for-25-battery-energy-storage-projects-across-sri-lanka/"
   },
   {
    "section": "Economy & Business",
-   "headline": "Ceylon Steel buys Seylan Bank stake",
-   "summary": "Ceylon Steel is acquiring a 9.99% stake in Seylan Bank from the LOLC Group in a deal worth about Rs. 2.8 billion.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/business-news/Ceylon-Steel-Buys-9-99-Stake-in-Seylan-Bank-PLC-from-LOLC-Group-in-Rs-2-8Bn-Deal/273-356762"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Taisei to finish BIA terminal expansion",
-   "summary": "Japan's Taisei Corporation was awarded the contract for the remaining construction of the Bandaranaike International Airport terminal expansion.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Japans-Taisei-Corporation-awarded-BIA-terminal-expansion-contract/108-356758"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Sri Lanka up nine places in economic freedom index",
-   "summary": "Sri Lanka climbed nine places in the 2026 Economic Freedom of the World report.",
+   "headline": "PM targets US$36 bn exports by 2030",
+   "summary": "At the Presidential Export Awards, PM Harini Amarasuriya set a 2030 export goal of US$36 bn. She said exports should reach about US$18.5 bn this year.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/08/sri-lanka-climbs-nine-places-in-2026-economic-freedom-report/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "3,000 MT of raw cashew to be imported",
-   "summary": "The government will import 3,000 metric tonnes of raw cashew to meet local demand.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/08/3000-mt-of-raw-cashew-to-be-imported-to-meet-domestic-demand/"
+   "url": "https://www.newswire.lk/2026/12/08/sri-lanka-targets-usd-36-billion-in-export-revenue-by-2030-pm/"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Diana Gamage pleads guilty to more visa charges",
-   "summary": "The former state minister admitted four more charges of staying in Sri Lanka without a valid visa, bringing the total to seven. Sentencing is set for January 14.",
+   "headline": "Patients hit by GMOA token strike",
+   "summary": "Patients who travelled long distances were left stranded as doctors struck in the Western, Southern and Sabaragamuwa provinces. The GMOA says it has had no invitation to talks.",
    "sources": [
-    "Newswire"
+    "Newsfirst"
    ],
-   "url": "https://www.newswire.lk/2026/12/08/271453/"
+   "url": "https://english.newsfirst.lk/2026/12/08/are-we-supposed-to-die-without-medicine-patients-slam-doctors-strike"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Petition seeks framework for children with disabilities",
-   "summary": "A petition filed in the Court of Appeal asks for a national framework to support children with disabilities.",
+   "headline": "New Director of Army Media",
+   "summary": "Brigadier Sumedha Rangama took over the Army's media directorate. His predecessor, Maj. Gen. W.S. Gamage, is now Military Secretary.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Court-of-appeal-petition-seeks-national-framework-for-children-with-disabilities/108-356760"
+   "url": "https://www.dailymirror.lk/breaking-news/Brigadier-Sumedha-Rangama-appointed-Director-of-Army-Media/108-356798"
   },
   {
    "section": "Weather & Disasters",
-   "headline": "Scientist explains rare twin cyclones",
-   "summary": "An Australian-based oceanographer told Newsfirst that two cyclones on either side of the equator are feeding each other and moving west. He expects the main effects in Sri Lanka's south and south-east and linked the low southern sea levels to ocean conditions and the new moon.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/08/once-in-a-generation-cyclone-dance-extraordinary-twin-cyclones-spinning-below-sri-lanka"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Padeniya–Daladagama road closed",
-   "summary": "Flooding forced the closure of the Padeniya–Daladagama road. Motorists are advised to use other routes.",
-   "sources": [
-    "Newswire",
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/08/major-road-closure-between-padeniya-and-daladagama"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Minor flood warning for Malwathu Oya",
-   "summary": "The Irrigation Department issued a minor flood warning for the Malwathu Oya basin.",
+   "headline": "Flood warning below Yan Oya",
+   "summary": "People living downstream of the Yan Oya are warned of possible flooding as reservoir releases continue.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Minor-flood-warning-issued-for-Malwathu-Oya-basin/108-356755"
+   "url": "https://www.dailymirror.lk/breaking-news/Public-warned-of-possible-flooding-in-Yan-Oya-downstream-areas/108-356785"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Tree blocks Kandy–Mahaiyawa rail line",
+   "summary": "A fallen tree blocked the Kandy–Mahaiyawa railway line, and crews worked to clear it.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Tree-falls-on-Kandy-Mahaiyawa-railway-line-clearance-work-underway/108-356783"
   },
   {
    "section": "Sports",
-   "headline": "Question over Rumesh Tharanga at Sports Festival",
-   "summary": "D.V. Chanaka questioned why Rumesh Tharanga was used at the National Sports Festival.",
+   "headline": "Carrom teams home with world title",
+   "summary": "The women's team won Sri Lanka's first world carrom team title in Italy, beating India 2-1 in the final, and the men's team took silver.",
    "sources": [
-    "Daily Mirror"
+    "Newsfirst"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/D-V-Chanaka-questions-use-of-Rumesh-Tharanga-at-National-Sports-Festival/108-356753"
+   "url": "https://english.newsfirst.lk/2026/12/08/sri-lanka-teams-returns-home-with-historic-carrom-world-title-and-men-s-team-silver"
+  },
+  {
+   "section": "Sports",
+   "headline": "Two Sri Lankans up for ICC monthly award",
+   "summary": "Vishmi Gunaratne and Sathya Sandeepani are on the shortlist for ICC Women's Player of the Month.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Vishmi-Gunaratne-Sandeepani-nominated-for-ICC-Womens-player-of-the-month/108-356784"
   },
   {
    "section": "International",
-   "headline": "Woman to command Indian Air Force unit",
-   "summary": "For the first time in its 94-year history, the Indian Air Force has named a woman officer to command a flying (helicopter) unit.",
+   "headline": "Ethiopian athlete found dead at 20",
+   "summary": "A 20-year-old Ethiopian athletics star was found dead, and police named her husband as the main suspect.",
    "sources": [
-    "Newswire",
-    "Daily Mirror"
+    "Daily Mirror",
+    "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/international/First-woman-officer-to-command-Indian-Air-Force-helicopter-unit/107-356772"
+   "url": "https://www.dailymirror.lk/breaking-news/Ethiopian-athletics-star-found-dead-at-20-husband-named-as-prime-suspect/108-356793"
   },
   {
    "section": "International",
-   "headline": "Pentagon shutdown plan reported",
-   "summary": "A Pentagon directive reportedly lays out halting Ukraine aid and pulling troops from Europe if the US government shuts down.",
+   "headline": "Trump links shutdown to troops and Ukraine aid",
+   "summary": "President Trump threatened to pull troops and end Ukraine aid if Congress lets the government shut down when funding runs out on Friday.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/international/Pentagon-prepares-to-pull-troops-from-Europe-and-halt-Ukraine-aid-if-US-government-shuts-down/107-356765"
+   "url": "https://www.dailymirror.lk/international/Trump-threatens-to-pull-troops-Ukraine-aid-if-Congress-doesnt-avoid-government-shutdown/107-356787"
   },
   {
    "section": "International",
-   "headline": "AfD bids to lead a German state",
-   "summary": "Germany's AfD is seeking to form the first far-right state government since World War Two, in Saxony-Anhalt.",
+   "headline": "Airline profits fall on fuel costs",
+   "summary": "IATA says global airline profits are falling sharply because of soaring jet fuel prices.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/international/Germanys-AfD-bids-for-first-far-right-state-government-since-World-War-Two/107-356764"
+   "url": "https://www.dailymirror.lk/international/Global-airline-profits-tumble-on-soaring-jet-fuel-costs-IATA-says/107-356789"
   }
  ]
 }

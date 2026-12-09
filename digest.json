@@ -1,197 +1,212 @@
 {
- "generatedAt": 1796748189857,
- "generatedAtText": "Tue 8 Dec 2026, 10:13 PM",
+ "generatedAt": 1796798597101,
+ "generatedAtText": "Wed 9 Dec 2026, 12:13 PM",
  "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "O/L exams on Dec 9 and 10 postponed",
-   "summary": "The Examinations Department has postponed the GCE O/L papers set for Wednesday and Thursday because of the bad weather; new dates will be announced.",
+   "headline": "Cyclone Kaani floods affect 23,700+",
+   "summary": "Kaani was expected to strengthen into a severe cyclonic storm on Wednesday while passing well off the south coast towards the Maldives. Flooding and storms have hit about 23,700 people in 14 districts, mostly in Batticaloa, and one person is missing.",
    "sources": [
-    "Daily Mirror",
     "Newsfirst",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/OL-exams-scheduled-for-Dec-9-and-10-postponed/108-356781"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Major Mahaweli flood risk within 48 hours",
-   "summary": "Authorities warn of major flooding in 13 divisional secretariat areas along the Mahaweli, from Minipe and Mahiyanganaya to Kinniya and Muttur. At least 40 major and 34 medium reservoirs are now spilling.",
-   "sources": [
-    "Daily Mirror",
-    "Newsfirst",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Major-flood-risk-along-Mahaweli-River-within-next-48-hours/108-356782"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Cyclone Kaani heads towards the Maldives",
-   "summary": "The cyclone south of Sri Lanka is moving west-southwest and is forecast to reach the Maldives on December 10 or 11. Sri Lanka is not in its direct path, but fishermen are told to stay out of rough seas.",
-   "sources": [
+    "Newswire",
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Cyclone-Kaani-expected-to-hit-Maldives-on-December-10-or-11/108-356790"
+   "url": "https://english.newsfirst.lk/2026/12/09/23-713-people-affected-as-cyclone-kaani-triggers-flooding-across-sri-lanka"
   },
   {
    "section": "Top stories",
-   "headline": "SriLankan cabin crew call off strike",
-   "summary": "The Flight Attendants' Union dropped its planned trade union action after talks with management and the government settled several long-standing grievances.",
+   "headline": "Red landslide alerts for 16 areas",
+   "summary": "The NBRI has issued landslide warnings for seven districts until 2:30 AM Thursday. Sixteen divisions in Kandy, Matale and Nuwara Eliya are on the highest level, where people should evacuate if rain continues.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/09/landslide-warnings-issued-for-seven-districts-16-areas-under-red-alert/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "ADB: 4.3% growth this year, 4% in 2027",
+   "summary": "The Asian Development Bank expects Sri Lanka to grow 4.3% in 2026, revised upwards, and has cut its 2027 forecast to 4%. Both figures are below the South Asian average.",
    "sources": [
     "Newswire",
     "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/08/srilankan-airlines-cabin-crew-call-off-planned-trade-union-action/"
+   "url": "https://www.newswire.lk/2026/12/09/adb-cuts-sri-lankas-2027-economic-growth-forecast-to-4/"
   },
   {
    "section": "Top stories",
-   "headline": "Only Rs. 87.6 bn of disaster relief funds spent",
-   "summary": "Officials told Parliament's Committee on Public Finance that only Rs. 87.6 bn of the Rs. 500 bn set aside for 2026 disaster relief has been used, blaming procurement delays. The committee approved a Rs. 260 bn supplementary estimate for 2027 rebuilding.",
+   "headline": "Former minister Felix Perera dies at 81",
+   "summary": "Felix Perera was a Gampaha District MP from 1994 to 2015. He held several Cabinet portfolios, including Transport, Fisheries and Social Services.",
+   "sources": [
+    "Newswire",
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/09/former-minister-felix-perera-passes-away-at-81/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Minister details baby's death in GMOA strike",
+   "summary": "Health Minister Nalinda Jayatissa says a consultant at Trincomalee Hospital did not answer repeated calls while a baby died during delivery in a GMOA strike earlier this year. Two doctors have been interdicted.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/08/only-rs-87-6-billion-spent-of-rs-500-billion-allocated-for-disaster-relief-in-2026/"
+   "url": "https://www.newswire.lk/2026/12/09/six-unanswered-calls-health-minister-reveals-details-of-babys-death-during-gmoa-strike/"
   },
   {
    "section": "Politics & Government",
-   "headline": "Kowsalya Narenthiran named Jaffna MP",
-   "summary": "An extraordinary gazette names Kowsalya Narenthiran to the Jaffna seat left vacant by Ramanathan Archchuna's resignation.",
+   "headline": "Kowsalya Narenthiran sworn in as MP",
+   "summary": "The new Jaffna District MP took her oath in Parliament as an independent member. This raises the number of women in Parliament to 23.",
+   "sources": [
+    "Newswire",
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/09/kowsalya-narenthiran-sworn-in-as-member-of-parliament"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Age limits for JPs debated in Parliament",
+   "summary": "Opposition Leader Sajith Premadasa questioned the new age and qualification rules for Justices of the Peace and asked whether they should also apply to MPs. Justice Minister Harshana Nanayakkara said some MPs might not meet such rules but that he cannot set them.",
    "sources": [
     "Daily Mirror",
-    "Newsfirst",
     "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Kowsalya-Narenthiran-replaces-Archchuna-as-Jaffna-MP/108-356788"
+   "url": "https://www.dailymirror.lk/breaking-news/MPs-could-also-face-age-and-medical-fitness-criteria-Justice-Minister-tells-Parliament/108-356817"
   },
   {
    "section": "Politics & Government",
-   "headline": "Four Israeli-made drones for US$12.8 mn",
-   "summary": "Sri Lanka will buy four BlueBird surveillance drones in a government-to-government deal for the Air Force's maritime and disaster work. The finance committee questioned the lack of competitive bidding.",
+   "headline": "Ranil Wickremesinghe case taken up",
+   "summary": "The Fort Magistrate's Court was due to hear the CID case on Wednesday over the alleged misuse of about Rs. 16.6 million on the former President's 2023 UK trip.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-to-acquire-four-Israeli-made-drones-for-US-12-8-million/108-356780"
+   "url": "https://www.dailymirror.lk/breaking-news/Case-against-Ranil-Wickremesinghe-to-be-taken-up-today/108-356807"
   },
   {
    "section": "Politics & Government",
-   "headline": "US$15 mn US plan for digital infrastructure",
-   "summary": "The US Ambassador announced a $15 mn programme with the Digital Economy Ministry to upgrade government cloud systems and cybersecurity.",
+   "headline": "Sri Lanka abstains on UN colonialism vote",
+   "summary": "Sri Lanka was one of 21 countries that abstained on a UN resolution about modern forms of colonialism.",
    "sources": [
-    "Newsfirst",
-    "Newswire"
+    "Newswire",
+    "Daily Mirror"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/08/u-s-announces-15-million-initiative-to-modernise-sri-lanka%e2%80%99s-digital-infrastructure"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Mohan Peiris nominated for UN-linked award",
-   "summary": "The former Chief Justice has been nominated for a 'Power of One' award, recognising his work as Sri Lanka's UN envoy from 2021 to 2024.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/08/former-chief-justice-mohan-peiris-nominated-for-prestigious-%e2%80%98power-of-one%e2%80%99-award-at-un"
+   "url": "https://www.newswire.lk/2026/12/09/sri-lanka-abstains-from-un-vote-on-contemporary-forms-of-colonialism/"
   },
   {
    "section": "Economy & Business",
-   "headline": "25 battery storage projects approved",
-   "summary": "Cabinet approved contracts for 25 standalone 10 MW/40 MWh battery storage projects, chosen from 217 bids. Lakdhanavi Limited was recommended for most sites.",
+   "headline": "US$100 mn ADB loans for agriculture",
+   "summary": "The government has signed Asian Development Bank loan agreements worth US$100 million to improve agricultural value chains and commercial farming.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/08/cabinet-approves-contracts-for-25-battery-energy-storage-projects-across-sri-lanka/"
+   "url": "https://www.newswire.lk/2026/12/09/sri-lanka-signs-us-100-million-adb-loan-agreements-to-boost-agriculture-sector/"
   },
   {
    "section": "Economy & Business",
-   "headline": "PM targets US$36 bn exports by 2030",
-   "summary": "At the Presidential Export Awards, PM Harini Amarasuriya set a 2030 export goal of US$36 bn. She said exports should reach about US$18.5 bn this year.",
+   "headline": "Keeri Samba at a controlled price",
+   "summary": "Keeri Samba rice will be sold at a controlled price during the festive season.",
    "sources": [
-    "Newswire"
+    "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/08/sri-lanka-targets-usd-36-billion-in-export-revenue-by-2030-pm/"
+   "url": "https://www.dailymirror.lk/recomended-news/Keeri-Samba-to-be-sold-at-controlled-price-during-festive-season/277-356816"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Public views sought on labour law reforms",
+   "summary": "The public can send in views on the planned labour law reforms until February.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Public-views-on-labour-law-reforms-to-be-collected-by-February/108-356827"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Patients hit by GMOA token strike",
-   "summary": "Patients who travelled long distances were left stranded as doctors struck in the Western, Southern and Sabaragamuwa provinces. The GMOA says it has had no invitation to talks.",
+   "headline": "Online portal for bribery complaints",
+   "summary": "On International Anti-Corruption Day, CIABOC launched a website and app where people can file bribery and corruption complaints online.",
    "sources": [
+    "Newswire",
     "Newsfirst"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/08/are-we-supposed-to-die-without-medicine-patients-slam-doctors-strike"
+   "url": "https://english.newsfirst.lk/2026/12/09/ciaboc-launches-online-complaint-app-on-international-anti-corruption-day"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "New Director of Army Media",
-   "summary": "Brigadier Sumedha Rangama took over the Army's media directorate. His predecessor, Maj. Gen. W.S. Gamage, is now Military Secretary.",
+   "headline": "Husband held over Meegahathenna murder",
+   "summary": "Police arrested a man over the killing of his 23-year-old wife, which followed a family dispute.",
    "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Brigadier-Sumedha-Rangama-appointed-Director-of-Army-Media/108-356798"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Flood warning below Yan Oya",
-   "summary": "People living downstream of the Yan Oya are warned of possible flooding as reservoir releases continue.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Public-warned-of-possible-flooding-in-Yan-Oya-downstream-areas/108-356785"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Tree blocks Kandy–Mahaiyawa rail line",
-   "summary": "A fallen tree blocked the Kandy–Mahaiyawa railway line, and crews worked to clear it.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Tree-falls-on-Kandy-Mahaiyawa-railway-line-clearance-work-underway/108-356783"
-  },
-  {
-   "section": "Sports",
-   "headline": "Carrom teams home with world title",
-   "summary": "The women's team won Sri Lanka's first world carrom team title in Italy, beating India 2-1 in the final, and the men's team took silver.",
-   "sources": [
+    "Newswire",
     "Newsfirst"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/08/sri-lanka-teams-returns-home-with-historic-carrom-world-title-and-men-s-team-silver"
+   "url": "https://english.newsfirst.lk/2026/12/09/family-dispute-turns-deadly-23-year-old-woman-murdered-in-meegahatenna"
   },
   {
-   "section": "Sports",
-   "headline": "Two Sri Lankans up for ICC monthly award",
-   "summary": "Vishmi Gunaratne and Sathya Sandeepani are on the shortlist for ICC Women's Player of the Month.",
+   "section": "Local / Crime & Courts",
+   "headline": "83,000 bottles of fake-certified water seized",
+   "summary": "Officials seized about 83,000 bottles of drinking water with false SLS certification in Gampola.",
    "sources": [
     "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Vishmi-Gunaratne-Sandeepani-nominated-for-ICC-Womens-player-of-the-month/108-356784"
+   "url": "https://www.dailymirror.lk/breaking-news/83-000-bottles-of-fake-SLS-certified-water-seized-in-Gampola/108-356808"
   },
   {
-   "section": "International",
-   "headline": "Ethiopian athlete found dead at 20",
-   "summary": "A 20-year-old Ethiopian athletics star was found dead, and police named her husband as the main suspect.",
+   "section": "Local / Crime & Courts",
+   "headline": "Tourist hotline 1912 now runs 24/7",
+   "summary": "Tourists can now call the free 1912 line at any hour, which helps during the current floods.",
    "sources": [
-    "Daily Mirror",
-    "Newswire"
+    "Newswire",
+    "Newsfirst",
+    "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Ethiopian-athletics-star-found-dead-at-20-husband-named-as-prime-suspect/108-356793"
+   "url": "https://english.newsfirst.lk/2026/12/09/sri-lanka-floods-tourists-urged-to-call-free-1912-hotline-for-emergency-assistance"
   },
   {
-   "section": "International",
-   "headline": "Trump links shutdown to troops and Ukraine aid",
-   "summary": "President Trump threatened to pull troops and end Ukraine aid if Congress lets the government shut down when funding runs out on Friday.",
+   "section": "Weather & Disasters",
+   "headline": "Fishers told to stay off southern seas",
+   "summary": "Fishing and naval communities have been warned to keep out of rough seas from Pottuvil to Galle, where winds may reach 60–70 km/h.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/09/cyclone-kaani-warning-issued-to-naval-and-fishing-communities/"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Fog and rain disrupt hill-country travel",
+   "summary": "Dense fog and heavy rain slowed traffic in the Central Highlands. Train services between Nanu Oya and Badulla have resumed.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/international/Trump-threatens-to-pull-troops-Ukraine-aid-if-Congress-doesnt-avoid-government-shutdown/107-356787"
+   "url": "https://www.dailymirror.lk/breaking-news/Train-services-between-Nanu-Oya-and-Badulla-restored/108-356815"
   },
   {
-   "section": "International",
-   "headline": "Airline profits fall on fuel costs",
-   "summary": "IATA says global airline profits are falling sharply because of soaring jet fuel prices.",
+   "section": "Weather & Disasters",
+   "headline": "State agencies on standby",
+   "summary": "Officials have put state agencies on alert in case the weather gets worse.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/international/Global-airline-profits-tumble-on-soaring-jet-fuel-costs-IATA-says/107-356789"
+   "url": "https://www.dailymirror.lk/breaking-news/State-machinery-on-standby-as-weather-threatens-to-worsen/108-356823"
+  },
+  {
+   "section": "International",
+   "headline": "Houthi projectile hits Riyadh tower",
+   "summary": "Saudi officials say a projectile struck the Kingdom Tower in Riyadh and injured at least 13 people.",
+   "sources": [
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/09/houthi-projectile-hits-riyadh-s-kingdom-tower-injuring-at-least-13-saudi-officials-say"
+  },
+  {
+   "section": "International",
+   "headline": "Netanyahu calls rally against Eisenkot",
+   "summary": "Israel's Prime Minister said he would not give up and called supporters to a protest rally against rival Gadi Eisenkot.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/international/Im-not-giving-up-Netanyahu-as-he-calls-for-protest-rally-against-Eisenkot/107-356812"
   }
  ]
 }

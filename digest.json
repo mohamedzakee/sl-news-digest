@@ -1,212 +1,190 @@
 {
- "generatedAt": 1796798597101,
- "generatedAtText": "Wed 9 Dec 2026, 12:13 PM",
+ "generatedAt": 1796816598796,
+ "generatedAtText": "Wed 9 Dec 2026, 5:13 PM",
  "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "Cyclone Kaani floods affect 23,700+",
-   "summary": "Kaani was expected to strengthen into a severe cyclonic storm on Wednesday while passing well off the south coast towards the Maldives. Flooding and storms have hit about 23,700 people in 14 districts, mostly in Batticaloa, and one person is missing.",
+   "headline": "President compares corruption to a Hydra",
+   "summary": "At Anti-Corruption Day, AKD said graft starts in centres of power and needs long-term social change.",
+   "sources": [
+    "Daily Mirror",
+    "Newsfirst"
+   ],
+   "url": "https://www.dailymirror.lk/recomended-news/President-likens-corruption-to-Hydra-says-it-is-rooted-in-centres-of-power/277-356885"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Cyclone Kaani heads for Maldives; rain alert",
+   "summary": "Kaani is moving away towards the Maldives, but 10 districts are under an amber heavy-rain warning.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/09/cyclone-kaani-moves-away-from-sri-lanka-towards-maldives-heavy-rain-warning-issued-for-10-districts/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "BIA second terminal contract goes to Taisei",
+   "summary": "Japan's Taisei got the JICA-funded contract; work stalled since 2022 is set to resume in early 2027.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Construction-of-BIAs-second-terminal-to-resume-in-2027/108-356884"
+  },
+  {
+   "section": "Top stories",
+   "headline": "US grants $15m for Sri Lanka's digital upgrade",
+   "summary": "The grant will upgrade the government cloud, cybersecurity and sovereign AI capacity.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/US-grants-Sri-Lanka-US-15-million-for-digital-transformation/108-356864"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Ex-Navy Commander Piyal de Silva dies",
+   "summary": "Admiral Piyal de Silva, the 23rd Navy Commander (2019–20), has passed away.",
    "sources": [
     "Newsfirst",
     "Newswire",
     "Daily Mirror"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/09/23-713-people-affected-as-cyclone-kaani-triggers-flooding-across-sri-lanka"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Red landslide alerts for 16 areas",
-   "summary": "The NBRI has issued landslide warnings for seven districts until 2:30 AM Thursday. Sixteen divisions in Kandy, Matale and Nuwara Eliya are on the highest level, where people should evacuate if rain continues.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/09/landslide-warnings-issued-for-seven-districts-16-areas-under-red-alert/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "ADB: 4.3% growth this year, 4% in 2027",
-   "summary": "The Asian Development Bank expects Sri Lanka to grow 4.3% in 2026, revised upwards, and has cut its 2027 forecast to 4%. Both figures are below the South Asian average.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/09/adb-cuts-sri-lankas-2027-economic-growth-forecast-to-4/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Former minister Felix Perera dies at 81",
-   "summary": "Felix Perera was a Gampaha District MP from 1994 to 2015. He held several Cabinet portfolios, including Transport, Fisheries and Social Services.",
-   "sources": [
-    "Newswire",
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/09/former-minister-felix-perera-passes-away-at-81/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Minister details baby's death in GMOA strike",
-   "summary": "Health Minister Nalinda Jayatissa says a consultant at Trincomalee Hospital did not answer repeated calls while a baby died during delivery in a GMOA strike earlier this year. Two doctors have been interdicted.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/09/six-unanswered-calls-health-minister-reveals-details-of-babys-death-during-gmoa-strike/"
+   "url": "https://english.newsfirst.lk/2026/12/09/former-sri-lanka-navy-commander-admiral-piyal-de-silva-passes-away"
   },
   {
    "section": "Politics & Government",
-   "headline": "Kowsalya Narenthiran sworn in as MP",
-   "summary": "The new Jaffna District MP took her oath in Parliament as an independent member. This raises the number of women in Parliament to 23.",
+   "headline": "New Jaffna MP warned over LTTE references",
+   "summary": "The Deputy Speaker said her maiden-speech references to the LTTE would be removed from Hansard.",
    "sources": [
-    "Newswire",
-    "Newsfirst",
-    "Daily Mirror"
+    "Newswire"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/09/kowsalya-narenthiran-sworn-in-as-member-of-parliament"
+   "url": "https://www.newswire.lk/2026/12/09/new-jaffna-mp-kowsalya-narenthiran-warned-over-ltte-references-in-maiden-speech/"
   },
   {
    "section": "Politics & Government",
-   "headline": "Age limits for JPs debated in Parliament",
-   "summary": "Opposition Leader Sajith Premadasa questioned the new age and qualification rules for Justices of the Peace and asked whether they should also apply to MPs. Justice Minister Harshana Nanayakkara said some MPs might not meet such rules but that he cannot set them.",
+   "headline": "Namal asks why SL abstained on UN vote",
+   "summary": "He asked the government to explain its abstention on the UN resolution on modern colonialism.",
    "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/09/why-did-sri-lanka-abstain-from-un-vote-on-colonialism-namal-questions-govt/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Ranil's UK trip case put off to Jan 6",
+   "summary": "The case over his Rs. 16.6 million UK trip will be taken up again on January 6.",
+   "sources": [
+    "Newsfirst",
     "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/MPs-could-also-face-age-and-medical-fitness-criteria-Justice-Minister-tells-Parliament/108-356817"
+   "url": "https://english.newsfirst.lk/2026/12/09/ranil-wickremesinghe-s-case-to-be-taken-up-on-january-6"
   },
   {
    "section": "Politics & Government",
-   "headline": "Ranil Wickremesinghe case taken up",
-   "summary": "The Fort Magistrate's Court was due to hear the CID case on Wednesday over the alleged misuse of about Rs. 16.6 million on the former President's 2023 UK trip.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Case-against-Ranil-Wickremesinghe-to-be-taken-up-today/108-356807"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Sri Lanka abstains on UN colonialism vote",
-   "summary": "Sri Lanka was one of 21 countries that abstained on a UN resolution about modern forms of colonialism.",
+   "headline": "GovTech moved under Digital Economy Ministry",
+   "summary": "The President has revised the ministry's mandate and the institutions under it.",
    "sources": [
     "Newswire",
     "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/09/sri-lanka-abstains-from-un-vote-on-contemporary-forms-of-colonialism/"
+   "url": "https://www.newswire.lk/2026/12/09/president-revises-digital-economy-ministrys-mandate-brings-govtech-under-its-purview/"
   },
   {
    "section": "Economy & Business",
-   "headline": "US$100 mn ADB loans for agriculture",
-   "summary": "The government has signed Asian Development Bank loan agreements worth US$100 million to improve agricultural value chains and commercial farming.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/09/sri-lanka-signs-us-100-million-adb-loan-agreements-to-boost-agriculture-sector/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Keeri Samba at a controlled price",
-   "summary": "Keeri Samba rice will be sold at a controlled price during the festive season.",
+   "headline": "Govt targets $36bn in exports by 2030",
+   "summary": "The PM set the goal at the Presidential Export Awards; Omega Line was named Exporter of the Year.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/recomended-news/Keeri-Samba-to-be-sold-at-controlled-price-during-festive-season/277-356816"
+   "url": "https://www.dailymirror.lk/business/Sri-Lanka-aims-to-nearly-double-exports-by-2030/215-356863"
   },
   {
    "section": "Economy & Business",
-   "headline": "Public views sought on labour law reforms",
-   "summary": "The public can send in views on the planned labour law reforms until February.",
+   "headline": "CAA finds violations in 1,088 of 1,217 raids",
+   "summary": "Festive-season raids found overpricing, missing price tags and expired goods; checks run to Jan 15.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Public-views-on-labour-law-reforms-to-be-collected-by-February/108-356827"
+   "url": "https://www.dailymirror.lk/breaking-news/CAA-conducts-1-217-raids-in-15-days-finds-violations-in-1-088-cases/108-356881"
   },
   {
-   "section": "Local / Crime & Courts",
-   "headline": "Online portal for bribery complaints",
-   "summary": "On International Anti-Corruption Day, CIABOC launched a website and app where people can file bribery and corruption complaints online.",
+   "section": "Economy & Business",
+   "headline": "Ceylon Steel buys Rs. 2.75bn Seylan stake",
+   "summary": "Ceylon Steel has bought a Rs. 2.75bn stake in Seylan Bank.",
    "sources": [
-    "Newswire",
-    "Newsfirst"
+    "Daily Mirror"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/09/ciaboc-launches-online-complaint-app-on-international-anti-corruption-day"
+   "url": "https://www.dailymirror.lk/business/Ceylon-Steel-expands-banking-footprint-with-Rs-2-75bn-Seylan-stake-acquisition/215-356858"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Husband held over Meegahathenna murder",
-   "summary": "Police arrested a man over the killing of his 23-year-old wife, which followed a family dispute.",
-   "sources": [
-    "Newswire",
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/09/family-dispute-turns-deadly-23-year-old-woman-murdered-in-meegahatenna"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "83,000 bottles of fake-certified water seized",
-   "summary": "Officials seized about 83,000 bottles of drinking water with false SLS certification in Gampola.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/83-000-bottles-of-fake-SLS-certified-water-seized-in-Gampola/108-356808"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Tourist hotline 1912 now runs 24/7",
-   "summary": "Tourists can now call the free 1912 line at any hour, which helps during the current floods.",
+   "headline": "Crewless, flagless vessel washes up at Vakarai",
+   "summary": "The Navy found the boat at Mankerni beach and handed it to police; storms likely set it adrift.",
    "sources": [
     "Newswire",
     "Newsfirst",
     "Daily Mirror"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/09/sri-lanka-floods-tourists-urged-to-call-free-1912-hotline-for-emergency-assistance"
+   "url": "https://www.newswire.lk/2026/12/09/mystery-vessel-washes-ashore-in-vakarai-no-crew-found/"
   },
   {
    "section": "Weather & Disasters",
-   "headline": "Fishers told to stay off southern seas",
-   "summary": "Fishing and naval communities have been warned to keep out of rough seas from Pottuvil to Galle, where winds may reach 60–70 km/h.",
+   "headline": "Forces continue flood and landslide relief",
+   "summary": "Troops reopened a landslide-cut road in Udadumbara; the Navy has 23 relief teams deployed.",
    "sources": [
     "Newswire",
     "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/09/cyclone-kaani-warning-issued-to-naval-and-fishing-communities/"
+   "url": "https://www.newswire.lk/2026/12/09/armed-forces-continue-relief-operations-in-flood-and-landslide-affected-areas/"
   },
   {
    "section": "Weather & Disasters",
-   "headline": "Fog and rain disrupt hill-country travel",
-   "summary": "Dense fog and heavy rain slowed traffic in the Central Highlands. Train services between Nanu Oya and Badulla have resumed.",
+   "headline": "Elephant herd swept down swollen Mahaweli",
+   "summary": "The herd was carried about 500 m near Mahiyangana before reaching the bank at Minipe.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Train-services-between-Nanu-Oya-and-Badulla-restored/108-356815"
+   "url": "https://www.dailymirror.lk/breaking-news/Wild-elephant-herd-swept-away-by-floodwaters/108-356855"
   },
   {
-   "section": "Weather & Disasters",
-   "headline": "State agencies on standby",
-   "summary": "Officials have put state agencies on alert in case the weather gets worse.",
+   "section": "Sports",
+   "headline": "Nalanda rugby vice-captain dies after practice",
+   "summary": "Nethmira Navithmal collapsed at morning practice; the cause of death is not yet known.",
    "sources": [
-    "Daily Mirror"
+    "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/State-machinery-on-standby-as-weather-threatens-to-worsen/108-356823"
+   "url": "https://www.newswire.lk/2026/12/09/school-rugby-tragedy-nalanda-college-mourns-sudden-death-of-rugby-vice-captain/"
   },
   {
    "section": "International",
-   "headline": "Houthi projectile hits Riyadh tower",
-   "summary": "Saudi officials say a projectile struck the Kingdom Tower in Riyadh and injured at least 13 people.",
+   "headline": "Iran shuts down over gas shortage and flu",
+   "summary": "Offices closed for a day to save gas amid a flu surge; schools and universities moved online.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/09/iran-in-public-shutdown-over-flu-outbreak-and-gas-shortages"
+  },
+  {
+   "section": "International",
+   "headline": "Japan airport glitches cancel dozens of flights",
+   "summary": "Malfunctions at Japan's two largest airlines caused delays and dozens of cancellations.",
    "sources": [
     "Newsfirst",
     "Daily Mirror"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/09/houthi-projectile-hits-riyadh-s-kingdom-tower-injuring-at-least-13-saudi-officials-say"
+   "url": "https://english.newsfirst.lk/2026/12/09/japan-s-two-largest-airlines-report-malfunctions-at-airports-causing-dozens-of-cancellations"
   },
   {
    "section": "International",
-   "headline": "Netanyahu calls rally against Eisenkot",
-   "summary": "Israel's Prime Minister said he would not give up and called supporters to a protest rally against rival Gadi Eisenkot.",
+   "headline": "Afghanistan claims raids into Pakistan",
+   "summary": "Kabul says it struck back after Pakistani strikes on the border.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/international/Im-not-giving-up-Netanyahu-as-he-calls-for-protest-rally-against-Eisenkot/107-356812"
+   "url": "https://www.dailymirror.lk/international/Afghanistan-claims-retaliatory-raids-in-Pakistan-after-border-strikes/107-356867"
   }
  ]
 }

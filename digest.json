@@ -1,190 +1,25 @@
 {
- "generatedAt": 1796816598796,
- "generatedAtText": "Wed 9 Dec 2026, 5:13 PM",
+ "generatedAt": 1796834591919,
+ "generatedAtText": "Wed 9 Dec 2026, 10:15 PM",
  "status": "Couldn't read: Daily News",
  "items": [
-  {
-   "section": "Top stories",
-   "headline": "President compares corruption to a Hydra",
-   "summary": "At Anti-Corruption Day, AKD said graft starts in centres of power and needs long-term social change.",
-   "sources": [
-    "Daily Mirror",
-    "Newsfirst"
-   ],
-   "url": "https://www.dailymirror.lk/recomended-news/President-likens-corruption-to-Hydra-says-it-is-rooted-in-centres-of-power/277-356885"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Cyclone Kaani heads for Maldives; rain alert",
-   "summary": "Kaani is moving away towards the Maldives, but 10 districts are under an amber heavy-rain warning.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/09/cyclone-kaani-moves-away-from-sri-lanka-towards-maldives-heavy-rain-warning-issued-for-10-districts/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "BIA second terminal contract goes to Taisei",
-   "summary": "Japan's Taisei got the JICA-funded contract; work stalled since 2022 is set to resume in early 2027.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Construction-of-BIAs-second-terminal-to-resume-in-2027/108-356884"
-  },
-  {
-   "section": "Top stories",
-   "headline": "US grants $15m for Sri Lanka's digital upgrade",
-   "summary": "The grant will upgrade the government cloud, cybersecurity and sovereign AI capacity.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/US-grants-Sri-Lanka-US-15-million-for-digital-transformation/108-356864"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Ex-Navy Commander Piyal de Silva dies",
-   "summary": "Admiral Piyal de Silva, the 23rd Navy Commander (2019–20), has passed away.",
-   "sources": [
-    "Newsfirst",
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/09/former-sri-lanka-navy-commander-admiral-piyal-de-silva-passes-away"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "New Jaffna MP warned over LTTE references",
-   "summary": "The Deputy Speaker said her maiden-speech references to the LTTE would be removed from Hansard.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/09/new-jaffna-mp-kowsalya-narenthiran-warned-over-ltte-references-in-maiden-speech/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Namal asks why SL abstained on UN vote",
-   "summary": "He asked the government to explain its abstention on the UN resolution on modern colonialism.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/09/why-did-sri-lanka-abstain-from-un-vote-on-colonialism-namal-questions-govt/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Ranil's UK trip case put off to Jan 6",
-   "summary": "The case over his Rs. 16.6 million UK trip will be taken up again on January 6.",
-   "sources": [
-    "Newsfirst",
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/09/ranil-wickremesinghe-s-case-to-be-taken-up-on-january-6"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "GovTech moved under Digital Economy Ministry",
-   "summary": "The President has revised the ministry's mandate and the institutions under it.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/09/president-revises-digital-economy-ministrys-mandate-brings-govtech-under-its-purview/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Govt targets $36bn in exports by 2030",
-   "summary": "The PM set the goal at the Presidential Export Awards; Omega Line was named Exporter of the Year.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/business/Sri-Lanka-aims-to-nearly-double-exports-by-2030/215-356863"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "CAA finds violations in 1,088 of 1,217 raids",
-   "summary": "Festive-season raids found overpricing, missing price tags and expired goods; checks run to Jan 15.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/CAA-conducts-1-217-raids-in-15-days-finds-violations-in-1-088-cases/108-356881"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Ceylon Steel buys Rs. 2.75bn Seylan stake",
-   "summary": "Ceylon Steel has bought a Rs. 2.75bn stake in Seylan Bank.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/business/Ceylon-Steel-expands-banking-footprint-with-Rs-2-75bn-Seylan-stake-acquisition/215-356858"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Crewless, flagless vessel washes up at Vakarai",
-   "summary": "The Navy found the boat at Mankerni beach and handed it to police; storms likely set it adrift.",
-   "sources": [
-    "Newswire",
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/09/mystery-vessel-washes-ashore-in-vakarai-no-crew-found/"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Forces continue flood and landslide relief",
-   "summary": "Troops reopened a landslide-cut road in Udadumbara; the Navy has 23 relief teams deployed.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/09/armed-forces-continue-relief-operations-in-flood-and-landslide-affected-areas/"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Elephant herd swept down swollen Mahaweli",
-   "summary": "The herd was carried about 500 m near Mahiyangana before reaching the bank at Minipe.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Wild-elephant-herd-swept-away-by-floodwaters/108-356855"
-  },
-  {
-   "section": "Sports",
-   "headline": "Nalanda rugby vice-captain dies after practice",
-   "summary": "Nethmira Navithmal collapsed at morning practice; the cause of death is not yet known.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/09/school-rugby-tragedy-nalanda-college-mourns-sudden-death-of-rugby-vice-captain/"
-  },
-  {
-   "section": "International",
-   "headline": "Iran shuts down over gas shortage and flu",
-   "summary": "Offices closed for a day to save gas amid a flu surge; schools and universities moved online.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/09/iran-in-public-shutdown-over-flu-outbreak-and-gas-shortages"
-  },
-  {
-   "section": "International",
-   "headline": "Japan airport glitches cancel dozens of flights",
-   "summary": "Malfunctions at Japan's two largest airlines caused delays and dozens of cancellations.",
-   "sources": [
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/09/japan-s-two-largest-airlines-report-malfunctions-at-airports-causing-dozens-of-cancellations"
-  },
-  {
-   "section": "International",
-   "headline": "Afghanistan claims raids into Pakistan",
-   "summary": "Kabul says it struck back after Pakistani strikes on the border.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/international/Afghanistan-claims-retaliatory-raids-in-Pakistan-after-border-strikes/107-356867"
-  }
+  {"section": "Top stories", "headline": "Infosys to build Rs. 32bn digital ID system", "summary": "India-funded project aims to cover 17.5 million citizens aged 15+ by 2030, merging with e-NIC.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/09/sri-lanka-signs-deal-with-indias-infosys-for-rs-32-billion-digital-id-project-backed-by-indian-grant/"},
+  {"section": "Top stories", "headline": "India trade talks to resume on Dec 17-18", "summary": "Talks stalled since July 2024 restart; apparel, pepper and arecanut quotas on the agenda.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/09/sri-lanka-to-resume-talks-with-india-on-trade-agreement-this-month-minister/"},
+  {"section": "Top stories", "headline": "Microfinance lenders charging up to 400% interest", "summary": "A survey shown to an MPs' sub-committee found informal lenders trapping poor families in debt.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/09/microfinance-borrowers-charged-interest-rates-of-up-to-400-survey-finds/"},
+  {"section": "Top stories", "headline": "Rs. 4bn fertilizer subsidy cleared for Maha", "summary": "Farmers get Rs. 30,000 per hectare, up to two hectares, paid in a single instalment.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Rs-4-billion-fertilizer-subsidy-approved-for-Maha-season/108-356897"},
+  {"section": "Top stories", "headline": "Earth slip blocks Bandarawela-Badulla road", "summary": "Debris fell near Thanthiriya this evening; traffic is being diverted while crews clear it.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.newswire.lk/2026/12/09/earth-mound-blocks-bandarawela-badulla-main-road-near-thanthiriya/"},
+  {"section": "Politics & Government", "headline": "Sajith slams Govt 'U-turn' on East Container Terminal", "summary": "He urged keeping ECT under the SLPA; Govt says it stays state-owned with private input.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/09/sajith-questions-govts-u-turn-to-privatise-east-container-terminal/"},
+  {"section": "Politics & Government", "headline": "KKS Port deal with India expected in January", "summary": "Deputy Minister says the MoU is delayed by legal clearances in both countries.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/09/sri-lanka-india-agreement-on-kks-port-expected-in-january/"},
+  {"section": "Politics & Government", "headline": "Joint Opposition warns apparel sector at risk", "summary": "It alleged a plot against the industry and asked the Govt to investigate and protect jobs.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/09/apparel-industry-under-threat-joint-oppo-warns-of-job-losses-and-international-pressure"},
+  {"section": "Politics & Government", "headline": "PM: judge progress by quality of life", "summary": "The PM said living standards, not just growth figures, show a country's real progress.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Countrys-progress-must-be-measured-by-quality-of-life-not-economic-growth-PM/108-356891"},
+  {"section": "Economy & Business", "headline": "All five telcos sign up for number portability", "summary": "Mobile users can switch networks and keep numbers; mobile phase due by end-2027.", "sources": ["Newsfirst", "Newswire"], "url": "https://english.newsfirst.lk/2026/12/09/your-number-stays-even-if-your-network-changes-here-s-how-it-s-going-to-work"},
+  {"section": "Economy & Business", "headline": "Airport taxi counters to go by December 31", "summary": "BIA's five taxi counters will be replaced by a system where operators register directly.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/09/airport-taxi-shake-up-all-5-existing-counters-to-be-removed-by-december-31st/"},
+  {"section": "Economy & Business", "headline": "CSE dips for fourth straight day", "summary": "ASPI slipped 0.17% to 20,905.89 on thin turnover of about Rs. 1.78 billion.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/CSE-consolidates-near-20-900-as-selling-pressure-moderates/108-356898"},
+  {"section": "Local / Crime & Courts", "headline": "Motorcyclist killed on Marine Drive", "summary": "A motorcyclist died in a road accident on Colombo's Marine Drive this evening.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Motorcyclist-killed-in-Marine-Drive-accident/108-356889"},
+  {"section": "Local / Crime & Courts", "headline": "NWSDB says tap water is safe to drink", "summary": "The board says its supply meets national standards and is tested continuously.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/NWSDB-assures-public-of-safe-drinking-water-supply/108-356900"},
+  {"section": "Local / Crime & Courts", "headline": "CEA moves to regulate used EV batteries", "summary": "Authorities are drafting rules to manage discarded EV batteries over pollution concerns.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/CEA-moves-to-regulate-used-EV-batteries-amid-environmental-concerns/108-356899"},
+  {"section": "Weather & Disasters", "headline": "Cyclone Kaani may become severe storm", "summary": "The system is expected to strengthen as it moves away towards the Maldives.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Cyclone-Kaani-expected-to-intensify-into-severe-storm-move-towards-Maldives/108-356894"},
+  {"section": "Weather & Disasters", "headline": "Roads to Riverston closed by bad weather", "summary": "Access roads to the Matale-area beauty spot were shut temporarily for safety.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Roads-to-Riverston-closed-due-to-adverse-weather/108-356895"},
+  {"section": "Sports", "headline": "Dian Gomes re-elected to IBA board", "summary": "He won a third straight four-year term in Istanbul, backed by 86 national federations.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/09/dian-gomes-re-elected-to-iba-board-for-third-consecutive-term"}
  ]
 }

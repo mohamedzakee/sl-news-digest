@@ -1,242 +1,175 @@
 {
- "generatedAt": 1796884980368,
- "generatedAtText": "Thu 10 Dec 2026, 12:13 PM",
- "status": "Couldn't read: Daily News",
+ "generatedAt": 1796902992472,
+ "generatedAtText": "Thu 10 Dec 2026, 5:13 PM",
+ "status": "Daily News homepage blocked; read via search",
  "items": [
   {
    "section": "Top stories",
-   "headline": "Jaffna MP's speech sent to Ethics Committee",
-   "summary": "Speaker refers Kowsalya Narenthiran's LTTE references to the Ethics and Privileges Committee.",
+   "headline": "MAS to shut Balangoda factory",
+   "summary": "Closure set for end-January 2027; Kilinochchi plant to be scaled down amid weak demand.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/10/mas-holdings-to-close-balangoda-factory-scale-down-kilinochchi-operations/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Namal bail ruling due Dec 15",
+   "summary": "High Court-at-Bar to rule on his Airbus-case bail plea and a jurisdiction objection.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Airbus-deal-Court-to-deliver-order-on-Namals-bail-bid-on-Dec-15/108-356993"
+  },
+  {
+   "section": "Top stories",
+   "headline": "O/L exam resumes tomorrow",
+   "summary": "Papers missed on Dec 9 and 10 move to Dec 18 and 19 under an amended timetable.",
+   "sources": [
+    "Daily News",
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://dailynews.lk/2026/12/10/local/1056242/o-l-examination-to-resume-tomorrow-after-two-day-weather-related-suspension/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Cyclone Kaani heads for Maldives",
+   "summary": "Maldives shuts schools; Sri Lankans there urged to stay alert as landfall nears.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Maldives-braces-for-first-cyclone-in-nearly-150-years/108-356991"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Keheliya verdict set for Jan 29",
+   "summary": "Judgment due in substandard immunoglobulin case against ex-minister and 11 others.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Judgment-on-Keheliya-Rambukwella-11-others-fixed-for-January-29/108-356970"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Infosys deal for digital ID signed",
+   "summary": "System to give digital IDs to 17.5mn citizens, part-funded by an Indian grant.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/10/sri-lanka-signs-digital-id-deal-with-india-s-infosys-to-cover-17-5-million-citizens"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Digital TV switch targeted for 2028",
+   "summary": "Deputy minister tells Parliament the long-delayed analog switch-off is being sped up.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Government-expedites-digital-television-transition-eyes-completion-by-end-of-2028/108-356981"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Namal defends GMOA",
+   "summary": "He rejects Health Minister's claim that the doctors' union strikes along party lines.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/10/namal-rajapaksa-defends-gmoa-following-health-ministers-accusations/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Panel hears electoral reform ideas",
+   "summary": "A parliamentary committee took proposals on changing the electoral system.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/10/parliamentary-committee-hears-proposals-for-electoral-reforms/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Janashakthi buys 25.4% of Amana Takaful",
+   "summary": "The stake was acquired for Rs. 2.2 billion.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/10/janashakthi-group-acquires-25-4-stake-in-amana-takaful-for-rs-2-2-billion/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Rupee edges up against US dollar",
+   "summary": "Central Bank rates show a slight rupee gain today.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/10/cbsl-rates-today-rupee-appreciates-slightly-against-us-dollar/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Cruise ship brings 2,100+ tourists",
+   "summary": "AIDAstella docked in Colombo with 2,179 passengers and 625 crew.",
+   "sources": [
+    "Daily News"
+   ],
+   "url": "https://dailynews.lk/2026/12/10/local/1056252/over-2100-tourists-arrive-in-colombo-aboard-german-cruise-ship-aidastella/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Ex-Siriliya Saviya secretary remanded",
+   "summary": "Held till Dec 15 over Rs. 10mn meant for a children's hospital CT scanner.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/10/former-siriliya-saviya-secretary-remanded-over-rs-10-million-ct-scanner-funds/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Boy, 5, drowns in pit in Medagama",
+   "summary": "He fell into a water-filled toilet pit near a house in Aiwela; police are probing.",
    "sources": [
     "Newswire",
     "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/10/govt-opposition-call-for-action-against-new-jaffna-mp-kowsalya-over-maiden-speech/"
+   "url": "https://www.newswire.lk/2026/12/10/five-year-old-boy-dies-after-falling-into-water-filled-toilet-pit-in-medagama/"
   },
   {
-   "section": "Top stories",
-   "headline": "Red landslide alerts for 17 areas",
-   "summary": "Level 3 warnings in Kandy, Matale and Nuwara Eliya until 10 AM Friday; 7 districts on alert.",
+   "section": "Local / Crime & Courts",
+   "headline": "Brother held over fatal beating",
+   "summary": "Police arrested a man after his 46-year-old brother was beaten to death.",
    "sources": [
-    "Newswire"
+    "Newsfirst"
    ],
-   "url": "https://www.newswire.lk/2026/12/10/landslide-warnings-extended-for-seven-districts-red-alerts-for-17-areas/"
+   "url": "https://english.newsfirst.lk/2026/12/10/brother-arrested-after-46-year-old-man-beaten-to-death-in-sri-lanka-village"
   },
   {
-   "section": "Top stories",
-   "headline": "Cyclone Kaani moves away towards Maldives",
-   "summary": "Rains to ease; sea from Pottuvil to Galle off-limits to fishing and naval craft.",
+   "section": "Weather & Disasters",
+   "headline": "Army rescues 20 after Mathurata slide",
+   "summary": "Landslide cut off two villages in Nuwara Eliya District; 36 residents to be moved.",
    "sources": [
     "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Army-troops-rescue-20-following-landslide-in-Mathurata/108-356990"
+  },
+  {
+   "section": "Sports",
+   "headline": "Schoolgirl hits 225 not out",
+   "summary": "Nethagi Isuranjali's knock came just before she left for the U19 Women's Asia Cup.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/sports/Devapathiraja-girl-slams-225-ahead-of-Asia-Cup/244-356960"
+  },
+  {
+   "section": "International",
+   "headline": "Search and rescue pact with Indonesia",
+   "summary": "Sri Lanka and Indonesia renewed their search-and-rescue cooperation agreement.",
+   "sources": [
     "Newsfirst",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Cyclone-Kaani-moves-away-from-Sri-Lanka-Fishing-and-naval-activities-warned-against/108-356931"
-  },
-  {
-   "section": "Top stories",
-   "headline": "US$100mn ADB loans for farm credit signed",
-   "summary": "Loans fund credit for 3,000 smallholders and 670 agribusinesses, plus budget support.",
-   "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/business/Sri-Lanka-signs-US-100mn-ADB-loans-to-expand-farm-credit-support-reform/215-356916"
-  },
-  {
-   "section": "Top stories",
-   "headline": "University non-academic staff on 2-day strike",
-   "summary": "Unions protest cuts to staff allowances and privileges; UGC says it was notified.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/10/university-non-academic-staff-launch-two-day-strike"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "UNP slams new Sri Lanka Cricket Act",
-   "summary": "UNP says the Act widens political control over SLC and asks if the ICC approved it.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/UNP-slams-government-over-new-Sri-Lanka-Cricket-Act/108-356943"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Domestic terminal at BIA planned for 2027",
-   "summary": "Govt also funds Sigiriya and China Bay airport upgrades to boost domestic flights.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/10/new-bia-domestic-terminal-upgrades-to-sigiriya-and-china-bay-airports-announced/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Final 244 troops leave for Haiti mission",
-   "summary": "Last Sri Lankan contingent departs for the UN-backed gang suppression mission.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/10/haiti-gang-suppression-mission-sri-lanka-deploys-final-244-personnel/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Flood-hit farmers to be compensated",
-   "summary": "Insurance board to assess damaged Maha crops once waters recede; farmers should register losses.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Compensation-announced-for-farmers-affected-by-floods/108-356938"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Rupee holds steady against US dollar",
-   "summary": "The rupee showed little movement in today's exchange rates.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/10/dollar-rate-today-sri-lankan-rupee-steady-against-usd-11/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Faulty scales found at 28 shops",
-   "summary": "Raids caught weighing irregularities at 21 retail outlets and seven jewellery shops.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/10/weighing-scale-irregularities-detected-at-21-retail-outlets-seven-jewellery-shops/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Sri Lanka in India's top 3 Google travel trends",
-   "summary": "Google says Sri Lanka ranked third among Indians' trending travel searches this year.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/10/google-reveals-sri-lanka-among-indias-top-3-trending-travel-destinations/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Businessman Muhammed Fazl arrested",
-   "summary": "Police confirm arrest after complaints over remarks said to stir communal tension.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/10/muhammed-fazl-arrested-amid-recent-complaints-over-controversial-remarks/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Five held, seven guns seized in 'Hasthi Sena'",
-   "summary": "A police operation netted five arrests and seven firearms.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/10/five-arrested-seven-firearms-seized-in-hasthi-sena-operation/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Bail for two in Kawanthissa tusker death",
-   "summary": "Two suspects linked to the death of the well-known elephant were released on bail.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/10/two-suspects-in-kawanthissa-tuskers-death-granted-bail/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Water seepage caused Deegavapi stupa collapse",
-   "summary": "Archaeology Dept says water got into the dome; drainage and a cover are underway.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/10/water-seepage-identified-as-cause-of-deegavapi-stupa-collapse"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Floods restrict Batticaloa, Puttalam trains",
-   "summary": "Train services on both lines are limited due to flooding on the tracks.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/10/train-services-restricted-on-batticaloa-and-puttalam-lines-due-to-flooding/"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Navy rescues 10 from bus stuck in flood",
-   "summary": "Passengers were pulled from a bus stranded in floodwater in Puttalam.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/10/navy-rescues-10-people-from-flood-stranded-bus-in-puttalam/"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Hatton–Nuwara Eliya road down to one lane",
-   "summary": "Traffic is restricted on the hill-country road after weather damage.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Traffic-restricted-to-one-lane-on-HattonNuwara-Eliya-road/108-356937"
-  },
-  {
-   "section": "Sports",
-   "headline": "Dinusha a key pick for India tour",
-   "summary": "Selectors are said to rate Dinusha as a key name for the upcoming India tour.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Dinusha-emerges-as-key-selection-for-India-tour/108-356927"
-  },
-  {
-   "section": "Sports",
-   "headline": "Air Force officer gets CISM Knight Medal",
-   "summary": "An SLAF officer was honoured for contributions to international military sport.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/10/air-force-officer-receives-prestigious-cism-knight-medal-for-global-sports-contributions"
-  },
-  {
-   "section": "Sports",
-   "headline": "23 teams in mercantile hockey Sevens",
-   "summary": "The mercantile hockey sevens tournament has drawn 23 teams.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/sports/23-teams-to-contest-mercantile-hockey-Sevens/244-356945"
-  },
-  {
-   "section": "International",
-   "headline": "Sri Lankan dies paragliding in Australia",
-   "summary": "A Sri Lankan man was killed in a paragliding accident in Australia.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/10/sri-lankan-dies-in-paragliding-accident-in-australia/"
-  },
-  {
-   "section": "International",
-   "headline": "Sri Lanka backs UN aid-worker safety vote",
-   "summary": "Sri Lanka supported the resolution; the US and Israel voted against it.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/10/sri-lanka-backs-un-resolution-on-aid-worker-safety-us-israel-vote-against/"
-  },
-  {
-   "section": "International",
-   "headline": "Nvidia cuts Jensen Huang's pay to $1",
-   "summary": "Nvidia slashed its CEO's salary and warned of fines tied to an alleged China spy case.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/international/Nvidia-cuts-Jensen-Huangs-salary-to-1-and-warns-of-potential-fines-after-alleged-China-spy-scandal/107-356930"
+   "url": "https://english.newsfirst.lk/2026/12/10/sri-lanka-and-indonesia-renew-search-and-rescue-pact"
   }
  ]
 }

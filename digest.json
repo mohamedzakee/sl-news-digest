@@ -1,175 +1,151 @@
 {
- "generatedAt": 1796902992472,
- "generatedAtText": "Thu 10 Dec 2026, 5:13 PM",
+ "generatedAt": 1796920978681,
+ "generatedAtText": "Thu 10 Dec 2026, 10:12 PM",
  "status": "Daily News homepage blocked; read via search",
  "items": [
   {
    "section": "Top stories",
-   "headline": "MAS to shut Balangoda factory",
-   "summary": "Closure set for end-January 2027; Kilinochchi plant to be scaled down amid weak demand.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/10/mas-holdings-to-close-balangoda-factory-scale-down-kilinochchi-operations/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Namal bail ruling due Dec 15",
-   "summary": "High Court-at-Bar to rule on his Airbus-case bail plea and a jurisdiction objection.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Airbus-deal-Court-to-deliver-order-on-Namals-bail-bid-on-Dec-15/108-356993"
-  },
-  {
-   "section": "Top stories",
-   "headline": "O/L exam resumes tomorrow",
-   "summary": "Papers missed on Dec 9 and 10 move to Dec 18 and 19 under an amended timetable.",
-   "sources": [
-    "Daily News",
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://dailynews.lk/2026/12/10/local/1056242/o-l-examination-to-resume-tomorrow-after-two-day-weather-related-suspension/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Cyclone Kaani heads for Maldives",
-   "summary": "Maldives shuts schools; Sri Lankans there urged to stay alert as landfall nears.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Maldives-braces-for-first-cyclone-in-nearly-150-years/108-356991"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Keheliya verdict set for Jan 29",
-   "summary": "Judgment due in substandard immunoglobulin case against ex-minister and 11 others.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Judgment-on-Keheliya-Rambukwella-11-others-fixed-for-January-29/108-356970"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Infosys deal for digital ID signed",
-   "summary": "System to give digital IDs to 17.5mn citizens, part-funded by an Indian grant.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/10/sri-lanka-signs-digital-id-deal-with-india-s-infosys-to-cover-17-5-million-citizens"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Digital TV switch targeted for 2028",
-   "summary": "Deputy minister tells Parliament the long-delayed analog switch-off is being sped up.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Government-expedites-digital-television-transition-eyes-completion-by-end-of-2028/108-356981"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Namal defends GMOA",
-   "summary": "He rejects Health Minister's claim that the doctors' union strikes along party lines.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/10/namal-rajapaksa-defends-gmoa-following-health-ministers-accusations/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Panel hears electoral reform ideas",
-   "summary": "A parliamentary committee took proposals on changing the electoral system.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/10/parliamentary-committee-hears-proposals-for-electoral-reforms/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Janashakthi buys 25.4% of Amana Takaful",
-   "summary": "The stake was acquired for Rs. 2.2 billion.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/10/janashakthi-group-acquires-25-4-stake-in-amana-takaful-for-rs-2-2-billion/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Rupee edges up against US dollar",
-   "summary": "Central Bank rates show a slight rupee gain today.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/10/cbsl-rates-today-rupee-appreciates-slightly-against-us-dollar/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Cruise ship brings 2,100+ tourists",
-   "summary": "AIDAstella docked in Colombo with 2,179 passengers and 625 crew.",
-   "sources": [
-    "Daily News"
-   ],
-   "url": "https://dailynews.lk/2026/12/10/local/1056252/over-2100-tourists-arrive-in-colombo-aboard-german-cruise-ship-aidastella/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Ex-Siriliya Saviya secretary remanded",
-   "summary": "Held till Dec 15 over Rs. 10mn meant for a children's hospital CT scanner.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/10/former-siriliya-saviya-secretary-remanded-over-rs-10-million-ct-scanner-funds/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Boy, 5, drowns in pit in Medagama",
-   "summary": "He fell into a water-filled toilet pit near a house in Aiwela; police are probing.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/10/five-year-old-boy-dies-after-falling-into-water-filled-toilet-pit-in-medagama/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Brother held over fatal beating",
-   "summary": "Police arrested a man after his 46-year-old brother was beaten to death.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/10/brother-arrested-after-46-year-old-man-beaten-to-death-in-sri-lanka-village"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Army rescues 20 after Mathurata slide",
-   "summary": "Landslide cut off two villages in Nuwara Eliya District; 36 residents to be moved.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Army-troops-rescue-20-following-landslide-in-Mathurata/108-356990"
-  },
-  {
-   "section": "Sports",
-   "headline": "Schoolgirl hits 225 not out",
-   "summary": "Nethagi Isuranjali's knock came just before she left for the U19 Women's Asia Cup.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/sports/Devapathiraja-girl-slams-225-ahead-of-Asia-Cup/244-356960"
-  },
-  {
-   "section": "International",
-   "headline": "Search and rescue pact with Indonesia",
-   "summary": "Sri Lanka and Indonesia renewed their search-and-rescue cooperation agreement.",
+   "headline": "Kowsalya speech sent to ethics committee",
+   "summary": "Speaker refers the new Jaffna MP's maiden speech remarks to the Ethics and Privileges Committee.",
    "sources": [
     "Newsfirst",
     "Daily Mirror"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/10/sri-lanka-and-indonesia-renew-search-and-rescue-pact"
+   "url": "https://english.newsfirst.lk/2026/12/10/new-mp-kowsalya-faces-parliamentary-probe-over-controversial-maiden-speech"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Floods affect 78,362 in 22 districts",
+   "summary": "Over 12,700 people are in 144 safety centres; 1,377 houses partly damaged, per DMC data.",
+   "sources": [
+    "Newswire",
+    "Daily News"
+   ],
+   "url": "https://www.newswire.lk/2026/12/10/inclement-weather-78362-people-affected-across-22-districts/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "President names new RTI Commission",
+   "summary": "Dayarathna Lankapura chairs the five-member Right to Information Commission, effective Dec 9.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror",
+    "Daily News"
+   ],
+   "url": "https://www.newswire.lk/2026/12/10/president-akd-appoints-five-member-rti-commission/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Girl, 11, killed in Thanamalwila crash",
+   "summary": "A car hit two three-wheelers, killing an 11-year-old girl and injuring nine others.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/10/11-year-old-girl-killed-9-injured-in-thanamalwila-accident/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Maldives on alert as Cyclone Kaani nears",
+   "summary": "Sri Lanka's mission in Malé issued an advisory; SriLankan Airlines is monitoring flights.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/10/sri-lanka-high-commission-issues-weather-advisory-amid-maldives-orange-alert/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "PM outlines fixes for teacher pay anomalies",
+   "summary": "Anomaly claims go to the Salaries Commission; an Education Council is being set up.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/10/pm-addresses-education-pay-anomalies-in-parliament/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Clash over vehicle data given to Walana unit",
+   "summary": "Dayasiri Jayasekara and Minister Wijepala argued over MPs' vehicle data; minister cited a court order.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/MP-Minister-clash-over-vehicle-data-shared-with-Walana-unit/108-357000"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Harin warns Cricket Act may clash with ICC",
+   "summary": "Ex-Sports Minister asks if ICC approved the bill, warning of a possible new suspension.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/10/harin-flags-possible-conflict-between-new-cricket-act-icc-constitution/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Final talks held on KKS Port MoU with India",
+   "summary": "India will fund the port's rehabilitation; the draft MoU now goes to the AG and Cabinet.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-India-hold-final-talks-on-KKS-Port-rehabilitation-agreement/108-356997"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Yoshitha gave no certificates, court told",
+   "summary": "Ex-Navy officer says Yoshitha ranked second in cadet interviews without submitting certificates.",
+   "sources": [
+    "Daily Mirror",
+    "Newsfirst"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Yoshitha-failed-to-submit-educational-certificates-at-Navy-interviews-court-told/108-357003"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Keheliya defence points to Ranil",
+   "summary": "Defence says emergency buying rules came from Wickremesinghe's Finance Ministry; verdict Jan 29.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/10/keheliya-drags-ranil-into-immunoglobulin-scandal"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Police seek 98 Red Notices from 11 countries",
+   "summary": "44 suspects hiding abroad have been returned; a 24-hour unit now probes criminals' assets.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/10/sri-lanka-seeks-98-red-notices-from-11-countries-to-bring-back-wanted-suspects/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Road cave-in near Borella causes traffic jam",
+   "summary": "Subsidence near the D.S. Senanayake roundabout cut lanes toward Rajagiriya to one.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/10/road-cave-in-near-borella-d-s-roundabout-sparks-heavy-traffic/"
+  },
+  {
+   "section": "International",
+   "headline": "Navi Pillay receives Nobel Peace Prize",
+   "summary": "The South African jurist accepted the 2026 Nobel Peace Prize in Oslo.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/10/navi-pillay-receives-2026-nobel-peace-prize-in-oslo/"
+  },
+  {
+   "section": "International",
+   "headline": "Changi hack exposes 1.7m passengers' data",
+   "summary": "Singapore's Changi Airport Group is probing a cyberattack that exposed passport details.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/10/changi-airport-hack-exposes-data-of-1-7-million-passengers-including-passports/"
   }
  ]
 }

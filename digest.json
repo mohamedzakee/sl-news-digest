@@ -1,151 +1,174 @@
 {
- "generatedAt": 1796920978681,
- "generatedAtText": "Thu 10 Dec 2026, 10:12 PM",
+ "generatedAt": 1796970788941,
+ "generatedAtText": "Fri 11 Dec 2026, 12:03 PM",
  "status": "Daily News homepage blocked; read via search",
  "items": [
   {
    "section": "Top stories",
-   "headline": "Kowsalya speech sent to ethics committee",
-   "summary": "Speaker refers the new Jaffna MP's maiden speech remarks to the Ethics and Privileges Committee.",
+   "headline": "Court to rule on bid to suspend Chamara Sampath bail",
+   "summary": "High Court will hold an inquiry on CIABOC's bid to cancel the MP's bail; hearing set for March 2.",
    "sources": [
-    "Newsfirst",
-    "Daily Mirror"
+    "Daily Mirror",
+    "Newswire"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/10/new-mp-kowsalya-faces-parliamentary-probe-over-controversial-maiden-speech"
+   "url": "https://www.dailymirror.lk/breaking-news/Court-to-decide-on-CIABOC-bid-to-suspend-Chamara-Sampaths-bail/108-357034"
   },
   {
    "section": "Top stories",
-   "headline": "Floods affect 78,362 in 22 districts",
-   "summary": "Over 12,700 people are in 144 safety centres; 1,377 houses partly damaged, per DMC data.",
+   "headline": "Cyclone Kaani weakens after crossing Maldives",
+   "summary": "Storm to weaken by Dec 12; rough seas and gusty winds expected off Sri Lanka's south and west coasts.",
    "sources": [
-    "Newswire",
+    "Daily Mirror",
+    "Newsfirst",
     "Daily News"
    ],
-   "url": "https://www.newswire.lk/2026/12/10/inclement-weather-78362-people-affected-across-22-districts/"
+   "url": "https://www.dailymirror.lk/latest-news/Kaani-weakens-after-crossing-Maldives-rough-seas-expected-around-Sri-Lanka/342-357012"
   },
   {
    "section": "Top stories",
-   "headline": "President names new RTI Commission",
-   "summary": "Dayarathna Lankapura chairs the five-member Right to Information Commission, effective Dec 9.",
+   "headline": "Wanted drug suspect deported from Dubai, held at BIA",
+   "summary": "Suspect linked to a 294 kg heroin haul in 2009 was arrested on arrival after UAE deportation.",
    "sources": [
     "Newswire",
     "Daily Mirror",
+    "Newsfirst"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Major-drug-trafficker-arrested-at-Katunayake-Airport-after-deportation-from-Dubai/108-357019"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Ex-MP and SLBC chief Hudson Samarasinghe dies at 84",
+   "summary": "The veteran broadcaster, who chaired SLBC several times, died while in a private hospital.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/11/former-mp-and-slbc-chairman-hudson-samarasinghe-passes-away/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "O/L exam resumes after two-day weather pause",
+   "summary": "Exam restarted today; the postponed papers will be held on December 18 and 19.",
+   "sources": [
+    "Newswire",
+    "Newsfirst",
+    "Daily Mirror",
     "Daily News"
    ],
-   "url": "https://www.newswire.lk/2026/12/10/president-akd-appoints-five-member-rti-commission/"
+   "url": "https://www.dailymirror.lk/breaking-news/GCE-OL-exam-resumes-today-postponed-papers-set-for-Dec-18-19/108-357016"
   },
   {
-   "section": "Top stories",
-   "headline": "Girl, 11, killed in Thanamalwila crash",
-   "summary": "A car hit two three-wheelers, killing an 11-year-old girl and injuring nine others.",
+   "section": "Politics & Government",
+   "headline": "Fresh study urged for Ruwanpura Expressway",
+   "summary": "Public Finance committee wants a new feasibility study after the project's cost rose fourfold.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/10/11-year-old-girl-killed-9-injured-in-thanamalwila-accident/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Maldives on alert as Cyclone Kaani nears",
-   "summary": "Sri Lanka's mission in Malé issued an advisory; SriLankan Airlines is monitoring flights.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/10/sri-lanka-high-commission-issues-weather-advisory-amid-maldives-orange-alert/"
+   "url": "https://www.newswire.lk/2026/12/11/ruwanpura-expressway-copf-calls-for-fresh-feasibility-study-amid-fourfold-cost-increase/"
   },
   {
    "section": "Politics & Government",
-   "headline": "PM outlines fixes for teacher pay anomalies",
-   "summary": "Anomaly claims go to the Salaries Commission; an Education Council is being set up.",
+   "headline": "SJB's Waruna Rajapaksha gives statement to CID",
+   "summary": "The SJB Gampaha organiser arrived at the CID to testify; details of the probe were not given.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/10/pm-addresses-education-pay-anomalies-in-parliament/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Clash over vehicle data given to Walana unit",
-   "summary": "Dayasiri Jayasekara and Minister Wijepala argued over MPs' vehicle data; minister cited a court order.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/MP-Minister-clash-over-vehicle-data-shared-with-Walana-unit/108-357000"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Harin warns Cricket Act may clash with ICC",
-   "summary": "Ex-Sports Minister asks if ICC approved the bill, warning of a possible new suspension.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/10/harin-flags-possible-conflict-between-new-cricket-act-icc-constitution/"
+   "url": "https://www.newswire.lk/2026/12/11/sjbs-waruna-rajapaksha-arrives-at-cid-to-record-statement/"
   },
   {
    "section": "Economy & Business",
-   "headline": "Final talks held on KKS Port MoU with India",
-   "summary": "India will fund the port's rehabilitation; the draft MoU now goes to the AG and Cabinet.",
+   "headline": "Mobile number portability within nine months",
+   "summary": "Users will be able to switch operators and keep their number; fixed lines to follow later.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-India-hold-final-talks-on-KKS-Port-rehabilitation-agreement/108-356997"
+   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-to-introduce-number-portability-within-nine-months/108-357023"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "New tax policy on vehicle imports and EVs drafted",
+   "summary": "Finance Ministry told MPs it is drafting vehicle import and separate EV tax policies.",
+   "sources": [
+    "Daily News"
+   ],
+   "url": "https://dailynews.lk/2026/12/11/breaking-news/1056415/new-tax-policy-on-vehicle-imports-and-ev-in-the-offing/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Eight more passenger drones planned next year",
+   "summary": "CAA says drone passenger flights may start in early 2027, beginning around Sigiriya.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/11/sri-lanka-plans-to-bring-eight-more-passenger-drones-next-year"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Yoshitha gave no certificates, court told",
-   "summary": "Ex-Navy officer says Yoshitha ranked second in cadet interviews without submitting certificates.",
+   "headline": "Trade unionist Ananda Palitha granted bail",
+   "summary": "Bailed in a Rs. 3.1m CPC overtime fraud case with a travel ban; case returns Feb 16.",
    "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/11/sjb-trade-union-leader-ananda-palitha-granted-bail/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Navy seizes Indian trawler and 11 fishermen",
+   "summary": "The vessel was detained for illegal fishing in Sri Lankan waters south of Mannar.",
+   "sources": [
+    "Newswire",
     "Daily Mirror",
     "Newsfirst"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Yoshitha-failed-to-submit-educational-certificates-at-Navy-interviews-court-told/108-357003"
+   "url": "https://www.dailymirror.lk/breaking-news/Navy-seizes-Indian-trawler-11-fishermen-south-of-Mannar/108-357020"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Keheliya defence points to Ranil",
-   "summary": "Defence says emergency buying rules came from Wickremesinghe's Finance Ministry; verdict Jan 29.",
+   "headline": "Flaws found in SL immigration data system",
+   "summary": "A researcher says about 40,000 deportation and repatriation files could have been exposed.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lankas-immigration-system-among-six-countries-exposed-to-major-cybersecurity-flaws/108-357018"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "New low-pressure area possible around Dec 19",
+   "summary": "Met Department warns multi-day fishing boats of a system that may form in the southern deep sea.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/11/met-department-warns-of-possible-new-low-pressure-system-south-of-sri-lanka/"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Strong winds and lightning warnings today",
+   "summary": "Winds up to 50 km/h expected islandwide, with a severe lightning alert for five districts.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/11/severe-lightning-warning-issued-for-five-districts/"
+  },
+  {
+   "section": "Sports",
+   "headline": "Asia Rugby U19 Championship starts in Colombo",
+   "summary": "Sri Lanka, Hong Kong China and Chinese Taipei play a round-robin at CR&FC until Dec 19.",
    "sources": [
     "Newsfirst"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/10/keheliya-drags-ranil-into-immunoglobulin-scandal"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Police seek 98 Red Notices from 11 countries",
-   "summary": "44 suspects hiding abroad have been returned; a 24-hour unit now probes criminals' assets.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/10/sri-lanka-seeks-98-red-notices-from-11-countries-to-bring-back-wanted-suspects/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Road cave-in near Borella causes traffic jam",
-   "summary": "Subsidence near the D.S. Senanayake roundabout cut lanes toward Rajagiriya to one.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/10/road-cave-in-near-borella-d-s-roundabout-sparks-heavy-traffic/"
+   "url": "https://english.newsfirst.lk/2026/12/11/asia-rugby-u19-men%e2%80%99s-championship-kicks-off-in-colombo-today"
   },
   {
    "section": "International",
-   "headline": "Navi Pillay receives Nobel Peace Prize",
-   "summary": "The South African jurist accepted the 2026 Nobel Peace Prize in Oslo.",
+   "headline": "Eisenkot replaces Netanyahu as Israel's PM",
+   "summary": "His minority government won a Knesset confidence vote 58-50; Trump has invited him to the US.",
    "sources": [
+    "Daily Mirror",
     "Newswire",
-    "Daily Mirror"
+    "Daily News"
    ],
-   "url": "https://www.newswire.lk/2026/12/10/navi-pillay-receives-2026-nobel-peace-prize-in-oslo/"
-  },
-  {
-   "section": "International",
-   "headline": "Changi hack exposes 1.7m passengers' data",
-   "summary": "Singapore's Changi Airport Group is probing a cyberattack that exposed passport details.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/10/changi-airport-hack-exposes-data-of-1-7-million-passengers-including-passports/"
+   "url": "https://www.dailymirror.lk/breaking-news/Eisenkot-ousts-Netanyahu-as-Israeli-prime-minister/108-357014"
   }
  ]
 }

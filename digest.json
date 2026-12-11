@@ -1,190 +1,154 @@
 {
- "generatedAt": 1796988780133,
- "generatedAtText": "Fri 11 Dec 2026, 5:03 PM",
- "status": "Daily News homepage blocked; read via search",
+ "generatedAt": 1797006813565,
+ "generatedAtText": "Fri 11 Dec 2026, 10:03 PM",
+ "status": "Daily News site blocked; not included",
  "items": [
   {
    "section": "Top stories",
-   "headline": "Cyclone Kaani hits Maldives; disaster declared",
-   "summary": "Storm that flooded Sri Lanka struck near Malé; about 4,000 moved to shelters as a national disaster declared.",
+   "headline": "President orders higher dry ration aid for displaced",
+   "summary": "AKD raised allowances for weather victims and told officials to speed up Ditwah housing work.",
    "sources": [
     "Daily Mirror",
-    "Daily News"
+    "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/international/Cyclone-lashes-Maldives-after-triggering-floods-in-Sri-Lanka/107-357085"
+   "url": "https://www.dailymirror.lk/breaking-news/President-calls-for-faster-relief-as-weather-hit-communities-struggle/108-357095"
   },
   {
    "section": "Top stories",
-   "headline": "Third dome collapse at Deegawapi; President visits",
-   "summary": "President Dissanayake inspected the stupa after its eastern side fell, the third collapse since Dec 6.",
+   "headline": "New TIN rules: not all adults must now register",
+   "summary": "Gazette requiring every adult to get a TIN revoked; only 17 listed categories must register.",
    "sources": [
-    "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/President-visits-Deegawapi-Stupa-after-third-dome-collapse/108-357064"
+   "url": "https://www.newswire.lk/2026/12/11/new-tin-rules-come-into-effect-as-gazette-making-registration-mandatory-for-all-adults-is-revoked/"
   },
   {
    "section": "Top stories",
-   "headline": "Japan court orders payout over Wishma's death",
-   "summary": "Court told Japan's govt to pay about 26M yen to the family of a Sri Lankan who died in immigration custody.",
+   "headline": "Probe into possible exposure of 40,000 immigration files",
+   "summary": "Immigration Dept and SL CERT probe flaws in a case system; main passport database not affected.",
    "sources": [
     "Daily Mirror",
-    "Newsfirst",
     "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/international/Japanese-court-orders-govt-to-pay-26Mn-yen-over-death-of-detained-Sri-Lankan/107-357078"
+   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-to-probe-security-breach-that-may-have-exposed-40-000-immigration-files/108-357090"
   },
   {
    "section": "Top stories",
-   "headline": "Yala Zone II and Kumana closed to tourists",
-   "summary": "Wildlife Dept halted tourism indefinitely after bad weather damaged access roads to the parks.",
+   "headline": "President orders swift Deegavapi Stupa restoration",
+   "summary": "He asked that repairs use scientific methods that protect the site's heritage and religious value.",
    "sources": [
     "Daily Mirror",
-    "Newsfirst",
-    "Newswire"
+    "Newsfirst"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Tourism-activities-in-Yala-Zone-II-and-Kumana-National-Parks-suspended/108-357083"
+   "url": "https://www.dailymirror.lk/breaking-news/President-orders-swift-restoration-of-Deegavapi-Stupa-after-partial-collapse/108-357091"
   },
   {
    "section": "Top stories",
-   "headline": "Minor 2.4 tremor recorded near Wasgamuwa",
-   "summary": "GSMB reported a small quake around 1:11 PM; no damage or injuries were mentioned.",
+   "headline": "Amber landslide alert for Badulla, Kandy, Nuwara Eliya",
+   "summary": "NBRO Level 2 warning covers 14 divisions until 4 PM on Friday, Dec 12.",
    "sources": [
-    "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Minor-earthquake-reported-in-Wasgamuwa-area/108-357087"
+   "url": "https://www.newswire.lk/2026/12/11/nbro-issues-amber-landslide-alert-across-14-divisions/"
   },
   {
    "section": "Politics & Government",
-   "headline": "Siriliya Saviya probe still ongoing, court told",
-   "summary": "Magistrate ordered CIABOC to identify signers of Rs. 10M in cheques; case resumes March 19.",
-   "sources": [
-    "Newsfirst",
-    "Newswire"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/11/siriliya-saviya-probe-ongoing-court-orders-report-on-rs-10-mn-cheque-signatories"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Namal urges Tamil leaders to focus on livelihoods",
-   "summary": "The SLPP MP said Tamil politicians should prioritise people's livelihoods over LTTE commemoration politics.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Tamil-leaders-must-prioritise-peoples-livelihoods-over-politics-of-LTTE-glorification-Namal/108-357082"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Committee clears bill for remote court testimony",
-   "summary": "A parliamentary committee approved a Civil Procedure Code amendment allowing witnesses to testify by video.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Parliamentary-Committee-approves-Civil-Procedure-Code-Amendment-Bill-allowing-remote-witness-testimony/108-357065"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Return path approved for SL refugees in India",
-   "summary": "Cabinet approved a process letting those who fled without passports return after security clearance.",
-   "sources": [
-    "Daily News"
-   ],
-   "url": "https://dailynews.lk/2026/12/11/breaking-news/1056426/sl-refugees-who-fled-to-india-without-passports-can-return-after-security-clearance/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Chilli prices to fall as containers cleared",
-   "summary": "Trade Minister told Parliament 62 chilli containers held at port are being released, easing prices.",
+   "headline": "Sajith asks why his question was blocked",
+   "summary": "Opposition Leader sought an explanation after a food-security question was stopped despite 3 revisions.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Chilli-prices-to-come-down-soon-as-containers-are-cleared-Minister/108-357077"
+   "url": "https://www.dailymirror.lk/breaking-news/Sajith-seeks-clarification-on-preventing-raising-question-in-Parliament/108-357092"
   },
   {
-   "section": "Economy & Business",
-   "headline": "Civic freedom score slips ahead of GSP+ bid",
-   "summary": "CIVICUS rated Sri Lanka 39/100, 'Repressed' for a fourth year, as it prepares to reapply for EU GSP+.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/SLs-civic-freedom-score-slips-ahead-of-crucial-GSP-reapplication/108-357061"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "ITN pays Treasury dividend after 13 years",
-   "summary": "State broadcaster paid about Rs. 10.6M to the Treasury and gave each employee a Rs. 25,000 bonus.",
+   "section": "Politics & Government",
+   "headline": "Three-wheeler group rallies for Namal's release",
+   "summary": "A motorcade in Colombo called for Namal Rajapaksa's release and criticised the government.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/11/tv-itn-pays-dividends-to-treasury-after-13-years-announces-rs-25000-bonuses/"
+   "url": "https://www.newswire.lk/2026/12/11/three-wheeler-owners-group-stage-protest-rally-in-colombo-demand-namals-release/"
   },
   {
-   "section": "Economy & Business",
-   "headline": "Minister calls for oversight of app algorithms",
-   "summary": "Bimal Rathnayake said ride-hailing and parking app algorithms and GPS tools should be regulated.",
+   "section": "Politics & Government",
+   "headline": "PM urges export-grade quality for local goods",
+   "summary": "PM Amarasuriya met the ISO chief and backed adding standards to school and university curricula.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/11/bimal-calls-for-regulation-of-algorithms-used-by-ride-hailing-and-other-digital-apps/"
+   "url": "https://www.newswire.lk/2026/12/11/pm-amarasuriya-calls-for-export-grade-standards-in-local-production/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Keeri samba at Rs. 260/kg at Sathosa",
+   "summary": "Surplus paddy milled for sale at ~425 outlets, below market prices of Rs. 300 to 350.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/11/keeri-samba-available-at-rs-260-per-kg-at-lanka-sathosa-outlets-minister/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "75,689 tourists arrive in first 9 days of December",
+   "summary": "India led with 21,827 visitors; arrivals for 2026 so far exceed 2.15 million.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/11/over-75-000-tourists-arrive-in-sri-lanka-during-first-nine-days-of-december"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "New Jaffna MP hires Archchuna as secretary",
-   "summary": "The newly sworn MP named former MP Archchuna Ramanathan as personal secretary and driver.",
+   "headline": "Port City killing exposes wider scam-centre threat",
+   "summary": "Report says a Chinese hit squad killed a cyber-scam boss in Colombo; syndicates may be spreading.",
    "sources": [
-    "Daily Mirror",
-    "Newswire"
+    "Newsfirst"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Newly-sworn-Jaffna-MP-appoints-Archchuna-as-personal-secretary-and-driver/108-357070"
+   "url": "https://english.newsfirst.lk/2026/12/11/hit-squad-flew-in-from-china-to-kill-a-cybercrime-kingpin-in-colombo-but-it-exposes-a-far-bigger-threat"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "CMC opens two free Ayurvedic wellness centres",
-   "summary": "Colombo Municipal Council launched two centres offering free Ayurvedic treatment to the public.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/CMC-opens-two-Ayurvedic-wellness-centres-offering-free-treatments/108-357086"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Over 41,000 hit by bad weather in 22 districts",
-   "summary": "DMC figures show 12,891 families affected; landslide warnings remain for parts of Kandy and Nuwara Eliya.",
-   "sources": [
-    "Daily News"
-   ],
-   "url": "https://dailynews.lk/2026/12/11/breaking-news/1056419/over-41000-people-affected-by-adverse-weather-in-22-districts/"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Severe lightning warning for five districts",
-   "summary": "Met Department warned of strong lightning activity in five districts this afternoon and evening.",
+   "headline": "Police launch festive-season security drive",
+   "summary": "More patrols until New Year; homeowners told to secure valuables and keep travel off social media.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/11/severe-lightning-warning-issued-for-five-districts/"
+   "url": "https://www.newswire.lk/2026/12/11/sri-lanka-police-announces-special-festive-season-security-programme/"
   },
   {
-   "section": "Sports",
-   "headline": "Chameera: Sri Lanka ready for India challenge",
-   "summary": "Pacer says the team has the weapons for the white-ball series against India starting Sunday, Dec 13.",
+   "section": "Local / Crime & Courts",
+   "headline": "Man held under PTA over YouTube remarks",
+   "summary": "Police say the Dehiwala man, 54, is on a 3-month detention order over alleged communal incitement.",
    "sources": [
-    "Daily News"
+    "Newswire"
    ],
-   "url": "https://dailynews.lk/2026/12/11/sports/1056445/sri-lanka-have-the-weapons-for-the-challenge/"
+   "url": "https://www.newswire.lk/2026/12/11/man-arrested-under-pta-over-youtube-remarks-police-reveal-more-details/"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Cyclone Kaani to weaken into a depression",
+   "summary": "Met Dept expects weakening by Friday morning; rough seas, 50-55 km/h winds in some sea areas.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/11/cyclone-kaani-expected-to-weaken-as-rough-seas-forecast-in-several-areas/"
   },
   {
    "section": "International",
-   "headline": "Russian strikes kill four in Ukraine",
-   "summary": "Overnight Russian attacks killed four people in Ukraine, according to Daily Mirror's world desk.",
+   "headline": "SL troops join anti-gang operations in Haiti",
+   "summary": "Sri Lanka's full contingent in the UN-backed force joined joint operations in Artibonite.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/11/hope-returns-to-haiti-as-sri-lankan-troops-join-crackdown-on-armed-gangs/"
+  },
+  {
+   "section": "International",
+   "headline": "Harry and Meghan among those in passport data leak",
+   "summary": "Their details were reportedly among millions exposed by weak immigration systems in six countries.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/international/Russian-strikes-kill-four-in-Ukraine/107-357055"
+   "url": "https://www.dailymirror.lk/international/Harry-and-Meghan-among-millions-whose-passport-data-apparently-hacked/107-357094"
   }
  ]
 }

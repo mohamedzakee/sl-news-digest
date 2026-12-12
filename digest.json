@@ -1,154 +1,218 @@
 {
- "generatedAt": 1797006813565,
- "generatedAtText": "Fri 11 Dec 2026, 10:03 PM",
- "status": "Daily News site blocked; not included",
+ "generatedAt": 1797057193542,
+ "generatedAtText": "Sat 12 Dec 2026, 12:03 PM",
+ "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "President orders higher dry ration aid for displaced",
-   "summary": "AKD raised allowances for weather victims and told officials to speed up Ditwah housing work.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/President-calls-for-faster-relief-as-weather-hit-communities-struggle/108-357095"
-  },
-  {
-   "section": "Top stories",
-   "headline": "New TIN rules: not all adults must now register",
-   "summary": "Gazette requiring every adult to get a TIN revoked; only 17 listed categories must register.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/11/new-tin-rules-come-into-effect-as-gazette-making-registration-mandatory-for-all-adults-is-revoked/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Probe into possible exposure of 40,000 immigration files",
-   "summary": "Immigration Dept and SL CERT probe flaws in a case system; main passport database not affected.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-to-probe-security-breach-that-may-have-exposed-40-000-immigration-files/108-357090"
-  },
-  {
-   "section": "Top stories",
-   "headline": "President orders swift Deegavapi Stupa restoration",
-   "summary": "He asked that repairs use scientific methods that protect the site's heritage and religious value.",
-   "sources": [
-    "Daily Mirror",
-    "Newsfirst"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/President-orders-swift-restoration-of-Deegavapi-Stupa-after-partial-collapse/108-357091"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Amber landslide alert for Badulla, Kandy, Nuwara Eliya",
-   "summary": "NBRO Level 2 warning covers 14 divisions until 4 PM on Friday, Dec 12.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/11/nbro-issues-amber-landslide-alert-across-14-divisions/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Sajith asks why his question was blocked",
-   "summary": "Opposition Leader sought an explanation after a food-security question was stopped despite 3 revisions.",
+   "headline": "Mahaweli rising: Seruwila, Mutur told to evacuate",
+   "summary": "DMC told residents of nine low-lying villages to move to higher ground late on Friday night.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Sajith-seeks-clarification-on-preventing-raising-question-in-Parliament/108-357092"
+   "url": "https://www.dailymirror.lk/breaking-news/Mahaweli-River-water-levels-rise-residents-urged-to-evacuate/108-357101"
   },
   {
-   "section": "Politics & Government",
-   "headline": "Three-wheeler group rallies for Namal's release",
-   "summary": "A motorcade in Colombo called for Namal Rajapaksa's release and criticised the government.",
+   "section": "Top stories",
+   "headline": "Sri Lanka Cricket Bill becomes law",
+   "summary": "Speaker endorsed the bill passed last week, bringing the new cricket governance law into force.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-Cricket-Bill-becomes-law/108-357109"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Remittances near record US$9 billion for 2026",
+   "summary": "Jan–Nov inflows hit about $8.28bn, up 15% and already above 2025's full-year record.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/11/three-wheeler-owners-group-stage-protest-rally-in-colombo-demand-namals-release/"
+   "url": "https://www.newswire.lk/2026/12/12/sri-lankas-workers-remittances-close-in-on-historic-us9-billion-milestone/"
   },
   {
-   "section": "Politics & Government",
-   "headline": "PM urges export-grade quality for local goods",
-   "summary": "PM Amarasuriya met the ISO chief and backed adding standards to school and university curricula.",
+   "section": "Top stories",
+   "headline": "Rs 280 mn in drugs seized from Malaysian at airport",
+   "summary": "Cocaine and ecstasy pills were hidden in coffee and chocolate packs; a 25-year-old was arrested.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/11/pm-amarasuriya-calls-for-export-grade-standards-in-local-production/"
+   "url": "https://www.newswire.lk/2026/12/12/malaysian-womans-chocolate-coffee-turn-out-to-be-rs-280-mn-in-drugs-at-sl-airport/"
   },
   {
-   "section": "Economy & Business",
-   "headline": "Keeri samba at Rs. 260/kg at Sathosa",
-   "summary": "Surplus paddy milled for sale at ~425 outlets, below market prices of Rs. 300 to 350.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/11/keeri-samba-available-at-rs-260-per-kg-at-lanka-sathosa-outlets-minister/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "75,689 tourists arrive in first 9 days of December",
-   "summary": "India led with 21,827 visitors; arrivals for 2026 so far exceed 2.15 million.",
+   "section": "Top stories",
+   "headline": "Tourist arrivals pass 2.15 million so far in 2026",
+   "summary": "About 2.16 million visitors have arrived this year, with India the top source market.",
    "sources": [
     "Newsfirst"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/11/over-75-000-tourists-arrive-in-sri-lanka-during-first-nine-days-of-december"
+   "url": "https://english.newsfirst.lk/2026/12/12/sri-lanka-welcomes-over-2-15-million-tourists-so-far-in-2026"
   },
   {
-   "section": "Local / Crime & Courts",
-   "headline": "Port City killing exposes wider scam-centre threat",
-   "summary": "Report says a Chinese hit squad killed a cyber-scam boss in Colombo; syndicates may be spreading.",
+   "section": "Politics & Government",
+   "headline": "6,000 jobs planned for rehabilitated drug users",
+   "summary": "Deputy minister says police clearance rules will change so past drug use won't block jobs.",
    "sources": [
     "Newsfirst"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/11/hit-squad-flew-in-from-china-to-kill-a-cybercrime-kingpin-in-colombo-but-it-exposes-a-far-bigger-threat"
+   "url": "https://english.newsfirst.lk/2026/12/12/government-plans-6-000-jobs-to-support-drug-rehabilitation-efforts"
   },
   {
-   "section": "Local / Crime & Courts",
-   "headline": "Police launch festive-season security drive",
-   "summary": "More patrols until New Year; homeowners told to secure valuables and keep travel off social media.",
+   "section": "Politics & Government",
+   "headline": "Trade Ministry budget head passed in Parliament",
+   "summary": "Expenditure heads for the Trade, Food Security and Cooperative ministry were approved.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/12/trade-ministry-expenditure-head-passed-in-parliament"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Quran copies held at Customs for 3 years released",
+   "summary": "Translated copies from Saudi Arabia were handed to the Muslim Affairs Department for distribution.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/11/sri-lanka-police-announces-special-festive-season-security-programme/"
+   "url": "https://www.newswire.lk/2026/12/12/quran-copies-held-at-sri-lanka-customs-for-nearly-three-years-released/"
   },
   {
-   "section": "Local / Crime & Courts",
-   "headline": "Man held under PTA over YouTube remarks",
-   "summary": "Police say the Dehiwala man, 54, is on a 3-month detention order over alleged communal incitement.",
+   "section": "Politics & Government",
+   "headline": "NWSDB says tap water is safe nationwide",
+   "summary": "Water board says it has no quality concerns and is fully accountable for pipe-borne water.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/11/man-arrested-under-pta-over-youtube-remarks-police-reveal-more-details/"
+   "url": "https://www.newswire.lk/2026/12/12/nwsdb-assures-public-of-safety-of-drinking-water-nationwide/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Rupee down 6.9% against US dollar this year",
+   "summary": "CBSL data put the rate at Rs 333 end-November; reserves rose to about $7.26bn.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/12/sri-lankan-rupee-depreciates-by-6-9-against-us-dollar-in-2026/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Sri Lanka, Brazil sign farm and dairy MoU",
+   "summary": "Deal targets sugarcane modernisation and higher milk output using Brazilian expertise.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/12/sri-lanka-and-brazil-sign-mou-to-boost-agriculture-dairy-sectors/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Govt aims to end dried fish imports by 2030",
+   "summary": "Fisheries Minister set a target to make the country self-sufficient in dried fish.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/12/sri-lanka-aims-to-end-dried-fish-imports-by-2030-fisheries-minister/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Man, 60, dies after falling into sea at Port City",
+   "summary": "A Maharagama resident died after falling into the sea on Friday evening; police are probing.",
+   "sources": [
+    "Daily Mirror",
+    "Newsfirst",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Man-dies-after-falling-into-sea-at-Colombo-Port-City/108-357103"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Murdered man's body found dumped in Matugama",
+   "summary": "Police are investigating after a man's body was found on a plot of land in Matugama.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/12/murdered-mans-body-found-dumped-on-land-in-matugama/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Vavuniya Hospital canteen shut over Food Act breaches",
+   "summary": "Six violations led to the canteen being closed until 28 December.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Six-Food-Act-violations-shut-down-Vavuniya-Hospital-canteen-until-December-28/108-357110"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Colombo Chinese restaurant fined Rs 168,000",
+   "summary": "The eatery was penalised for food labelling violations.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/12/chinese-restaurant-in-colombo-fined-rs-168000-over-food-labelling-violations/"
   },
   {
    "section": "Weather & Disasters",
-   "headline": "Cyclone Kaani to weaken into a depression",
-   "summary": "Met Dept expects weakening by Friday morning; rough seas, 50-55 km/h winds in some sea areas.",
+   "headline": "Seven rescued from floods on honey-hunting trip",
+   "summary": "Group trapped by floodwater in the Somawathiya reserve area was brought to safety.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Wild-honey-hunt-turns-into-flood-ordeal-for-seven/108-357108"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "A11 Polonnaruwa–Batticaloa road reopens",
+   "summary": "The highway reopened after being closed for five days by flooding.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/11/cyclone-kaani-expected-to-weaken-as-rough-seas-forecast-in-several-areas/"
+   "url": "https://www.newswire.lk/2026/12/12/a11-polonnaruwa-batticaloa-road-reopens-after-5-day-flood-closure/"
   },
   {
-   "section": "International",
-   "headline": "SL troops join anti-gang operations in Haiti",
-   "summary": "Sri Lanka's full contingent in the UN-backed force joined joint operations in Artibonite.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/11/hope-returns-to-haiti-as-sri-lankan-troops-join-crackdown-on-armed-gangs/"
-  },
-  {
-   "section": "International",
-   "headline": "Harry and Meghan among those in passport data leak",
-   "summary": "Their details were reportedly among millions exposed by weak immigration systems in six countries.",
+   "section": "Weather & Disasters",
+   "headline": "Minor 2.4 quake recorded in Polonnaruwa",
+   "summary": "Tremor was felt in Siripura, Dimbulagala, the second small quake in the area in a day.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/international/Harry-and-Meghan-among-millions-whose-passport-data-apparently-hacked/107-357094"
+   "url": "https://www.dailymirror.lk/breaking-news/2-4-magnitude-earthquake-reported-in-Polonnaruwa/108-357102"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Mostly fair; showers in Central, Uva, Eastern",
+   "summary": "Met Department expects showers at times in several provinces today.",
+   "sources": [
+    "Newsfirst",
+    "Newswire"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/12/rainfall-expected-in-central-uva-and-eastern-provinces-met-dep"
+  },
+  {
+   "section": "International",
+   "headline": "Global oil prices fall to lowest since August",
+   "summary": "Crude prices slid sharply, reaching their lowest level in about four months.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/12/global-oil-prices-crash-to-lowest-level-since-august/"
+  },
+  {
+   "section": "International",
+   "headline": "Ryanair reports breach hitting 500,000 passengers",
+   "summary": "Ryanair, Wizz Air and Gumtree have all reported customer data compromises.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/international/Ryanair-reports-data-breach-affecting-half-a-million-passengers/107-357104"
+  },
+  {
+   "section": "International",
+   "headline": "Eritrea threatens UK over visa ban",
+   "summary": "Eritrea says it will take reciprocal measures in response to the UK's visa ban.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/international/Eritrea-threatens-UK-with-reciprocal-measures-over-visa-ban/107-357106"
   }
  ]
 }

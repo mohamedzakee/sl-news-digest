@@ -44,4 +44,4 @@ req = build("youtube", "v3", credentials=creds).videos().insert(part="snippet,st
 resp = None
 while resp is None:
     _, resp = req.next_chunk()
-print(f"Uploaded: https://youtube.com/shorts/{resp['id']} ({body['status']['privacyStatus']})")
+print(f"Uploaded: https://youtu.be/{resp['id']} ({body['status']['privacyStatus']})")

@@ -9,8 +9,8 @@ Both are written three times a day (about 12 PM, 5 PM and 10 PM Colombo time) by
 
 Every time `tamil-digest.json` changes, the **Tamil Short** GitHub Action (`.github/workflows/tamil-short.yml`):
 
-1. reads the top stories (as many as fit in about 90 seconds),
-2. makes a Tamil voice-over with the free Microsoft Edge neural voice `ta-LK-SaranyaNeural` (via `edge-tts`),
+1. reads every story in the digest (videos over 3 minutes upload as normal vertical videos, not Shorts),
+2. makes a Tamil voice-over at 1.2x speed with the free Microsoft Edge neural voice `ta-LK-SaranyaNeural` (via `edge-tts`),
 3. renders an animated 1080×1920 video (`video/make_short.py`, font: Mukta Malar, OFL),
 4. keeps the MP4 for 7 days under the run's **Artifacts**, and
 5. uploads it to YouTube as **private** if the YouTube secrets are set (`video/upload.py`).
@@ -36,7 +36,7 @@ After the audit, set the repository variable `YT_PRIVACY` to `public` to publish
 ### Options (environment variables)
 
 - `TTS_VOICE`: `ta-LK-SaranyaNeural` (female, default) or `ta-LK-KumarNeural` (male).
-- `TTS_RATE`: speaking speed, default `+5%`.
+- `TTS_RATE`: speaking speed, default `+20%` (1.2x).
 
 ### Run it locally
 

@@ -18,9 +18,8 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont, features
 
 W, H, FPS = 1080, 1920, 30
 VOICE = os.environ.get("TTS_VOICE", "ta-LK-SaranyaNeural")  # or ta-LK-KumarNeural (male)
-RATE = os.environ.get("TTS_RATE", "+5%")
-MAX_SECONDS = 90  # ponytail: fixed budget; Shorts allow 3 min, but ~1 min keeps viewers watching
-MAX_STORIES = 5
+RATE = os.environ.get("TTS_RATE", "+20%")  # 1.2x speed
+SHORTS_MAX = 180  # YouTube treats longer vertical videos as normal videos, not Shorts
 GAP = 0.35  # silence between segments, seconds
 SR = 24000  # audio sample rate
 LEFT, RIGHT = 70, 920  # keep clear of the Shorts buttons on the right
@@ -65,7 +64,7 @@ def tts(text, path):
 
 
 def build_audio(digest, work):
-    """Speaks intro, as many stories as fit in MAX_SECONDS, and outro. Returns (segments, samples)."""
+    """Speaks intro, every story, and outro. Returns (segments, samples)."""
     intro = f"வணக்கம். இது இலங்கைச் செய்திகளின் {edition(digest['generatedAtText'])}."
     outro = "மேலும் செய்திகளுக்கு எமது சேனலை subscribe செய்யுங்கள்."
     gap = np.zeros(int(GAP * SR), dtype=np.int16)
@@ -81,13 +80,8 @@ def build_audio(digest, work):
         return dur
 
     add("intro", intro)
-    for item in digest["items"][:MAX_STORIES]:
-        pcm_start = len(parts)
+    for item in digest["items"]:
         add("story", f"{item['headline']}. {item['summary']}", item)
-        if t > MAX_SECONDS and len(segs) > 2:  # keep at least one story
-            del parts[pcm_start:]
-            t = segs.pop()["start"]
-            break
     add("outro", outro)
     return segs, np.concatenate(parts)
 
@@ -233,11 +227,12 @@ def render(digest, segs, total_dur, out_path, audio_path):
         sys.exit("ffmpeg failed")
 
 
-def meta(digest, segs):
+def meta(digest, segs, total):
     items = [s["data"] for s in segs if s["kind"] == "story"]
-    title = f"{items[0]['headline']} | இலங்கைச் செய்திகள் #Shorts"
+    tag = " #Shorts" if total <= SHORTS_MAX else ""
+    title = f"{edition(digest['generatedAtText'])}: {items[0]['headline']}{tag}"
     if len(title) > 100:
-        title = items[0]["headline"][:100 - len(" #Shorts") - 1] + "… #Shorts"
+        title = title[:100 - len(tag) - 1] + "…" + tag
     lines = [f"{edition(digest['generatedAtText'])} · {digest['generatedAtText']}", ""]
     for it in items:
         lines += [f"▶ {it['headline']}", it["summary"], f"மூலம்: {', '.join(it['sources'])} — {it['url']}", ""]
@@ -261,7 +256,7 @@ def main():
         w.setnchannels(1), w.setsampwidth(2), w.setframerate(SR), w.writeframes(pcm.tobytes())
     total = len(pcm) / SR
     render(digest, segs, total, out / "short.mp4", audio)
-    (out / "meta.json").write_text(json.dumps(meta(digest, segs), ensure_ascii=False, indent=1), encoding="utf-8")
+    (out / "meta.json").write_text(json.dumps(meta(digest, segs, total), ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"short.mp4: {total:.1f}s, {sum(s['kind'] == 'story' for s in segs)} stories")
 
 

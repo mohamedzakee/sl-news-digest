@@ -1,130 +1,18 @@
-{
- "generatedAt": 1797256362935,
- "generatedAtText": "Mon 14 Dec 2026, 7:22 PM",
+{"generatedAt": 1797265971367,
+ "generatedAtText": "Mon 14 Dec 2026, 10:02 PM",
  "status": "Couldn't read: Daily News",
  "items": [
-  {
-   "section": "Top stories",
-   "headline": "Budget 2027 passes with 99-vote majority",
-   "summary": "Parliament approved the 2027 Budget at third reading, 160 votes to 61.",
-   "sources": [
-    "Newswire",
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/14/2027-budget-passed-in-parliament-with-99-vote-majority/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Arjun Aloysius and others remanded till Dec 15",
-   "summary": "Aloysius, his father and others were remanded over an alleged Rs. 21m bribe to excise officials.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Arjun-Aloysius-father-another-Mendis-director-remanded-over-Rs-21-million-bribe/108-357272"
-  },
-  {
-   "section": "Top stories",
-   "headline": "President: panel to weigh need for more external aid",
-   "summary": "A committee will report within two weeks on whether Sri Lanka needs further outside support.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/14/another-imf-deal-president-reveals-what-happens-next/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "ITAK votes against an NPP Budget for the first time",
-   "summary": "ITAK opposed Budget 2027, citing no political solution, delayed PC polls and the PTA.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/14/itak-opposes-npp-budget-for-first-time-shanakiyan-outlines-10-key-reasons/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "China quake death toll rises to 61",
-   "summary": "A 5.8 quake in Gansu killed at least 61 and injured 121; freezing weather slows rescues.",
-   "sources": [
-    "Daily Mirror",
-    "Newsfirst"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/China-earthquake-kills-61-as-rescuers-search-for-survivors-in-freezing-weather/108-357269"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Tamil Nadu leaders oppose AKD Republic Day invite",
-   "summary": "Vaiko and others urged India to withdraw its invitation to President Dissanayake, threatening protests.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/14/several-tamil-nadu-politicians-oppose-president-akds-republic-day-invitation-threaten-protests/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "New Jaffna MP backs Budget; CID probe sought",
-   "summary": "Kowsalya Narenthiran voted for the Budget as a group asked the CID to probe her oath-day remarks.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/14/new-jaffna-mp-kowsalya-narenthiran-votes-in-favour-of-budget-2027/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Defence Ministry moves to new Kotte premises",
-   "summary": "The ministry began work in a new building in the Defence HQ complex at Sri Jayawardenepura Kotte.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/14/defence-ministry-begins-operations-at-new-premises-in-kotte/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Tourism levy collections up nearly 50%",
-   "summary": "Jan–Nov levy reached Rs. 3.87bn; the government plans to scrap the 1% levy.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/14/tourism-levy-collections-surge-by-nearly-50-in-first-11-months-of-2026/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Namal's bail petition fixed for January 20",
-   "summary": "The High Court issued notices on Namal Rajapaksa's bail revision plea in the Krrish case.",
-   "sources": [
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/14/high-court-issues-notices-on-namal-rajapaksa-s-bail-petition-case-fixed-for-january-20"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Keheliya's GI pipe case put off to February 3",
-   "summary": "Evidence hearing in the Rupavahini GI pipe corruption case was postponed.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/14/keheliya-rambukwellas-rupavahini-gi-pipe-case-postponed-to-february-3/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Batticaloa patients left without vascular surgeon",
-   "summary": "A doctors' group blamed the Health Ministry for not releasing a transferred specialist.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Batticaloa-patients-suffer-without-vascular-surgeon/108-357270"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Man trapped in Helamada well dies after rescue",
-   "summary": "A man cleaning a Water Board well was pulled out by the Army but later died in hospital.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/14/man-trapped-in-water-board-operated-well-dies-after-army-rescue/"
-  }
- ]
-}
+  {"section": "Top stories", "headline": "Budget 2027 passes with 99-vote majority", "summary": "The Appropriation Bill cleared its third reading, and the Speaker signed it into law the same evening.", "sources": ["Newsfirst", "Daily Mirror", "Newswire"], "url": "https://english.newsfirst.lk/2026/12/14/appropriation-bill-2027-passed-with-a-majority-of-99-votes"},
+  {"section": "Top stories", "headline": "Arjun Aloysius, father, director remanded", "summary": "They were remanded over an alleged Rs. 21 million bribe to excise officials after a CIABOC arrest.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Arjun-Aloysius-father-another-Mendis-director-remanded-over-Rs-21-million-bribe/108-357272"},
+  {"section": "Top stories", "headline": "Opposition complains about Speaker to IPU, CPU", "summary": "35 opposition MPs say the Speaker blocked debate on a motion against himself.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Opposition-lodges-complaint-against-Speaker-to-IPU-CPU/108-357275"},
+  {"section": "Top stories", "headline": "President: report will decide on more IMF help", "summary": "A committee report due in two weeks will guide whether Sri Lanka seeks outside support against global shocks.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/14/another-imf-deal-president-reveals-what-happens-next/"},
+  {"section": "Top stories", "headline": "Sri Lankan worker injured in Serbia explosion", "summary": "The Foreign Employment ministry says diplomats are giving consular help to the injured worker.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/14/sri-lankan-migrant-worker-injured-in-serbia-explosion/"},
+  {"section": "Politics & Government", "headline": "ITAK votes against an NPP Budget for first time", "summary": "Shanakiyan listed 10 reasons, including stalled reforms, PC polls delay and the PTA.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/14/itak-opposes-npp-budget-for-first-time-shanakiyan-outlines-10-key-reasons/"},
+  {"section": "Politics & Government", "headline": "CID probe urged over new Jaffna MP's remarks", "summary": "A civil group wants her swearing-in remarks investigated; she voted for the Budget.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Dr-Chamal-urges-CID-to-probe-MP-Kaushalyas-Eelam-State-remarks/108-357268"},
+  {"section": "Politics & Government", "headline": "Sri Lanka, India hold maritime boundary talks", "summary": "Navy and coast guard officials met off Kankesanthurai for the 36th IMBL meeting.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/14/sri-lanka-india-hold-36th-maritime-boundary-meeting-off-kankesanthurai/"},
+  {"section": "Economy & Business", "headline": "Tourism levy collections up nearly 50%", "summary": "Jan–Nov takings hit Rs. 3.87 billion; the government plans to scrap the 1% levy.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/14/tourism-levy-collections-surge-by-nearly-50-in-first-11-months-of-2026/"},
+  {"section": "Local / Crime & Courts", "headline": "Notices issued on Namal Rajapaksa bail petition", "summary": "The High Court fixed his bail revision petition in the Krrish case for January 20.", "sources": ["Newsfirst", "Daily Mirror"], "url": "https://english.newsfirst.lk/2026/12/14/high-court-issues-notices-on-namal-rajapaksa-s-bail-petition-case-fixed-for-january-20"},
+  {"section": "Local / Crime & Courts", "headline": "Pillayan further remanded", "summary": "The former Eastern CM remains in remand over 2008 killings in Batticaloa.", "sources": ["Newsfirst", "Newswire"], "url": "https://english.newsfirst.lk/2026/12/14/pillayan-further-remanded-over-multiple-murder-cases"},
+  {"section": "Local / Crime & Courts", "headline": "Police set festive loudspeaker rules", "summary": "Permits are needed, with time limits; violators risk legal action and equipment seizure.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/14/police-issue-guidelines-on-loudspeaker-use-during-festive-season/"},
+  {"section": "Sports", "headline": "Sikandar Raza declines IPL 2027 auction", "summary": "Zimbabwe's captain turned down a late BCCI request, staying with Lahore Qalandars in the PSL.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/14/sikandar-raza-turns-down-bcci-request-to-enter-ipl-2027-auction/"}
+ ]}

@@ -1,21 +1,130 @@
-{"generatedAt": 1797247962136,
- "generatedAtText": "Mon 14 Dec 2026, 5:02 PM",
+{
+ "generatedAt": 1797256362935,
+ "generatedAtText": "Mon 14 Dec 2026, 7:22 PM",
  "status": "Couldn't read: Daily News",
  "items": [
-  {"section": "Top stories", "headline": "Arjun Aloysius arrested by Bribery Commission", "summary": "Held with his father and another W.M. Mendis director over alleged bribes to Excise officials.", "sources": ["Newswire", "Newsfirst", "Daily Mirror"], "url": "https://english.newsfirst.lk/2026/12/14/arjun-aloysius-arrested-by-ciaboc-over-alleged-bribery-to-excise-officials"},
-  {"section": "Top stories", "headline": "Over 400 kg of explosives missing from storage site", "summary": "CID probes a Hungama facility after a quarry operator said explosives were swapped for other materials.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/14/over-400-kg-of-explosives-go-missing-from-police-supervised-storage-facility/"},
-  {"section": "Top stories", "headline": "Ex-Timber Corp chief arrested, then bailed", "summary": "Siripala Amarasinghe is accused of misusing Rs. 1.2m of state funds for a 2013 SLFP May Day rally.", "sources": ["Newswire", "Newsfirst", "Daily Mirror"], "url": "https://www.newswire.lk/2026/12/14/former-jvp-mp-arrested-over-13-year-old-slfp-may-day-rally-granted-bail/"},
-  {"section": "Top stories", "headline": "Rains damage nearly 60,000 acres of paddy", "summary": "Deputy Minister says joint inspections are under way and farmers will be compensated quickly.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/14/nearly-60000-acres-of-paddy-fields-damaged-by-heavy-rains-deputy-minister/"},
-  {"section": "Top stories", "headline": "Tourism revenue hits US$ 271.6m in November", "summary": "Earnings from tourism rose last month, according to official figures released today.", "sources": ["Newswire", "Daily Mirror"], "url": "https://www.newswire.lk/2026/12/14/sri-lankas-tourism-revenue-rises-to-us-271-6-million-in-november/"},
-  {"section": "Politics & Government", "headline": "'Govt not married to IMF,' says Leader of the House", "summary": "Bimal Ratnayake told Parliament the Opposition, not the government, is close to the IMF.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Govt-not-married-to-IMF-Minister/108-357260"},
-  {"section": "Politics & Government", "headline": "China donates all 2027 school uniform fabric", "summary": "China will supply Sri Lanka's entire school uniform fabric requirement for next year.", "sources": ["Newswire", "Daily Mirror"], "url": "https://www.newswire.lk/2026/12/14/china-grants-sri-lanka-entire-school-uniform-fabric-requirement-for-2027/"},
-  {"section": "Politics & Government", "headline": "Riyadh embassy recovers record Rs. 241m for workers", "summary": "The embassy secured compensation and benefits owed to Sri Lankan workers and families.", "sources": ["Newswire", "Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Sri-Lankan-Embassy-in-Riyadh-recovers-record-Rs-241-mn-for-workers-and-families/108-357258"},
-  {"section": "Economy & Business", "headline": "BOI union seeks IMF flexibility on incentives", "summary": "The union wants the government to negotiate more room on investment incentives.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/BOI-union-urges-Government-to-seek-flexibility-from-IMF-on-investment-incentives/108-357259"},
-  {"section": "Economy & Business", "headline": "Teachers' union objects to tax on exam duty pay", "summary": "The CTU complains that payments for exam duties are now being taxed.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Exam-duty-payments-come-under-tax-net-CTU-complain/108-357266"},
-  {"section": "Local / Crime & Courts", "headline": "Pillayan further remanded over 2008 killings", "summary": "He and two others stay in remand over five Batticaloa killings; case back on 29 December.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/14/pillayan-further-remanded-over-2008-killings-in-batticaloa/"},
-  {"section": "Local / Crime & Courts", "headline": "Court issues notice on Namal's Krrish bail appeal", "summary": "Colombo High Court issued notice on the revision petition; hearing set for 20 January.", "sources": ["Newsfirst", "Newswire"], "url": "https://english.newsfirst.lk/2026/12/14/colombo-high-court-issues-notice-on-namal-rajapaksa%e2%80%99s-bail-revision-petition-in-krrish-case"},
-  {"section": "Local / Crime & Courts", "headline": "STF seizes over 1 kg of Kush", "summary": "The Special Task Force arrested a suspect holding more than a kilogram of Kush.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/14/stf-nabs-suspect-with-over-1kg-of-kush-narcotics"},
-  {"section": "Weather & Disasters", "headline": "Amber lightning warning for 13 districts", "summary": "Met Department warns of severe thunderstorms and lightning; take precautions this afternoon.", "sources": ["Newswire", "Daily Mirror"], "url": "https://www.newswire.lk/2026/12/14/amber-thunderstorm-warning-issued-for-13-districts/"},
-  {"section": "International", "headline": "About 40 miners feared trapped in Indian coal mine", "summary": "Rescuers are responding after an explosion at a coal mine in India.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/international/Around-40-miners-feared-trapped-after-explosion-at-Indian-coal-mine/107-357255"},
-  {"section": "International", "headline": "Somalia's national airline flies again after 35 years", "summary": "The carrier has resumed flights after decades out of operation.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/international/Somalias-national-airline-takes-off-again-after-35-years-on-the-ground/107-357264"}
- ]}
+  {
+   "section": "Top stories",
+   "headline": "Budget 2027 passes with 99-vote majority",
+   "summary": "Parliament approved the 2027 Budget at third reading, 160 votes to 61.",
+   "sources": [
+    "Newswire",
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/14/2027-budget-passed-in-parliament-with-99-vote-majority/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Arjun Aloysius and others remanded till Dec 15",
+   "summary": "Aloysius, his father and others were remanded over an alleged Rs. 21m bribe to excise officials.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Arjun-Aloysius-father-another-Mendis-director-remanded-over-Rs-21-million-bribe/108-357272"
+  },
+  {
+   "section": "Top stories",
+   "headline": "President: panel to weigh need for more external aid",
+   "summary": "A committee will report within two weeks on whether Sri Lanka needs further outside support.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/14/another-imf-deal-president-reveals-what-happens-next/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "ITAK votes against an NPP Budget for the first time",
+   "summary": "ITAK opposed Budget 2027, citing no political solution, delayed PC polls and the PTA.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/14/itak-opposes-npp-budget-for-first-time-shanakiyan-outlines-10-key-reasons/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "China quake death toll rises to 61",
+   "summary": "A 5.8 quake in Gansu killed at least 61 and injured 121; freezing weather slows rescues.",
+   "sources": [
+    "Daily Mirror",
+    "Newsfirst"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/China-earthquake-kills-61-as-rescuers-search-for-survivors-in-freezing-weather/108-357269"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Tamil Nadu leaders oppose AKD Republic Day invite",
+   "summary": "Vaiko and others urged India to withdraw its invitation to President Dissanayake, threatening protests.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/14/several-tamil-nadu-politicians-oppose-president-akds-republic-day-invitation-threaten-protests/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "New Jaffna MP backs Budget; CID probe sought",
+   "summary": "Kowsalya Narenthiran voted for the Budget as a group asked the CID to probe her oath-day remarks.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/14/new-jaffna-mp-kowsalya-narenthiran-votes-in-favour-of-budget-2027/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Defence Ministry moves to new Kotte premises",
+   "summary": "The ministry began work in a new building in the Defence HQ complex at Sri Jayawardenepura Kotte.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/14/defence-ministry-begins-operations-at-new-premises-in-kotte/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Tourism levy collections up nearly 50%",
+   "summary": "Jan–Nov levy reached Rs. 3.87bn; the government plans to scrap the 1% levy.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/14/tourism-levy-collections-surge-by-nearly-50-in-first-11-months-of-2026/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Namal's bail petition fixed for January 20",
+   "summary": "The High Court issued notices on Namal Rajapaksa's bail revision plea in the Krrish case.",
+   "sources": [
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/14/high-court-issues-notices-on-namal-rajapaksa-s-bail-petition-case-fixed-for-january-20"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Keheliya's GI pipe case put off to February 3",
+   "summary": "Evidence hearing in the Rupavahini GI pipe corruption case was postponed.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/14/keheliya-rambukwellas-rupavahini-gi-pipe-case-postponed-to-february-3/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Batticaloa patients left without vascular surgeon",
+   "summary": "A doctors' group blamed the Health Ministry for not releasing a transferred specialist.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Batticaloa-patients-suffer-without-vascular-surgeon/108-357270"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Man trapped in Helamada well dies after rescue",
+   "summary": "A man cleaning a Water Board well was pulled out by the Army but later died in hospital.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/14/man-trapped-in-water-board-operated-well-dies-after-army-rescue/"
+  }
+ ]
+}

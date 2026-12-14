@@ -161,8 +161,7 @@ def story_layers(item, idx, total):
         height = sum(int(i.height * HEAD_STEP) for i in head) + 40 + sum(int(i.height * 1.08) for i in body)
         if height < 1100:
             break
-    src = text_img("மூலம்: " + " · ".join(item["sources"]), font("Regular", 32), SOFT)
-    return {"top": top, "head": head, "body": body, "src": src}
+    return {"top": top, "head": head, "body": body}
 
 
 def render(digest, segs, total_dur, out_path, audio_path):
@@ -226,7 +225,6 @@ def render(digest, segs, total_dur, out_path, audio_path):
                 a = ease((u - at) / 0.35)
                 frame.alpha_composite(fade(img, a * out_a), (LEFT, y + int(20 * (1 - a))))
                 y += int(img.height * 1.08)
-            frame.alpha_composite(fade(L["src"], out_a), (LEFT, 1560))
             draw.rectangle((LEFT, 1620, RIGHT, 1628), fill=(255, 255, 255, 50))
             draw.rectangle((LEFT, 1620, LEFT + int((RIGHT - LEFT) * min(u / seg["dur"], 1)), 1628), fill=ACCENT)
         ff.stdin.write(frame.convert("RGB").tobytes())

@@ -1,12 +1,181 @@
-{"generatedAt": 1797179584103,
- "generatedAtText": "Sun 13 Dec 2026, 10:05 PM",
- "status": "Couldn't read: Daily News (site blocked access)",
+{
+ "generatedAt": 1797229976858,
+ "generatedAtText": "Mon 14 Dec 2026, 12:02 PM",
+ "status": "Couldn't read: Daily News",
  "items": [
-  {"section": "Top stories", "headline": "Army probe ordered over viral officer audio", "summary": "Defence Ministry orders inquiry into a senior officer heard berating his driver; discipline to follow.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/13/army-probe-ordered-over-viral-audio-recording-of-senior-officer/"},
-  {"section": "Top stories", "headline": "CERT finds no passport database breach so far", "summary": "Probe into Immigration's readmission system flaws finds no sign other systems were compromised.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/13/cybersecurity-probe-no-evidence-of-passport-database-breach-so-far-says-sri-lanka-cert"},
-  {"section": "Top stories", "headline": "Two men electrocuted in Mahawa paddy field", "summary": "Police found illegal power-tapping wires and a firearm at the scene; a magisterial inquiry is pending.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/13/two-men-electrocuted-in-paddy-field-in-mahawa/"},
-  {"section": "Top stories", "headline": "Rohit Sharma ton breaks Jayasuriya ODI record", "summary": "Rohit, 39, became the oldest Full Member ODI centurion in the 1st ODI vs Sri Lanka in Vizag.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/13/rohit-sharma-breaks-sanath-jayasuriyas-17-year-old-odi-record/"},
-  {"section": "Top stories", "headline": "CAA: 1,597 festive raids, Rs. 8.84mn in fines", "summary": "Consumer Affairs Authority filed 993 cases since Nov 23; the drive runs until January 15.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/CAA-conducts-1-597-raids-in-20-days-imposes-Rs-8-84-million-in-fines/108-357198"},
-  {"section": "Politics & Government", "headline": "Ravi Karunanayake proposes national policy plan", "summary": "The MP wants a people-led, long-term policy framework drafted by an independent think tank.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/13/ravi-karunanayake-proposes-people-led-national-policy-framework-for-sri-lanka/"},
-  {"section": "Local / Crime & Courts", "headline": "Police get US training on online child safety", "summary": "Over 40 officers were trained to spot online grooming and blackmail of children.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/13/sri-lankan-police-receive-us-training-on-online-child-protection/"}
- ]}
+  {
+   "section": "Top stories",
+   "headline": "Final vote on 2027 Budget at 6 PM today",
+   "summary": "Parliament holds the third-reading vote this evening after 19 days of committee-stage debate.",
+   "sources": [
+    "Newswire",
+    "Newsfirst"
+   ],
+   "url": "https://www.newswire.lk/2026/12/14/2027-budget-final-vote-in-parliament-today/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Mahaweli bund breach floods Trincomalee areas",
+   "summary": "Over 1,400 hit by a bund breach near Kinniya; 90,000+ affected by rain across 23 districts.",
+   "sources": [
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/14/mahaweli-bund-breach-disrupts-transport-in-trincomalee-special-transport-services-arranged-for-o-l-students-in-flood-hit-areas"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Sri Lanka stun India with record ODI chase",
+   "summary": "Mendis and Rathnayake hit centuries to chase 341 and win by six wickets; SL rise to 6th.",
+   "sources": [
+    "Newsfirst",
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/14/records-tumble-in-visakhapatnam-mendis-and-rathnayake-script-historic-341-chase-to-stun-india-and-vault-sri-lanka-to-6th"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Meta and Microsoft outages hit users worldwide",
+   "summary": "WhatsApp, Instagram and Facebook disrupted, incl. in Sri Lanka; Azure fault grounds IndiGo flights.",
+   "sources": [
+    "Newswire",
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/14/major-meta-outage-disrupts-whatsapp-instagram-and-facebook-worldwide"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Weather system may form near Sri Lanka",
+   "summary": "Met Dept says an Andaman Sea disturbance could become a low near the island by Dec 19.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Atmospheric-disturbance-may-develop-into-low-pressure-system-near-Sri-Lanka/108-357208"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Privileges panel meets over MP's LTTE remarks",
+   "summary": "Ethics committee met today on new MP Kowsalya Narenthiran's maiden speech; she may be summoned.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/14/privileges-committee-to-meet-today-over-new-mp-kowsalyas-ltte-remarks/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "University staff, unions protest Budget 2027",
+   "summary": "Non-academic staff wear black over pay cuts; unions begin a week of district protests.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/14/budget-2027-university-staff-in-black-protest-unions-launch-protest-week/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Income tax filing deadline ends today",
+   "summary": "The IRD has refused to extend the deadline for filing income tax returns, which closes today.",
+   "sources": [
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/14/income-tax-filing-deadline-expires-today"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Rupee edges up slightly against US dollar",
+   "summary": "Banks' dollar rates were flat to marginally lower, with selling rates around Rs. 337.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/14/dollar-rate-today-sri-lankan-rupee-appreciates-slightly-against-usd-8/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Podi Patty's house set on fire in Ahungalla",
+   "summary": "Police arrested a suspect, treated for burns, over the arson at the slain gangster's home.",
+   "sources": [
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/14/arson-attack-on-podi-patty-s-house-injured-suspect-arrested-in-ahungalla"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Teen held after father found buried in Puttalam",
+   "summary": "A 16-year-old is accused of killing his 48-year-old father in November and burying the body.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/14/missing-father-found-buried-on-property-16-year-old-son-arrested/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Two police sergeants arrested over Rs. 15,000 bribe",
+   "summary": "CIABOC held two Hidogama officers and a businessman over a bribe to release a motorcycle.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Two-Police-Sergeants-businessman-arrested-over-Rs-15-000-bribe/108-357213"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Dengue cases top 4,700 in early December",
+   "summary": "Cases are rising in the North and East; breeding sites found at over 18,000 premises.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/14/dengue-cases-surge-over-4-700-reported-in-december"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Heavy rain above 50 mm expected in places",
+   "summary": "The Met Dept forecasts showers and thundershowers in several provinces today.",
+   "sources": [
+    "Newswire",
+    "Newsfirst"
+   ],
+   "url": "https://www.newswire.lk/2026/12/14/fairly-heavy-rainfall-above-50-mm-expected-in-several-areas-today/"
+  },
+  {
+   "section": "Sports",
+   "headline": "Pavan Rathnayake's dream century in India",
+   "summary": "The young batter matched his idol Virat Kohli with a hundred in the record chase.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/14/watched-virat-matched-virat-pavan-rathnayakes-dream-day-in-india/"
+  },
+  {
+   "section": "International",
+   "headline": "China earthquake death toll rises to 61",
+   "summary": "Rescuers battle sub-zero cold after a 5.8-magnitude quake in north-west China.",
+   "sources": [
+    "Newsfirst",
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/14/china-earthquake-kills-61-as-rescuers-rush-aid-to-survivors-in-sub-zero-weather"
+  },
+  {
+   "section": "International",
+   "headline": "World leaders gather in Miami for G20 summit",
+   "summary": "Leaders are arriving in the US for the 21st G20 summit.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/14/world-leaders-arrive-in-miami-for-21st-g20-summit-in-us"
+  },
+  {
+   "section": "International",
+   "headline": "Iran claims strike on US drone centre in Kuwait",
+   "summary": "Iran says it destroyed a US drone communications centre at a Kuwaiti air base.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/14/iran-says-it-destroyed-us-drone-communications-center-at-kuwaiti-air-base/"
+  }
+ ]
+}

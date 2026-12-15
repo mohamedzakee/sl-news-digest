@@ -1,0 +1,26 @@
+# When a new tamil-digest.json lands, tell the private sl-news-video repo to make the video now.
+name: Start Tamil video
+
+on:
+  push:
+    branches: [main]
+    paths: [tamil-digest.json]
+
+permissions: {}
+
+jobs:
+  signal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Send the new-digest signal
+        env:
+          TOKEN: ${{ secrets.VIDEO_DISPATCH_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then echo "VIDEO_DISPATCH_TOKEN is not set"; exit 1; fi
+          curl -sf -X POST \
+            -H "Authorization: Bearer $TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            https://api.github.com/repos/mohamedzakee/sl-news-video/dispatches \
+            -d "{\"event_type\":\"tamil-digest\",\"client_payload\":{\"sha\":\"$GITHUB_SHA\"}}"
+          echo "Signal sent for $GITHUB_SHA"

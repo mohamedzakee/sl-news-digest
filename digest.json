@@ -1,181 +1,29 @@
 {
- "generatedAt": 1797316373761,
- "generatedAtText": "Tue 15 Dec 2026, 12:05 PM",
+ "generatedAt": 1797334369724,
+ "generatedAtText": "Tue 15 Dec 2026, 5:02 PM",
  "status": "Couldn't read: Daily News",
  "items": [
-  {
-   "section": "Top stories",
-   "headline": "Nalaka Godahewa arrested by Bribery Commission",
-   "summary": "Ex-state minister was arrested after arriving at CIABOC to give a statement.",
-   "sources": [
-    "Newsfirst",
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/15/former-state-minister-dr-nalaka-godahewa-arrested-by-ciaboc"
-  },
-  {
-   "section": "Top stories",
-   "headline": "President sets 14-day deadline on new IMF deal",
-   "summary": "Govt has two weeks to decide on a new IMF programme as the current one ends in March 2027.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/15/18th-imf-bailout-or-economic-independence-sri-lanka-president-sets-14-day-countdown"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Rs.70 diesel subsidy to end in January",
-   "summary": "Govt will scrap the diesel subsidy under an IMF condition; the 2027 Budget has no fuel subsidy.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Govt-to-scrap-Rs-70-diesel-subsidy-from-January-under-IMF-condition/108-357291"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Namal Rajapaksa remanded until December 29",
-   "summary": "Court extended his remand in the alleged Rs.100m Krrish land bribery case.",
-   "sources": [
-    "Newswire",
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/15/no-bail-for-namal-rajapaksa-new-update/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "CID probes 400kg of missing explosives in Hungama",
-   "summary": "Explosives vanished from a guarded private warehouse; one suspect has been arrested.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/15/cid-investigates-disappearance-of-over-400kg-of-explosives-in-hungama"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "2027 Budget passed and now law",
-   "summary": "Budget passed its third reading by 99 votes and the Speaker certified it.",
-   "sources": [
-    "Newswire",
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/15/2027-appropriation-bill-enacted-following-parliamentary-approval"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "ITAK protests anti-terror law outside Pres. Office",
-   "summary": "Tamil party wants the PTA repealed without the proposed replacement law.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/15/itak-protests-against-pta-and-proposed-anti-terrorism-law-outside-presidents-office/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "FM Vijitha Herath to visit Russia",
-   "summary": "Three-day official visit begins Dec 16, including talks with Sergey Lavrov.",
-   "sources": [
-    "Newswire",
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/15/vijitha-heads-to-russia-to-meet-lavrov-during-visit"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Fuel shortage at CPC sheds blamed on supply gap",
-   "summary": "Holiday leave and a demand surge after a petrol price cut caused shortages; supply is recovering.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/What-triggered-the-fuel-shortage-at-CPC-stations/108-357285"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "University non-academic staff strike tomorrow",
-   "summary": "About 14,000 workers at 17 universities plan a one-day islandwide walkout on Dec 16.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/15/university-non-academic-staff-to-launch-islandwide-strike-tomorrow/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Ex-Siriliya Saviya secretary to give statement",
-   "summary": "She agreed in court to make a statement to CIABOC; her lawyer will seek bail.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Former-Siriliya-Saviya-secretary-agrees-to-make-statement-before-court-over-CIABOC-probe/108-357295"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Malaysian woman held with 17kg of Kush at BIA",
-   "summary": "Customs seized the cannabis, valued at about Rs.175 million, at the airport.",
-   "sources": [
-    "Newswire",
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/15/malaysian-passenger-arrested-with-rs-174-9m-worth-of-kush"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Two men killed by illegal electric trap",
-   "summary": "Two men were electrocuted by an illegal wire trap set in a paddy field.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Two-men-electrocuted-by-illegal-electric-trap-in-paddy-field/108-357292"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Heavy rain over 50mm expected in several areas",
-   "summary": "Uva, Eastern and parts of Central and North face heavy showers; sea advisory until Dec 19.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/15/heavy-showers-above-50-mm-expected-in-several-areas-marine-advisory-remains-in-effect/"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Engineers to inspect Rajanganaya reservoir leak",
-   "summary": "Engineers are checking a water leak at the Rajanganaya reservoir today.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/15/engineers-to-inspect-water-leak-at-rajanganaya-reservoir-today"
-  },
-  {
-   "section": "Sports",
-   "headline": "Pathum Nissanka signs US$1.2m PSL deal",
-   "summary": "Nissanka joins Karachi Kings and remains in the IPL auction.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/15/pathum-nissanka-signs-usd-1-2-million-plus-psl-deal-remains-in-ipl-auction/"
-  },
-  {
-   "section": "International",
-   "headline": "SL troops honoured for Haiti anti-gang mission",
-   "summary": "Sri Lankan peacekeepers were recognised for their role in Operation Lion's Claw.",
-   "sources": [
-    "Newswire",
-    "Newsfirst"
-   ],
-   "url": "https://www.newswire.lk/2026/12/15/sri-lankan-troops-honoured-for-successful-anti-gang-operation-in-haiti/"
-  },
-  {
-   "section": "International",
-   "headline": "US signs trade deals with Vietnam and India",
-   "summary": "The agreements were signed on the sidelines of the G20.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/international/US-signs-trade-deals-with-Vietnam-and-India-at-G20/107-357293"
-  }
+  {"section": "Top stories", "headline": "Namal gets bail in Airbus case, stays in remand", "summary": "Trial-at-Bar granted bail, but his Krrish case remand to Dec 29 keeps him in custody.", "sources": ["Newswire", "Newsfirst", "Daily Mirror"], "url": "https://www.newswire.lk/2026/12/15/namal-gets-relief-in-airbus-case-but-remains-in-remand/"},
+  {"section": "Top stories", "headline": "Nalaka Godahewa remanded until December 29", "summary": "Ex-minister is accused of taking a Rs.7m bribe linked to the Krrish deal.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/15/nalaka-godahewa-remanded-until-december-29-in-krrish-case/"},
+  {"section": "Top stories", "headline": "Army recalls Colonel over viral abuse audio", "summary": "Colonel ordered home from overseas training; Military Police probe alleged abuse of a soldier.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Army-recalls-Colonel-over-viral-audio-recordings-of-alleged-abuse/108-357328"},
+  {"section": "Top stories", "headline": "GMOA puts off union action until Dec 18", "summary": "Doctors' union will meet the President before deciding on next steps.", "sources": ["Newswire", "Daily Mirror"], "url": "https://www.newswire.lk/2026/12/15/gmoa-postpones-trade-union-action-until-december-18-ahead-of-meeting-with-president/"},
+  {"section": "Top stories", "headline": "Amber thunderstorm warning for 14 districts", "summary": "Severe lightning risk this evening and night; warning valid until 11:59 PM today.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/15/amber-thunderstorm-warning-issued-for-14-districts/"},
+  {"section": "Politics & Government", "headline": "Budget vote won't shield MP Kowsalya: Govt", "summary": "Cabinet Spokesman says legal action over alleged constitutional breach will continue.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Budget-vote-will-not-shield-MP-Kowsalya-Narenthiran-from-legal-action-Cabinet-Spokesman/108-357349"},
+  {"section": "Politics & Government", "headline": "SL to get €8m EU grant for social cohesion", "summary": "Cabinet-approved project targets reconciliation, dispute resolution and access to justice.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/15/sri-lanka-to-secure-e8-million-eu-grant-for-social-cohesion-project/"},
+  {"section": "Politics & Government", "headline": "Over 1,200 centenarians get state pensions", "summary": "Government says more than 1,200 people aged above 100 receive pensions.", "sources": ["Newswire", "Daily Mirror"], "url": "https://www.newswire.lk/2026/12/15/over-1200-sri-lankans-aged-above-100-receive-government-pensions/"},
+  {"section": "Economy & Business", "headline": "US$98m ADB loan for digital economy", "summary": "Cabinet cleared the loan; part funds TRCSL spectrum and service-quality systems.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-to-secure-US-98-million-ADB-loan-for-digital-economy-programme/108-357346"},
+  {"section": "Economy & Business", "headline": "SriLankan Airlines unveils 5-year revival plan", "summary": "Plan adds Beijing and Nairobi routes, newer leased jets and lease and debt restructuring.", "sources": ["Newswire", "Daily Mirror"], "url": "https://www.newswire.lk/2026/12/15/new-destinations-newer-aircraft-srilankan-airlines-reveal-5-year-revival-plan/"},
+  {"section": "Economy & Business", "headline": "Private buses plan cashless, conductor-less service", "summary": "Owners want tax relief and a 50% subsidy on electric buses to make it work.", "sources": ["Newswire", "Daily Mirror"], "url": "https://www.newswire.lk/2026/12/15/lpboa-to-launch-conductor-less-metro-style-bus-service-within-a-month/"},
+  {"section": "Economy & Business", "headline": "Early Dec tourist arrivals up 34%", "summary": "Rise on a cyclone-hit base last year puts 2026 arrivals ahead of 2025.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/business/Early-December-tourist-arrivals-jump-34-on-Ditwah-hit-base-putting-2026-ahead-of-last-year/215-357318"},
+  {"section": "Local / Crime & Courts", "headline": "Arjun Aloysius, 4 others remanded to Dec 29", "summary": "Bail refused in a Rs.21m bribery case involving Excise officials.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Arjun-Aloysius-his-father-two-others-further-remanded-till-December-29/108-357325"},
+  {"section": "Local / Crime & Courts", "headline": "CIABOC to drop case if doctor's daughter apologises", "summary": "Charges over abusing officials will be withdrawn if she apologises in open court.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/CIABOC-offers-to-drop-charges-against-neurosurgeons-daughter-if-she-apologises-in-open-court/108-357336"},
+  {"section": "Local / Crime & Courts", "headline": "Treasure hunters damage ancient Buddha statue", "summary": "Suspected treasure hunters damaged an ancient Buddha statue in Horana.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/15/suspected-treasure-hunters-damage-ancient-buddha-statue-in-horana/"},
+  {"section": "Local / Crime & Courts", "headline": "Six tour guides in court over Nil Diya Pokuna", "summary": "Guides face charges over unauthorised visits to the protected cave pool.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Six-tour-guides-in-court-over-unauthorised-visits-to-Nil-Diya-Pokuna/108-357347"},
+  {"section": "Weather & Disasters", "headline": "Landslide blocks road near Bandarawela", "summary": "Earth slip near Wade Kade on Badulla road; RDA clearing debris.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Landslide-blocks-road-near-Bandarawela/108-357324"},
+  {"section": "Weather & Disasters", "headline": "Bo tree branch damages five houses in Sedawatta", "summary": "A large Bo tree branch fell on homes in Sedawatta.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Bo-tree-branch-falls-in-Sedawatta-damages-five-houses/108-357323"},
+  {"section": "Weather & Disasters", "headline": "Three youths save O/L student from drowning", "summary": "Three young people rescued a student from drowning in Galle.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/15/three-young-heroes-save-o-l-student-from-drowning-in-galle/"},
+  {"section": "Sports", "headline": "Parliament sports meet: winners announced", "summary": "Full list of winners from the parliamentary sports event released.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/15/parliaments-sporting-showdown-full-list-of-winners/"},
+  {"section": "International", "headline": "China quake survivors face extreme cold", "summary": "Thousands displaced by an earthquake in northwest China endure freezing weather.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Thousands-displaced-by-earthquake-in-northwest-China-face-extreme-cold/108-357350"},
+  {"section": "International", "headline": "US town's entire police force resigns", "summary": "Officers quit en masse after shocking bodycam footage surfaced.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/15/entire-us-town-police-force-resigns-after-shocking-bodycam-footage/"}
  ]
 }

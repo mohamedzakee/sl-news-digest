@@ -1,18 +1,181 @@
-{"generatedAt": 1797265971367,
- "generatedAtText": "Mon 14 Dec 2026, 10:02 PM",
+{
+ "generatedAt": 1797316373761,
+ "generatedAtText": "Tue 15 Dec 2026, 12:05 PM",
  "status": "Couldn't read: Daily News",
  "items": [
-  {"section": "Top stories", "headline": "Budget 2027 passes with 99-vote majority", "summary": "The Appropriation Bill cleared its third reading, and the Speaker signed it into law the same evening.", "sources": ["Newsfirst", "Daily Mirror", "Newswire"], "url": "https://english.newsfirst.lk/2026/12/14/appropriation-bill-2027-passed-with-a-majority-of-99-votes"},
-  {"section": "Top stories", "headline": "Arjun Aloysius, father, director remanded", "summary": "They were remanded over an alleged Rs. 21 million bribe to excise officials after a CIABOC arrest.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Arjun-Aloysius-father-another-Mendis-director-remanded-over-Rs-21-million-bribe/108-357272"},
-  {"section": "Top stories", "headline": "Opposition complains about Speaker to IPU, CPU", "summary": "35 opposition MPs say the Speaker blocked debate on a motion against himself.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Opposition-lodges-complaint-against-Speaker-to-IPU-CPU/108-357275"},
-  {"section": "Top stories", "headline": "President: report will decide on more IMF help", "summary": "A committee report due in two weeks will guide whether Sri Lanka seeks outside support against global shocks.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/14/another-imf-deal-president-reveals-what-happens-next/"},
-  {"section": "Top stories", "headline": "Sri Lankan worker injured in Serbia explosion", "summary": "The Foreign Employment ministry says diplomats are giving consular help to the injured worker.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/14/sri-lankan-migrant-worker-injured-in-serbia-explosion/"},
-  {"section": "Politics & Government", "headline": "ITAK votes against an NPP Budget for first time", "summary": "Shanakiyan listed 10 reasons, including stalled reforms, PC polls delay and the PTA.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/14/itak-opposes-npp-budget-for-first-time-shanakiyan-outlines-10-key-reasons/"},
-  {"section": "Politics & Government", "headline": "CID probe urged over new Jaffna MP's remarks", "summary": "A civil group wants her swearing-in remarks investigated; she voted for the Budget.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Dr-Chamal-urges-CID-to-probe-MP-Kaushalyas-Eelam-State-remarks/108-357268"},
-  {"section": "Politics & Government", "headline": "Sri Lanka, India hold maritime boundary talks", "summary": "Navy and coast guard officials met off Kankesanthurai for the 36th IMBL meeting.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/14/sri-lanka-india-hold-36th-maritime-boundary-meeting-off-kankesanthurai/"},
-  {"section": "Economy & Business", "headline": "Tourism levy collections up nearly 50%", "summary": "Jan–Nov takings hit Rs. 3.87 billion; the government plans to scrap the 1% levy.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/14/tourism-levy-collections-surge-by-nearly-50-in-first-11-months-of-2026/"},
-  {"section": "Local / Crime & Courts", "headline": "Notices issued on Namal Rajapaksa bail petition", "summary": "The High Court fixed his bail revision petition in the Krrish case for January 20.", "sources": ["Newsfirst", "Daily Mirror"], "url": "https://english.newsfirst.lk/2026/12/14/high-court-issues-notices-on-namal-rajapaksa-s-bail-petition-case-fixed-for-january-20"},
-  {"section": "Local / Crime & Courts", "headline": "Pillayan further remanded", "summary": "The former Eastern CM remains in remand over 2008 killings in Batticaloa.", "sources": ["Newsfirst", "Newswire"], "url": "https://english.newsfirst.lk/2026/12/14/pillayan-further-remanded-over-multiple-murder-cases"},
-  {"section": "Local / Crime & Courts", "headline": "Police set festive loudspeaker rules", "summary": "Permits are needed, with time limits; violators risk legal action and equipment seizure.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/14/police-issue-guidelines-on-loudspeaker-use-during-festive-season/"},
-  {"section": "Sports", "headline": "Sikandar Raza declines IPL 2027 auction", "summary": "Zimbabwe's captain turned down a late BCCI request, staying with Lahore Qalandars in the PSL.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/14/sikandar-raza-turns-down-bcci-request-to-enter-ipl-2027-auction/"}
- ]}
+  {
+   "section": "Top stories",
+   "headline": "Nalaka Godahewa arrested by Bribery Commission",
+   "summary": "Ex-state minister was arrested after arriving at CIABOC to give a statement.",
+   "sources": [
+    "Newsfirst",
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/15/former-state-minister-dr-nalaka-godahewa-arrested-by-ciaboc"
+  },
+  {
+   "section": "Top stories",
+   "headline": "President sets 14-day deadline on new IMF deal",
+   "summary": "Govt has two weeks to decide on a new IMF programme as the current one ends in March 2027.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/15/18th-imf-bailout-or-economic-independence-sri-lanka-president-sets-14-day-countdown"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Rs.70 diesel subsidy to end in January",
+   "summary": "Govt will scrap the diesel subsidy under an IMF condition; the 2027 Budget has no fuel subsidy.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Govt-to-scrap-Rs-70-diesel-subsidy-from-January-under-IMF-condition/108-357291"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Namal Rajapaksa remanded until December 29",
+   "summary": "Court extended his remand in the alleged Rs.100m Krrish land bribery case.",
+   "sources": [
+    "Newswire",
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/15/no-bail-for-namal-rajapaksa-new-update/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "CID probes 400kg of missing explosives in Hungama",
+   "summary": "Explosives vanished from a guarded private warehouse; one suspect has been arrested.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/15/cid-investigates-disappearance-of-over-400kg-of-explosives-in-hungama"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "2027 Budget passed and now law",
+   "summary": "Budget passed its third reading by 99 votes and the Speaker certified it.",
+   "sources": [
+    "Newswire",
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/15/2027-appropriation-bill-enacted-following-parliamentary-approval"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "ITAK protests anti-terror law outside Pres. Office",
+   "summary": "Tamil party wants the PTA repealed without the proposed replacement law.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/15/itak-protests-against-pta-and-proposed-anti-terrorism-law-outside-presidents-office/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "FM Vijitha Herath to visit Russia",
+   "summary": "Three-day official visit begins Dec 16, including talks with Sergey Lavrov.",
+   "sources": [
+    "Newswire",
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/15/vijitha-heads-to-russia-to-meet-lavrov-during-visit"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Fuel shortage at CPC sheds blamed on supply gap",
+   "summary": "Holiday leave and a demand surge after a petrol price cut caused shortages; supply is recovering.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/What-triggered-the-fuel-shortage-at-CPC-stations/108-357285"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "University non-academic staff strike tomorrow",
+   "summary": "About 14,000 workers at 17 universities plan a one-day islandwide walkout on Dec 16.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/15/university-non-academic-staff-to-launch-islandwide-strike-tomorrow/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Ex-Siriliya Saviya secretary to give statement",
+   "summary": "She agreed in court to make a statement to CIABOC; her lawyer will seek bail.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Former-Siriliya-Saviya-secretary-agrees-to-make-statement-before-court-over-CIABOC-probe/108-357295"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Malaysian woman held with 17kg of Kush at BIA",
+   "summary": "Customs seized the cannabis, valued at about Rs.175 million, at the airport.",
+   "sources": [
+    "Newswire",
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/15/malaysian-passenger-arrested-with-rs-174-9m-worth-of-kush"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Two men killed by illegal electric trap",
+   "summary": "Two men were electrocuted by an illegal wire trap set in a paddy field.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Two-men-electrocuted-by-illegal-electric-trap-in-paddy-field/108-357292"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Heavy rain over 50mm expected in several areas",
+   "summary": "Uva, Eastern and parts of Central and North face heavy showers; sea advisory until Dec 19.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/15/heavy-showers-above-50-mm-expected-in-several-areas-marine-advisory-remains-in-effect/"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Engineers to inspect Rajanganaya reservoir leak",
+   "summary": "Engineers are checking a water leak at the Rajanganaya reservoir today.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/15/engineers-to-inspect-water-leak-at-rajanganaya-reservoir-today"
+  },
+  {
+   "section": "Sports",
+   "headline": "Pathum Nissanka signs US$1.2m PSL deal",
+   "summary": "Nissanka joins Karachi Kings and remains in the IPL auction.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/15/pathum-nissanka-signs-usd-1-2-million-plus-psl-deal-remains-in-ipl-auction/"
+  },
+  {
+   "section": "International",
+   "headline": "SL troops honoured for Haiti anti-gang mission",
+   "summary": "Sri Lankan peacekeepers were recognised for their role in Operation Lion's Claw.",
+   "sources": [
+    "Newswire",
+    "Newsfirst"
+   ],
+   "url": "https://www.newswire.lk/2026/12/15/sri-lankan-troops-honoured-for-successful-anti-gang-operation-in-haiti/"
+  },
+  {
+   "section": "International",
+   "headline": "US signs trade deals with Vietnam and India",
+   "summary": "The agreements were signed on the sidelines of the G20.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/international/US-signs-trade-deals-with-Vietnam-and-India-at-G20/107-357293"
+  }
+ ]
+}

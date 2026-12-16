@@ -1,234 +1,223 @@
 {
- "generatedAt": 1797402774887,
- "generatedAtText": "Wed 16 Dec 2026, 12:02 PM",
- "status": "",
+ "generatedAt": 1797420758008,
+ "generatedAtText": "Wed 16 Dec 2026, 5:02 PM",
+ "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "US court: Sri Lanka owes US$370m to bondholder",
-   "summary": "Hamilton Reserve Bank won a New York summary judgment over the 2022 sovereign bond default.",
+   "headline": "Q3 growth slows to 2.6%",
+   "summary": "Economy grew 2.6% in Jul–Sep, down from 5.3% a year ago, as agriculture shrank.",
    "sources": [
-    "Newswire",
-    "Newsfirst"
+    "Daily Mirror"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/16/2022-sovereign-bond-default-hamilton-reserve-bank-secures-us-370m-summary-judgment-against-sri-lanka"
+   "url": "https://www.dailymirror.lk/business/3Q-economic-growth-slows-to-2-6/215-357409"
   },
   {
    "section": "Top stories",
-   "headline": "Bribery Commission explains Godahewa arrest",
-   "summary": "Ex-SLTDA chief allegedly took a Rs. 7m bribe over UDA land in Fort; remanded to Dec 29.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/16/bribery-commission-reveals-why-nalaka-godahewa-was-arrested/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "FM Vijitha Herath in Moscow for talks",
-   "summary": "Foreign Minister begins a three-day Russia visit as the two sides discuss military cooperation.",
+   "headline": "Pathirana becomes IPL's costliest player",
+   "summary": "Mumbai Indians bought Matheesha Pathirana for a record INR 28 crore at the IPL 2027 auction.",
    "sources": [
     "Newswire",
     "Newsfirst",
-    "Daily News"
+    "Daily Mirror"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/16/vijitha-herath-arrives-in-moscow-for-three-day-visit"
+   "url": "https://www.newswire.lk/2026/12/16/history-made-matheesha-pathirana-becomes-most-expensive-player-in-ipl-history/"
   },
   {
    "section": "Top stories",
-   "headline": "Sri Lanka one win from historic ODI series in India",
-   "summary": "Leading 1-0, Sri Lanka face India in the second ODI in Bengaluru today.",
+   "headline": "Namal told to seek bail from High Court",
+   "summary": "Magistrate said Namal Rajapaksa must apply to the High Court for bail in the Krrish bribery case.",
    "sources": [
-    "Newswire",
-    "Daily Mirror",
-    "Daily News"
+    "Newsfirst",
+    "Newswire"
    ],
-   "url": "https://dailynews.lk/2026/12/16/sports/1057462/sri-lanka-one-win-away-from-historic-series-win-india-will-fight-to-stay-alive/"
+   "url": "https://english.newsfirst.lk/2026/12/16/namal-rajapaksa-directed-to-seek-bail-from-high-court-in-krrish-case"
   },
   {
    "section": "Top stories",
-   "headline": "Flood warnings lifted for eight river basins",
-   "summary": "Irrigation Dept withdrew warnings as waters recede; dead elephant found in Somawathiya.",
+   "headline": "Dengue cases top 120,000, 87 deaths",
+   "summary": "Dengue cases in 2026 have more than doubled on last year, with 87 deaths recorded so far.",
    "sources": [
     "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Irrigation-department-withdraws-flood-warnings-for-eight-river-basins/108-357384"
+   "url": "https://www.dailymirror.lk/breaking-news/Dengue-cases-surpass-120-000-in-2026-deaths-rise-to-87/108-357438"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Amber alert for lightning, strong winds",
+   "summary": "Met Dept warns of severe lightning and 60–70 kmph gusts this evening and tonight in many districts.",
+   "sources": [
+    "Daily Mirror",
+    "Newsfirst",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Severe-lightning-70-kmph-winds-expected-in-several-areas/108-357414"
   },
   {
    "section": "Politics & Government",
-   "headline": "Sumanthiran: pledge was to repeal PTA",
-   "summary": "ITAK says the proposed counter-terror law is harsher; its MPs protested at the Secretariat.",
-   "sources": [
-    "Daily News"
-   ],
-   "url": "https://dailynews.lk/2026/12/16/breaking-news/1057439/government-promised-to-repeal-pta-not-replace-it-sumanthiran/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Ethics committee postpones MP Kowsalya probe",
-   "summary": "Parliament's Ethics and Privileges Committee delayed its inquiry into the Jaffna MP's speech.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Committee-on-Ethics-Privileges-postpones-MP-Kowsalyas-probe/108-357374"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Joint Opposition warns of crisis by April 2027",
-   "summary": "G.L. Peiris cited reserves, debt and living costs; the government has not responded.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/latest-news/Sri-Lanka-faces-another-economic-crisis-by-April-2027-Joint-Opposition/342-357370"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Unions may still raise concerns: Minister",
-   "summary": "Cabinet spokesman says public sector basic pay rises from January, costing Rs. 110bn a year.",
-   "sources": [
-    "Daily News"
-   ],
-   "url": "https://dailynews.lk/2026/12/16/breaking-news/1057431/unions-can-raise-concerns-despite-salary-hike-minister/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "FDI profit repatriation may hit US$1bn in 2026",
-   "summary": "Foreign firms sent home US$812m in ten months to October, up about 12% year on year.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Billion-dollar-profit-payout-from-FDI-ventures/108-357383"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Rupee weakens further against the dollar",
-   "summary": "The Sri Lankan rupee slipped again against the US dollar in today's rates.",
+   "headline": "Harsha de Silva hits back at President",
+   "summary": "SJB MP called the President's remarks on his economic expertise unbecoming and defended budget critique.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/16/dollar-rate-today-sri-lankan-rupee-depreciates-further-against-usd-6/"
+   "url": "https://www.newswire.lk/2026/12/16/harsha-hits-back-at-president-akd-over-economist-remarks/"
   },
   {
-   "section": "Economy & Business",
-   "headline": "Chilli powder prices soar amid shortage",
-   "summary": "Chilli powder prices have climbed sharply due to a supply shortage.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Chilli-powder-prices-soar-amid-shortage/108-357385"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Rs. 4.87bn project to replace Kelaniya rail bridge",
-   "summary": "Work starts on replacing the 120-year-old bridge; Induruwa and Pinwatta bridges also begin.",
+   "section": "Politics & Government",
+   "headline": "Justice Minister briefs EU on PTA successor",
+   "summary": "Harshana Nanayakkara briefed the EU envoy on the planned PTA replacement, GSP+ and judicial reform.",
    "sources": [
     "Newswire",
     "Newsfirst"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/16/construction-begins-on-rs-4-87-billion-new-kelaniya-railway-bridge"
+   "url": "https://www.newswire.lk/2026/12/16/justice-minister-briefs-eu-ambassador-on-proposed-pta-replacement/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Sri Lanka, China hold maritime talks",
+   "summary": "First bilateral maritime dialogue covered security, the ocean economy and marine protection.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/16/sri-lanka-and-china-hold-talks-on-maritime-cooperation"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Archuna election case to continue",
+   "summary": "Petition over Archuna Ramanathan's election moved to 14 January despite his resignation.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/16/legal-challenge-against-archunas-election-to-continue-despite-resignation/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "AASL refuses to fund SriLankan Airlines",
+   "summary": "AASL rejected investing in SriLankan, which owes it levies and needs about US$62m by March.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/business/AASL-says-no-to-funding-SriLankan-as-unpaid-levy-keeps-airline-afloat/215-357407"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "MAS denies moving production to India",
+   "summary": "MAS says Sri Lanka holds 65% of its capacity and it plans US$30m more local investment in 2027.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/MAS-rejects-claims-of-shifting-manufacturing-operations-to-India/108-357439"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "LOLC units sell Seylan Bank stake",
+   "summary": "LOLC subsidiaries sold their Seylan Bank shareholding for Rs. 6.35 billion.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/business/LOLC-subsidiaries-sell-stake-in-Seylan-Bank-for-Rs-6-35bn/215-357402"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Tea output up 2.5% in November",
+   "summary": "National tea production rose 2.5% year-on-year in November.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/business/Tea-output-rises-2-5-in-November/215-357404"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Mirigama: 'road accident' was a murder",
-   "summary": "Police say a neighbour rammed a businessman's motorcycle and beat him to death; suspect held.",
+   "headline": "CAA to prosecute 1,400 shops",
+   "summary": "After checking about 1,800 shops, the CAA is taking 1,400 to court and has begun supermarket raids.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/16/1-400-shops-face-legal-action-caa-launches-islandwide-raids"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Customs warns of fake job scam",
+   "summary": "Sri Lanka Customs says social media posts selling jobs for Rs. 15,000 are fraudulent.",
    "sources": [
     "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Businessman-beaten-to-death-with-iron-rod-following-three-wheeler-collision/108-357386"
+   "url": "https://www.dailymirror.lk/breaking-news/Customs-warns-public-against-fraudulent-recruitment-scheme/108-357429"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Drug racket at Kelaniya private hospital",
-   "summary": "Raid seized over 11,000 pills allegedly sold to schoolchildren; a nurse was arrested.",
+   "headline": "Two Colombo–Rambukkana trains resume",
+   "summary": "Two suspended train services between Colombo and Rambukkana restart from tomorrow.",
    "sources": [
-    "Newswire"
+    "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/16/private-hospital-drug-racket-schoolchildren-targeted-on-site-drug-consumption-facilitated/"
+   "url": "https://www.dailymirror.lk/breaking-news/Two-ColomboRambukkana-trains-to-resume-operations-from-tomorrow/108-357437"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "9,000 police for festive traffic duty",
-   "summary": "Deployment comes as road deaths in 2026 pass 2,600.",
+   "headline": "Tax return grace period ends",
+   "summary": "Inland Revenue urged taxpayers to file returns now that the grace period has ended.",
    "sources": [
-    "Newswire"
+    "Newsfirst"
    ],
-   "url": "https://www.newswire.lk/2026/12/16/festive-season-9000-police-personnel-deployed-to-enforce-traffic-laws/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Man arrested for faking his own death",
-   "summary": "Police say he faked his death to get pending court cases closed.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/16/man-arrested-for-faking-own-death-to-have-court-cases-closed/"
+   "url": "https://english.newsfirst.lk/2026/12/16/tax-return-grace-period-ends-inland-revenue-urges-tax-payers-to-submit-returns"
   },
   {
    "section": "Weather & Disasters",
-   "headline": "Heavy rain above 50 mm expected today",
-   "summary": "Met Department forecasts fairly heavy showers in several districts.",
+   "headline": "Thundershowers, 50 kmph winds at sea",
+   "summary": "Thundershowers and gusty winds up to 50 kmph are forecast over sea areas around the island.",
    "sources": [
-    "Newswire",
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/16/rainfall-above-50mm-expected-in-several-districts"
-  },
-  {
-   "section": "Sports",
-   "headline": "Ten Sri Lankans in IPL 2027 auction",
-   "summary": "Pavan Rathnayake among 17 late additions to the Goa auction list.",
-   "sources": [
-    "Newsfirst",
     "Newswire"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/16/ten-sri-lankan-cricketers-at-ipl-2027-auction-in-goa"
+   "url": "https://www.newswire.lk/2026/12/16/thundershowers-and-50-kmph-winds-forecast-for-sea-areas/"
   },
   {
    "section": "Sports",
-   "headline": "Hasaranga to Gladiators; Pathirana picks IPL",
-   "summary": "Hasaranga joins a PSL side while Pathirana opts for the IPL instead.",
+   "headline": "SL face India in 2nd ODI in Bengaluru",
+   "summary": "Sri Lanka play India today needing one more win for a first ODI series victory in India.",
+   "sources": [
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/16/sri-lanka-vs-india-2nd-odi-to-be-kicked-off-in-bangaluru-today"
+  },
+  {
+   "section": "Sports",
+   "headline": "Kusal, Pavan enter ODI top 10",
+   "summary": "Kusal Mendis and Pavan Rathnayake broke into the ICC ODI batting rankings' top 10.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/16/kusal-mendis-and-pavan-rathnayake-break-into-icc-odi-batting-top-10/"
+  },
+  {
+   "section": "Sports",
+   "headline": "Australia women trounce Sri Lanka",
+   "summary": "Sri Lanka's women's team suffered a heavy defeat to Australia.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/headline/Hasaranga-joins-Gladiators-as-Pathirana-chooses-IPL-over-PSL/419-357367"
-  },
-  {
-   "section": "Sports",
-   "headline": "Liam Livingstone retires before IPL auction",
-   "summary": "England all-rounder's retirement is another setback for the IPL auction.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/16/another-blow-for-ipl-liam-livingstone-retires-ahead-of-auction/"
+   "url": "https://www.dailymirror.lk/sports/Aussie-women-trounce-Sri-Lanka/244-357421"
   },
   {
    "section": "International",
-   "headline": "Zelenskiy offers to step down if war ends",
-   "summary": "Ukraine's president says he would quit if Russia ends the war.",
+   "headline": "Trump doubts Zelenskyy wants a deal",
+   "summary": "Trump said his instinct is Zelenskyy does not want a deal to end the war but Putin does.",
    "sources": [
-    "Newsfirst"
+    "Daily Mirror"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/16/zelenskiy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war"
+   "url": "https://www.dailymirror.lk/international/Trump-says-his-gut-tells-him-Zelenskyy-doesnt-want-deal-to-end-war-but-Putin-does/107-357425"
   },
   {
    "section": "International",
-   "headline": "US signs trade deals with India, Vietnam at G20",
-   "summary": "Trump announced interim trade deals at the Miami G20 summit.",
+   "headline": "G20 leaders split from Trump",
+   "summary": "G20 leaders took differing positions from Trump ahead of his dinner with Xi Jinping.",
    "sources": [
-    "Daily News",
-    "Newswire"
+    "Daily Mirror"
    ],
-   "url": "https://dailynews.lk/2026/12/16/world/1057370/us-signs-trade-deals-with-vietnam-and-india-at-g20/"
-  },
-  {
-   "section": "International",
-   "headline": "Netanyahu rallies supporters against new govt",
-   "summary": "Supporters protested against Israel's new Eisenkot-led government.",
-   "sources": [
-    "Daily News"
-   ],
-   "url": "https://dailynews.lk/2026/12/16/world/1057371/netanyahu-mobilises-supporters-against-israels-new-eisenkot-govt/"
+   "url": "https://www.dailymirror.lk/international/G20-leaders-diverge-from-Trump-before-he-dines-with-Xi/107-357389"
   }
  ]
 }

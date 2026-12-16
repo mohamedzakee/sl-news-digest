@@ -1,223 +1,162 @@
 {
- "generatedAt": 1797420758008,
- "generatedAtText": "Wed 16 Dec 2026, 5:02 PM",
+ "generatedAt": 1797438802475,
+ "generatedAtText": "Wed 16 Dec 2026, 10:05 PM",
  "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "Q3 growth slows to 2.6%",
-   "summary": "Economy grew 2.6% in Jul–Sep, down from 5.3% a year ago, as agriculture shrank.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/business/3Q-economic-growth-slows-to-2-6/215-357409"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Pathirana becomes IPL's costliest player",
-   "summary": "Mumbai Indians bought Matheesha Pathirana for a record INR 28 crore at the IPL 2027 auction.",
-   "sources": [
-    "Newswire",
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/16/history-made-matheesha-pathirana-becomes-most-expensive-player-in-ipl-history/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Namal told to seek bail from High Court",
-   "summary": "Magistrate said Namal Rajapaksa must apply to the High Court for bail in the Krrish bribery case.",
+   "headline": "Govt seeks legal advice on US$370mn Hamilton ruling",
+   "summary": "Deputy Finance Minister says advice is being sought before responding to the New York court verdict.",
    "sources": [
     "Newsfirst",
-    "Newswire"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/16/namal-rajapaksa-directed-to-seek-bail-from-high-court-in-krrish-case"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Dengue cases top 120,000, 87 deaths",
-   "summary": "Dengue cases in 2026 have more than doubled on last year, with 87 deaths recorded so far.",
-   "sources": [
     "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Dengue-cases-surpass-120-000-in-2026-deaths-rise-to-87/108-357438"
+   "url": "https://english.newsfirst.lk/2026/12/16/sri-lanka-awaits-legal-counsel-over-hamilton-reserve-bank-verdict"
   },
   {
    "section": "Top stories",
-   "headline": "Amber alert for lightning, strong winds",
-   "summary": "Met Dept warns of severe lightning and 60–70 kmph gusts this evening and tonight in many districts.",
+   "headline": "Two minor tremors near Hali-Ela, Badulla",
+   "summary": "Tremors of 2.7 and 2.3 struck around 7:35 PM; no casualties or damage reported.",
    "sources": [
     "Daily Mirror",
     "Newsfirst",
     "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Severe-lightning-70-kmph-winds-expected-in-several-areas/108-357414"
+   "url": "https://www.dailymirror.lk/breaking-news/Two-minor-tremors-recorded-in-Hali-Ela/108-357449"
   },
   {
-   "section": "Politics & Government",
-   "headline": "Harsha de Silva hits back at President",
-   "summary": "SJB MP called the President's remarks on his economic expertise unbecoming and defended budget critique.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/16/harsha-hits-back-at-president-akd-over-economist-remarks/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Justice Minister briefs EU on PTA successor",
-   "summary": "Harshana Nanayakkara briefed the EU envoy on the planned PTA replacement, GSP+ and judicial reform.",
-   "sources": [
-    "Newswire",
-    "Newsfirst"
-   ],
-   "url": "https://www.newswire.lk/2026/12/16/justice-minister-briefs-eu-ambassador-on-proposed-pta-replacement/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Sri Lanka, China hold maritime talks",
-   "summary": "First bilateral maritime dialogue covered security, the ocean economy and marine protection.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/16/sri-lanka-and-china-hold-talks-on-maritime-cooperation"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Archuna election case to continue",
-   "summary": "Petition over Archuna Ramanathan's election moved to 14 January despite his resignation.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/16/legal-challenge-against-archunas-election-to-continue-despite-resignation/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "AASL refuses to fund SriLankan Airlines",
-   "summary": "AASL rejected investing in SriLankan, which owes it levies and needs about US$62m by March.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/business/AASL-says-no-to-funding-SriLankan-as-unpaid-levy-keeps-airline-afloat/215-357407"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "MAS denies moving production to India",
-   "summary": "MAS says Sri Lanka holds 65% of its capacity and it plans US$30m more local investment in 2027.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/MAS-rejects-claims-of-shifting-manufacturing-operations-to-India/108-357439"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "LOLC units sell Seylan Bank stake",
-   "summary": "LOLC subsidiaries sold their Seylan Bank shareholding for Rs. 6.35 billion.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/business/LOLC-subsidiaries-sell-stake-in-Seylan-Bank-for-Rs-6-35bn/215-357402"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Tea output up 2.5% in November",
-   "summary": "National tea production rose 2.5% year-on-year in November.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/business/Tea-output-rises-2-5-in-November/215-357404"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "CAA to prosecute 1,400 shops",
-   "summary": "After checking about 1,800 shops, the CAA is taking 1,400 to court and has begun supermarket raids.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/16/1-400-shops-face-legal-action-caa-launches-islandwide-raids"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Customs warns of fake job scam",
-   "summary": "Sri Lanka Customs says social media posts selling jobs for Rs. 15,000 are fraudulent.",
+   "section": "Top stories",
+   "headline": "Court says Namal Rajapaksa was not remanded",
+   "summary": "Magistrate says he never ordered remand in the Krrish case and directed the defence to the High Court.",
    "sources": [
     "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Customs-warns-public-against-fraudulent-recruitment-scheme/108-357429"
+   "url": "https://www.dailymirror.lk/breaking-news/Court-says-it-had-not-ordered-Namal-Rajapaksa-to-be-remanded-in-Krrish-case/108-357448"
   },
   {
-   "section": "Local / Crime & Courts",
-   "headline": "Two Colombo–Rambukkana trains resume",
-   "summary": "Two suspended train services between Colombo and Rambukkana restart from tomorrow.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Two-ColomboRambukkana-trains-to-resume-operations-from-tomorrow/108-357437"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Tax return grace period ends",
-   "summary": "Inland Revenue urged taxpayers to file returns now that the grace period has ended.",
+   "section": "Top stories",
+   "headline": "120 foreigners remanded over cybercrime",
+   "summary": "Suspects held until Dec 18; over 1,500 devices seized as AG's Dept probes organised networks.",
    "sources": [
     "Newsfirst"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/16/tax-return-grace-period-ends-inland-revenue-urges-tax-payers-to-submit-returns"
+   "url": "https://english.newsfirst.lk/2026/12/16/120-foreign-nationals-remanded-over-cybercrime-allegations"
   },
   {
-   "section": "Weather & Disasters",
-   "headline": "Thundershowers, 50 kmph winds at sea",
-   "summary": "Thundershowers and gusty winds up to 50 kmph are forecast over sea areas around the island.",
+   "section": "Top stories",
+   "headline": "Wind turbine collapses in Norochcholai",
+   "summary": "Three workers servicing the turbine were rescued and taken to Puttalam Base Hospital.",
    "sources": [
+    "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/16/thundershowers-and-50-kmph-winds-forecast-for-sea-areas/"
+   "url": "https://www.dailymirror.lk/breaking-news/Wind-turbine-collapses-during-repair-work-in-Norochcholai/108-357447"
   },
   {
-   "section": "Sports",
-   "headline": "SL face India in 2nd ODI in Bengaluru",
-   "summary": "Sri Lanka play India today needing one more win for a first ODI series victory in India.",
+   "section": "Politics & Government",
+   "headline": "Lavrov to host FM Vijitha Herath in Moscow",
+   "summary": "Talks on Thursday will cover trade, tourism and ties ahead of 70 years of diplomatic relations.",
    "sources": [
     "Newsfirst",
-    "Daily Mirror"
+    "Newswire"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/16/sri-lanka-vs-india-2nd-odi-to-be-kicked-off-in-bangaluru-today"
+   "url": "https://english.newsfirst.lk/2026/12/16/sergey-lavrov-to-host-vijitha-herath-in-moscow-tomorrow-17"
   },
   {
-   "section": "Sports",
-   "headline": "Kusal, Pavan enter ODI top 10",
-   "summary": "Kusal Mendis and Pavan Rathnayake broke into the ICC ODI batting rankings' top 10.",
+   "section": "Politics & Government",
+   "headline": "Sujeewa says SL lost value with Adani's exit",
+   "summary": "Opposition MP told a New Delhi forum the Adani wind tariff had been competitive.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/16/kusal-mendis-and-pavan-rathnayake-break-into-icc-odi-batting-top-10/"
+   "url": "https://www.newswire.lk/2026/12/16/sri-lanka-lost-a-valuable-investment-with-adanis-exit-sujeewa-tells-indian-forum/"
   },
   {
-   "section": "Sports",
-   "headline": "Australia women trounce Sri Lanka",
-   "summary": "Sri Lanka's women's team suffered a heavy defeat to Australia.",
+   "section": "Politics & Government",
+   "headline": "Ratmalana Airport set for upgrade",
+   "summary": "Plans include a new control tower and expanded runway to reach international standards.",
+   "sources": [
+    "Newsfirst",
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/16/sri-lanka-moves-to-upgrade-ratmalana-airport-with-new-control-tower-and-expanded-runway"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "President orders steps to cut poultry costs",
+   "summary": "He approved a fertiliser subsidy for maize farmers to curb reliance on imported feed.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/President-calls-for-urgent-action-to-reduce-poultry-production-costs/108-357445"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "President backs coconut export zone",
+   "summary": "A dedicated export processing zone is proposed to boost coconut-based products.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/President-calls-for-dedicated-export-processing-zone-to-boost-coconut-industry/108-357443"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "ASPI dips to 20,976 as upswing ends",
+   "summary": "Turnover hit Rs. 2.09bn, with Access Engineering making up about 44%.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/sports/Aussie-women-trounce-Sri-Lanka/244-357421"
+   "url": "https://www.dailymirror.lk/breaking-news/Access-engineering-lifts-CSE-turnover-as-ASPI-holds-near-21-000/108-357446"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Five sentenced to death over 2014 murder",
+   "summary": "Tangalle High Court convicted five men from Weeraketiya after a lengthy trial.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/16/tangalle-high-court-sentences-five-men-to-death-over-2014-murder/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Court rejects Lakshapathi injunction bid",
+   "summary": "Court found the show's format infringed Sony's rights and ordered the channel to pay costs.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/16/court-dismisses-injunction-bid-over-lakshapathi-format-dispute"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "SriLankan London flight turns back briefly",
+   "summary": "UL503 returned to offload an unwell passenger, then resumed its journey to London.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/16/srilankan-flight-ul503-diverted-after-take-off-to-offload-passenger-later-resumes-to-london"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Elephant deaths fall to 334 this year",
+   "summary": "Wildlife Dept says deaths in Jan–Nov fell about 21% from 422 a year earlier.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/16/sri-lanka-records-334-elephant-deaths-down-from-422-last-year-wildlife-dept/"
   },
   {
    "section": "International",
-   "headline": "Trump doubts Zelenskyy wants a deal",
-   "summary": "Trump said his instinct is Zelenskyy does not want a deal to end the war but Putin does.",
+   "headline": "China's economy weak again in November",
+   "summary": "Key November indicators came in below expectations.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/international/Trump-says-his-gut-tells-him-Zelenskyy-doesnt-want-deal-to-end-war-but-Putin-does/107-357425"
-  },
-  {
-   "section": "International",
-   "headline": "G20 leaders split from Trump",
-   "summary": "G20 leaders took differing positions from Trump ahead of his dinner with Xi Jinping.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/international/G20-leaders-diverge-from-Trump-before-he-dines-with-Xi/107-357389"
+   "url": "https://www.dailymirror.lk/international/Chinas-economy-shows-continued-weakness-in-November-as-key-economic-indicators-disappoint/107-357450"
   }
  ]
 }

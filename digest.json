@@ -1,20 +1,234 @@
-{"generatedAt": 1797352374416,
- "generatedAtText": "Tue 15 Dec 2026, 10:02 PM",
- "status": "Couldn't read: Daily News",
+{
+ "generatedAt": 1797402774887,
+ "generatedAtText": "Wed 16 Dec 2026, 12:02 PM",
+ "status": "",
  "items": [
-  {"section": "Top stories", "headline": "Q3 growth slows to 2.6%", "summary": "Growth fell from 5.3% a year earlier as farming shrank 4.9% and services slowed to 1.8%.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/15/sri-lankas-economic-growth-slows-to-2-6-in-third-quarter/"},
-  {"section": "Top stories", "headline": "Aloysius, two others remanded in bribe case", "summary": "Three held till Dec 29 over an alleged Rs. 21m bribe to Excise officials paid through 15 cheques.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/15/arjun-aloysius-and-two-others-remanded-until-december-29-in-rs-21-million-bribery-case"},
-  {"section": "Top stories", "headline": "Godahewa remanded until December 29", "summary": "Ex-state minister held over an alleged Rs. 7m bribe after his arrest by the Bribery Commission.", "sources": ["Newsfirst", "Newswire"], "url": "https://english.newsfirst.lk/2026/12/15/former-state-minister-nalaka-godahewa-remanded-until-december-29-over-rs-7-million-bribery-allegation"},
-  {"section": "Top stories", "headline": "Aswesuma aid for disabled, kidney patients up", "summary": "Monthly allowance rises from Rs. 10,000 to Rs. 12,500 from April 1, 2027 after Cabinet approval.", "sources": ["Newswire", "Daily Mirror"], "url": "https://www.newswire.lk/2026/12/15/aswesuma-allowances-for-persons-with-disabilities-and-kidney-patients-to-increase-to-rs-12500/"},
-  {"section": "Top stories", "headline": "Indian MP opposes AKD Republic Day invite", "summary": "A Congress MP asked India's President to withdraw the invite, joining other Tamil Nadu critics.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/15/congress-mp-urges-india-to-withdraw-president-akds-republic-day-invitation/"},
-  {"section": "Politics & Government", "headline": "Govt websites to be standardised for AI service", "summary": "25 high-enquiry institutions were told to keep sites accurate for a new AI-based info centre.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Government-websites-to-be-standardised-for-AI-Powered-information-service/108-357366"},
-  {"section": "Economy & Business", "headline": "Sri Lanka to host Asian tea summit in January", "summary": "Tea conference and Asian Tea Alliance meeting set for Jan 25–28, funded by Solidaridad.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/15/ceylon-tea-in-global-spotlight-as-sri-lanka-hosts-asian-tea-summit-in-jan/"},
-  {"section": "Economy & Business", "headline": "Rs. 795m rehab for Beira Lake railway bridge", "summary": "Cabinet awarded the Coastal Line bridge contract; Pinwatte bridge work worth Rs. 247m also began.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/15/beira-lake-railway-bridge-to-undergo-rs-795-million-rehabilitation/"},
-  {"section": "Economy & Business", "headline": "Rs. 688m deal to upgrade expressway lighting", "summary": "DIMO won contracts to upgrade lighting on the Colombo–Katunayake Expressway.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Rs-688Mn-contracts-awarded-to-upgrade-ColomboKatunayake-Expressway-lighting/108-357364"},
-  {"section": "Local / Crime & Courts", "headline": "Customs explains seizure of 24-carat gold", "summary": "Customs said gold above 22 carats is barred since 2023 after a Korea returnee's chains were seized.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/15/why-did-customs-seize-24-carat-gold-chains-from-sl-worker-returning-from-korea/"},
-  {"section": "Local / Crime & Courts", "headline": "Woman's body found in Mahaweli at Pallekele", "summary": "Police are trying to identify the woman; the body was taken to Kandy Hospital.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/15/unidentified-woman%e2%80%99s-body-found-in-mahaweli-river-at-pallekele"},
-  {"section": "Local / Crime & Courts", "headline": "Operation to capture risky elephants", "summary": "A 'Hasti Sena' task force is working to capture three high-risk wild elephants in Meegalewa.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Hasti-Sena-operation-launched-to-capture-high-risk-elephants-in-Meegalewa/108-357361"},
-  {"section": "Sports", "headline": "SLC tells players to stay in IPL auction", "summary": "Kusal Mendis pulled out for the PSL; Nissanka and Hasaranga stay in Wednesday's auction.", "sources": ["Newswire", "Daily Mirror"], "url": "https://www.newswire.lk/2026/12/15/slc-tells-contracted-players-not-to-withdraw-from-ipl-auction/"},
-  {"section": "Sports", "headline": "Vishmi Gunaratne is ICC Player of the Month", "summary": "The Sri Lankan batter won the ICC women's award for November.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Vishmi-Gunaratne-named-Womens-Player-of-the-Month-for-November/108-357362"},
-  {"section": "International", "headline": "Oklahoma town's police force quits", "summary": "A US town's entire police force resigned after bodycam footage of a violent traffic stop emerged.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/international/Oklahoma-town-reels-after-police-force-quits-following-violent-traffic-stop/107-357363"}
- ]}
+  {
+   "section": "Top stories",
+   "headline": "US court: Sri Lanka owes US$370m to bondholder",
+   "summary": "Hamilton Reserve Bank won a New York summary judgment over the 2022 sovereign bond default.",
+   "sources": [
+    "Newswire",
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/16/2022-sovereign-bond-default-hamilton-reserve-bank-secures-us-370m-summary-judgment-against-sri-lanka"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Bribery Commission explains Godahewa arrest",
+   "summary": "Ex-SLTDA chief allegedly took a Rs. 7m bribe over UDA land in Fort; remanded to Dec 29.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/16/bribery-commission-reveals-why-nalaka-godahewa-was-arrested/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "FM Vijitha Herath in Moscow for talks",
+   "summary": "Foreign Minister begins a three-day Russia visit as the two sides discuss military cooperation.",
+   "sources": [
+    "Newswire",
+    "Newsfirst",
+    "Daily News"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/16/vijitha-herath-arrives-in-moscow-for-three-day-visit"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Sri Lanka one win from historic ODI series in India",
+   "summary": "Leading 1-0, Sri Lanka face India in the second ODI in Bengaluru today.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror",
+    "Daily News"
+   ],
+   "url": "https://dailynews.lk/2026/12/16/sports/1057462/sri-lanka-one-win-away-from-historic-series-win-india-will-fight-to-stay-alive/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Flood warnings lifted for eight river basins",
+   "summary": "Irrigation Dept withdrew warnings as waters recede; dead elephant found in Somawathiya.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Irrigation-department-withdraws-flood-warnings-for-eight-river-basins/108-357384"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Sumanthiran: pledge was to repeal PTA",
+   "summary": "ITAK says the proposed counter-terror law is harsher; its MPs protested at the Secretariat.",
+   "sources": [
+    "Daily News"
+   ],
+   "url": "https://dailynews.lk/2026/12/16/breaking-news/1057439/government-promised-to-repeal-pta-not-replace-it-sumanthiran/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Ethics committee postpones MP Kowsalya probe",
+   "summary": "Parliament's Ethics and Privileges Committee delayed its inquiry into the Jaffna MP's speech.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Committee-on-Ethics-Privileges-postpones-MP-Kowsalyas-probe/108-357374"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Joint Opposition warns of crisis by April 2027",
+   "summary": "G.L. Peiris cited reserves, debt and living costs; the government has not responded.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/latest-news/Sri-Lanka-faces-another-economic-crisis-by-April-2027-Joint-Opposition/342-357370"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Unions may still raise concerns: Minister",
+   "summary": "Cabinet spokesman says public sector basic pay rises from January, costing Rs. 110bn a year.",
+   "sources": [
+    "Daily News"
+   ],
+   "url": "https://dailynews.lk/2026/12/16/breaking-news/1057431/unions-can-raise-concerns-despite-salary-hike-minister/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "FDI profit repatriation may hit US$1bn in 2026",
+   "summary": "Foreign firms sent home US$812m in ten months to October, up about 12% year on year.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Billion-dollar-profit-payout-from-FDI-ventures/108-357383"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Rupee weakens further against the dollar",
+   "summary": "The Sri Lankan rupee slipped again against the US dollar in today's rates.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/16/dollar-rate-today-sri-lankan-rupee-depreciates-further-against-usd-6/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Chilli powder prices soar amid shortage",
+   "summary": "Chilli powder prices have climbed sharply due to a supply shortage.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Chilli-powder-prices-soar-amid-shortage/108-357385"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Rs. 4.87bn project to replace Kelaniya rail bridge",
+   "summary": "Work starts on replacing the 120-year-old bridge; Induruwa and Pinwatta bridges also begin.",
+   "sources": [
+    "Newswire",
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/16/construction-begins-on-rs-4-87-billion-new-kelaniya-railway-bridge"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Mirigama: 'road accident' was a murder",
+   "summary": "Police say a neighbour rammed a businessman's motorcycle and beat him to death; suspect held.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Businessman-beaten-to-death-with-iron-rod-following-three-wheeler-collision/108-357386"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Drug racket at Kelaniya private hospital",
+   "summary": "Raid seized over 11,000 pills allegedly sold to schoolchildren; a nurse was arrested.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/16/private-hospital-drug-racket-schoolchildren-targeted-on-site-drug-consumption-facilitated/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "9,000 police for festive traffic duty",
+   "summary": "Deployment comes as road deaths in 2026 pass 2,600.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/16/festive-season-9000-police-personnel-deployed-to-enforce-traffic-laws/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Man arrested for faking his own death",
+   "summary": "Police say he faked his death to get pending court cases closed.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/16/man-arrested-for-faking-own-death-to-have-court-cases-closed/"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Heavy rain above 50 mm expected today",
+   "summary": "Met Department forecasts fairly heavy showers in several districts.",
+   "sources": [
+    "Newswire",
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/16/rainfall-above-50mm-expected-in-several-districts"
+  },
+  {
+   "section": "Sports",
+   "headline": "Ten Sri Lankans in IPL 2027 auction",
+   "summary": "Pavan Rathnayake among 17 late additions to the Goa auction list.",
+   "sources": [
+    "Newsfirst",
+    "Newswire"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/16/ten-sri-lankan-cricketers-at-ipl-2027-auction-in-goa"
+  },
+  {
+   "section": "Sports",
+   "headline": "Hasaranga to Gladiators; Pathirana picks IPL",
+   "summary": "Hasaranga joins a PSL side while Pathirana opts for the IPL instead.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/headline/Hasaranga-joins-Gladiators-as-Pathirana-chooses-IPL-over-PSL/419-357367"
+  },
+  {
+   "section": "Sports",
+   "headline": "Liam Livingstone retires before IPL auction",
+   "summary": "England all-rounder's retirement is another setback for the IPL auction.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/16/another-blow-for-ipl-liam-livingstone-retires-ahead-of-auction/"
+  },
+  {
+   "section": "International",
+   "headline": "Zelenskiy offers to step down if war ends",
+   "summary": "Ukraine's president says he would quit if Russia ends the war.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/16/zelenskiy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war"
+  },
+  {
+   "section": "International",
+   "headline": "US signs trade deals with India, Vietnam at G20",
+   "summary": "Trump announced interim trade deals at the Miami G20 summit.",
+   "sources": [
+    "Daily News",
+    "Newswire"
+   ],
+   "url": "https://dailynews.lk/2026/12/16/world/1057370/us-signs-trade-deals-with-vietnam-and-india-at-g20/"
+  },
+  {
+   "section": "International",
+   "headline": "Netanyahu rallies supporters against new govt",
+   "summary": "Supporters protested against Israel's new Eisenkot-led government.",
+   "sources": [
+    "Daily News"
+   ],
+   "url": "https://dailynews.lk/2026/12/16/world/1057371/netanyahu-mobilises-supporters-against-israels-new-eisenkot-govt/"
+  }
+ ]
+}

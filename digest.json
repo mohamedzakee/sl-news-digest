@@ -1,209 +1,23 @@
-{
- "generatedAt": 1797489193462,
- "generatedAtText": "Thu 17 Dec 2026, 12:03 PM",
+{"generatedAt": 1797507163017,
+ "generatedAtText": "Thu 17 Dec 2026, 5:02 PM",
  "status": "Couldn't read: Daily News",
  "items": [
-  {
-   "section": "Top stories",
-   "headline": "Expert: no cause for alarm over Hali-Ela tremors",
-   "summary": "A geologist says reservoir water strain likely caused the minor tremors and damage is not expected.",
-   "sources": [
-    "Newswire",
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/17/no-cause-for-alarm-over-possible-further-earth-tremors-expert/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "500 jobs in Russia's Tatarstan for Sri Lankans in 2027",
-   "summary": "Deal agreed during FM Vijitha Herath's Moscow visit includes language and technical training.",
-   "sources": [
-    "Newswire",
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/17/sri-lanka-secures-500-new-job-opportunities-in-russia-for-2027/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Maize to be grown on 20,000 ha of paddy land",
-   "summary": "Programme from Dec 19 aims to add 100,000 tonnes and cut costly maize imports.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/17/smart-investment-govt-plans-maize-cultivation-on-20000-hectares-of-paddy-land/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Siriliya Saviya treasurer arrested by Bribery Commission",
-   "summary": "Nirosha Jeewani Kumari was held over suspected financial misconduct in the organisation.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/17/siriliya-saviya-treasurer-arrested-by-bribery-commission/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "SC awards Rs. 500,000 to widower over Gampola deaths",
-   "summary": "Court faulted absent on-call specialists in the 2013 death of a pregnant woman and her baby.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Supreme-Court-awards-Rs-500-000-costs-to-widower-over-death-of-pregnant-wife-and-unborn-child/108-357496"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "President seeks better use of state land in Colombo",
-   "summary": "UDA told to report on underused land, including sites held by the police and armed forces.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/17/president-calls-for-productive-use-of-government-lands-in-colombo"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Deputy Minister to sue SJB MP over Metro bus claims",
-   "summary": "Eranga Weeraratne denies MP Prasad Siriwardena's allegations; the MP says go to court.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/17/deputy-minister-to-sue-sjb-mp-over-metro-bus-software-allegations-mp-challenges-him-to-go-ahead/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Indian Navy ship INS Jamuna arrives in Colombo",
-   "summary": "The Indian naval vessel is in Sri Lanka on an official visit.",
-   "sources": [
-    "Newswire",
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/17/indian-naval-ship-ins-jamuna-arrives-in-colombo-for-official-visit"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Rs. 600bn plan targets first electric train by 2029",
-   "summary": "Electrification to start in 2027 on Coastal, Main and Kelani Valley line sections.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/17/sri-lanka-targets-first-electric-train-by-2029-under-rs-600-billion-project/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Rupee edges lower against the US dollar",
-   "summary": "Some banks nudged dollar rates up slightly; selling rates stay around Rs. 337-338.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/17/dollar-rate-today-sri-lankan-rupee-depreciates-against-usd-4/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "9 kg of ICE and cocaine seized in Horana raid",
-   "summary": "A 32-year-old Gonapola man was arrested after a Police Narcotics Bureau raid.",
-   "sources": [
-    "Newswire",
-    "Newsfirst"
-   ],
-   "url": "https://www.newswire.lk/2026/12/17/man-arrested-with-9-kg-of-ice-narcotics-in-horana/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Two held with nearly Rs. 30 million at Aparekka",
-   "summary": "Two 21-year-olds were stopped on the Southern Expressway; source of cash under probe.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/17/two-arrested-with-nearly-rs-30-million-at-aparekka-interchange"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Patient critical after fall at National Hospital",
-   "summary": "A 42-year-old fell from the seventh floor onto a three-wheeler; police are investigating.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/17/patient-critically-injured-after-falling-from-seventh-floor-of-colombo-national-hospital/"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Rain to increase in East, Uva from tomorrow",
-   "summary": "Over 50 mm possible in places; afternoon thundershowers in the West and south.",
-   "sources": [
-    "Newsfirst",
-    "Newswire"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/17/rainfall-expected-to-increase-across-several-areas-from-tomorrow"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "More Colombo–Rambukkana trains resume",
-   "summary": "Two additional train services on the route are back in operation.",
-   "sources": [
-    "Newswire",
-    "Newsfirst"
-   ],
-   "url": "https://www.newswire.lk/2026/12/17/two-more-colombo-fort-rambukkana-train-services-resume/"
-  },
-  {
-   "section": "Sports",
-   "headline": "India beat Sri Lanka by 96 runs in 2nd ODI",
-   "summary": "Rohit's 179 set up 397/8; SL made 301 despite Wellalage's 94. Series 1-1, decider Dec 19.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lankas-late-resistance-falls-short-in-Bengaluru/108-357451"
-  },
-  {
-   "section": "Sports",
-   "headline": "MI explain record Rs. 28 crore bid for Pathirana",
-   "summary": "Akash Ambani says a 15-over camp session convinced Mumbai Indians to make the signing.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/international/MI-convinced-Pathirana-was-worth-28-crore-after-Mumbai-training-camp-Akash-Ambani/107-357461"
-  },
-  {
-   "section": "International",
-   "headline": "Trump vetoes Epstein files bill before deadline",
-   "summary": "The veto came just before midnight, setting up a congressional override vote.",
-   "sources": [
-    "Newswire",
-    "Newsfirst"
-   ],
-   "url": "https://www.newswire.lk/2026/12/17/trump-vetoes-epstein-bill-minutes-before-midnight-deadline/"
-  },
-  {
-   "section": "International",
-   "headline": "Israeli shelling kills four UN peacekeepers in Syria",
-   "summary": "Four Nepalese peacekeepers died in the artillery strike in southern Syria.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/17/israeli-artillery-strike-kills-four-nepalese-un-peacekeepers-in-syria/"
-  },
-  {
-   "section": "International",
-   "headline": "Google to pay record $1bn over children's privacy",
-   "summary": "The settlement concerns children's online privacy and AI tools in schools.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/17/google-to-pay-record-1-billion-over-childrens-online-privacy-violations/"
-  },
-  {
-   "section": "International",
-   "headline": "EU and India sign major free trade agreement",
-   "summary": "The two sides signed a long-negotiated deal billed as one of the biggest ever.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/17/eu-india-sign-mother-of-all-trade-deals"
-  }
- ]
-}
+  {"section": "Top stories", "headline": "Sri Lanka tells Russia it is ready to buy oil", "summary": "FM Herath says consent was sent to Moscow; local procurement rules are holding up the deal.", "sources": ["Newswire", "Newsfirst"], "url": "https://www.newswire.lk/2026/12/17/sri-lanka-ready-to-buy-russian-oil-procurement-procedures-delaying-deal-fm/"},
+  {"section": "Top stories", "headline": "US court rules Sri Lanka breached unpaid bond terms", "summary": "Hamilton Reserve Bank claims about US$370m; the final sum is still to be set by the court.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/business-news/Hamilton-wins-US-bond-ruling-against-Sri-Lanka/273-357476"},
+  {"section": "Top stories", "headline": "Heavier rain forecast from tomorrow", "summary": "Over 75 mm possible in Uva, Batticaloa, Ampara, Polonnaruwa and Matale from 18 December.", "sources": ["Daily Mirror", "Newsfirst"], "url": "https://www.dailymirror.lk/breaking-news/Heavy-rainfall-expected-in-several-provinces-from-tomorrow/108-357523"},
+  {"section": "Top stories", "headline": "Ex-Siriliya Saviya treasurer arrested by CIABOC", "summary": "Held over alleged misuse of Rs. 10m given for a CT scanner at Lady Ridgeway Hospital.", "sources": ["Newsfirst", "Newswire", "Daily Mirror"], "url": "https://english.newsfirst.lk/2026/12/17/former-siriliya-saviya-treasurer-arrested-by-ciaboc-over-rs-10m-hospital-ct-scanner-probe"},
+  {"section": "Top stories", "headline": "Wind turbine tower collapses in Norochcholai", "summary": "Three workers hurt during maintenance; the ministry has ordered an investigation.", "sources": ["Newsfirst", "Daily Mirror"], "url": "https://english.newsfirst.lk/2026/12/17/wind-turbine-tower-collapses-in-norochcholai-three-workers-injured"},
+  {"section": "Politics & Government", "headline": "Rs. 660bn proposed for Provincial Councils in 2027", "summary": "Finance Commission plan briefed to the Committee on Public Finance: Rs. 575bn recurrent, Rs. 85bn capital.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Finance-Commission-recommends-Rs-660-Billion-for-Provincial-Councils-in-2027/108-357522"},
+  {"section": "Politics & Government", "headline": "Sri Maha Bodhi sapling to be gifted to Russia", "summary": "Marks 70 years of ties; FM Herath also discussed trade plans with Lavrov in Moscow.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/17/sri-lanka-to-gift-original-sri-maha-bodhi-sapling-as-diplomacy-with-russia-turns-70"},
+  {"section": "Politics & Government", "headline": "PM: Sri Lanka spends just 0.1% of GDP on research", "summary": "PM Amarasuriya urged impactful research; the 2027 Budget gives Rs. 23.8bn to R&D.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-spends-just-0-1-of-GDP-on-research-PM-reveals/108-357531"},
+  {"section": "Politics & Government", "headline": "Doctor questions SPMC chief appointment", "summary": "A consultant physician says the new SPMC head was picked for political ties, not expertise.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Political-loyalty-over-expertise-Doctor-challenges-SPMC-chief-appointment/108-357528"},
+  {"section": "Economy & Business", "headline": "Litro to make nearly 200 manpower staff permanent", "summary": "Litro Gas is moving to absorb close to 200 manpower workers as permanent employees.", "sources": ["Newswire", "Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Nearly-200-Litro-manpower-workers-to-be-made-permanent/108-357520"},
+  {"section": "Economy & Business", "headline": "Wellawatte station upgrade begins", "summary": "A Rs. 20m modernisation of Wellawatte Railway Station is due to finish within six months.", "sources": ["Newsfirst", "Newswire", "Daily Mirror"], "url": "https://english.newsfirst.lk/2026/12/17/wellawatte-railway-station-modernisation-begins-under-dream-destination"},
+  {"section": "Local / Crime & Courts", "headline": "Expired Maldive fish powdered for resale in Pettah", "summary": "CAA seized mouldy fish packed with fake expiry labels; the owner faces legal action.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Expired-Maldive-fish-ground-into-powder-for-resale-in-Pettah/108-357526"},
+  {"section": "Local / Crime & Courts", "headline": "Renew firearm licences or surrender guns: Police", "summary": "Police warn that weapons with unrenewed annual licences will be seized.", "sources": ["Newsfirst", "Daily Mirror", "Newswire"], "url": "https://english.newsfirst.lk/2026/12/17/renew-firearm-licences-or-surrender-weapons-igp"},
+  {"section": "Local / Crime & Courts", "headline": "Three held over abduction of 16-year-old boy", "summary": "Police say a love-affair dispute led to the teenager being abducted and assaulted.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Love-affair-dispute-ends-in-teenagers-abduction-and-assault/108-357529"},
+  {"section": "Local / Crime & Courts", "headline": "Life term for heroin trafficking in Colombo", "summary": "Colombo High Court jailed a 49-year-old for life over 11.4 g of heroin.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/17/colombo-high-court-sentences-man-to-life-imprisonment-over-11-4g-heroin-trafficking"},
+  {"section": "Weather & Disasters", "headline": "61 reservoirs spilling as levels start to fall", "summary": "Irrigation officials say 61 reservoirs are still spilling, though water levels are declining.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/61-reservoirs-spilling-across-the-country-as-water-levels-decline/108-357525"},
+  {"section": "Weather & Disasters", "headline": "Doctor warns river and waterfall bathers", "summary": "Shifting riverbeds and flash floods can be fatal even for strong swimmers, a doctor warns.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/One-wrong-move-could-be-fatal-Doctor-warns-river-bathers/108-357532"},
+  {"section": "International", "headline": "Philippine Senate votes to impeach VP Sara Duterte", "summary": "The Senate delivered its verdict in the impeachment trial of the Philippine Vice President.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/international/Philippine-Senate-votes-to-impeach-VP-Sarah-Duterte/107-357527"}
+ ]}

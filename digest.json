@@ -1,162 +1,209 @@
 {
- "generatedAt": 1797438802475,
- "generatedAtText": "Wed 16 Dec 2026, 10:05 PM",
+ "generatedAt": 1797489193462,
+ "generatedAtText": "Thu 17 Dec 2026, 12:03 PM",
  "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "Govt seeks legal advice on US$370mn Hamilton ruling",
-   "summary": "Deputy Finance Minister says advice is being sought before responding to the New York court verdict.",
+   "headline": "Expert: no cause for alarm over Hali-Ela tremors",
+   "summary": "A geologist says reservoir water strain likely caused the minor tremors and damage is not expected.",
    "sources": [
+    "Newswire",
     "Newsfirst",
-    "Daily Mirror",
-    "Newswire"
+    "Daily Mirror"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/16/sri-lanka-awaits-legal-counsel-over-hamilton-reserve-bank-verdict"
+   "url": "https://www.newswire.lk/2026/12/17/no-cause-for-alarm-over-possible-further-earth-tremors-expert/"
   },
   {
    "section": "Top stories",
-   "headline": "Two minor tremors near Hali-Ela, Badulla",
-   "summary": "Tremors of 2.7 and 2.3 struck around 7:35 PM; no casualties or damage reported.",
+   "headline": "500 jobs in Russia's Tatarstan for Sri Lankans in 2027",
+   "summary": "Deal agreed during FM Vijitha Herath's Moscow visit includes language and technical training.",
    "sources": [
-    "Daily Mirror",
+    "Newswire",
     "Newsfirst",
-    "Newswire"
+    "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Two-minor-tremors-recorded-in-Hali-Ela/108-357449"
+   "url": "https://www.newswire.lk/2026/12/17/sri-lanka-secures-500-new-job-opportunities-in-russia-for-2027/"
   },
   {
    "section": "Top stories",
-   "headline": "Court says Namal Rajapaksa was not remanded",
-   "summary": "Magistrate says he never ordered remand in the Krrish case and directed the defence to the High Court.",
+   "headline": "Maize to be grown on 20,000 ha of paddy land",
+   "summary": "Programme from Dec 19 aims to add 100,000 tonnes and cut costly maize imports.",
    "sources": [
-    "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Court-says-it-had-not-ordered-Namal-Rajapaksa-to-be-remanded-in-Krrish-case/108-357448"
+   "url": "https://www.newswire.lk/2026/12/17/smart-investment-govt-plans-maize-cultivation-on-20000-hectares-of-paddy-land/"
   },
   {
    "section": "Top stories",
-   "headline": "120 foreigners remanded over cybercrime",
-   "summary": "Suspects held until Dec 18; over 1,500 devices seized as AG's Dept probes organised networks.",
+   "headline": "Siriliya Saviya treasurer arrested by Bribery Commission",
+   "summary": "Nirosha Jeewani Kumari was held over suspected financial misconduct in the organisation.",
    "sources": [
-    "Newsfirst"
+    "Newswire"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/16/120-foreign-nationals-remanded-over-cybercrime-allegations"
+   "url": "https://www.newswire.lk/2026/12/17/siriliya-saviya-treasurer-arrested-by-bribery-commission/"
   },
   {
    "section": "Top stories",
-   "headline": "Wind turbine collapses in Norochcholai",
-   "summary": "Three workers servicing the turbine were rescued and taken to Puttalam Base Hospital.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Wind-turbine-collapses-during-repair-work-in-Norochcholai/108-357447"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Lavrov to host FM Vijitha Herath in Moscow",
-   "summary": "Talks on Thursday will cover trade, tourism and ties ahead of 70 years of diplomatic relations.",
-   "sources": [
-    "Newsfirst",
-    "Newswire"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/16/sergey-lavrov-to-host-vijitha-herath-in-moscow-tomorrow-17"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Sujeewa says SL lost value with Adani's exit",
-   "summary": "Opposition MP told a New Delhi forum the Adani wind tariff had been competitive.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/16/sri-lanka-lost-a-valuable-investment-with-adanis-exit-sujeewa-tells-indian-forum/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Ratmalana Airport set for upgrade",
-   "summary": "Plans include a new control tower and expanded runway to reach international standards.",
-   "sources": [
-    "Newsfirst",
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/16/sri-lanka-moves-to-upgrade-ratmalana-airport-with-new-control-tower-and-expanded-runway"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "President orders steps to cut poultry costs",
-   "summary": "He approved a fertiliser subsidy for maize farmers to curb reliance on imported feed.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/President-calls-for-urgent-action-to-reduce-poultry-production-costs/108-357445"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "President backs coconut export zone",
-   "summary": "A dedicated export processing zone is proposed to boost coconut-based products.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/President-calls-for-dedicated-export-processing-zone-to-boost-coconut-industry/108-357443"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "ASPI dips to 20,976 as upswing ends",
-   "summary": "Turnover hit Rs. 2.09bn, with Access Engineering making up about 44%.",
+   "headline": "SC awards Rs. 500,000 to widower over Gampola deaths",
+   "summary": "Court faulted absent on-call specialists in the 2013 death of a pregnant woman and her baby.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Access-engineering-lifts-CSE-turnover-as-ASPI-holds-near-21-000/108-357446"
+   "url": "https://www.dailymirror.lk/breaking-news/Supreme-Court-awards-Rs-500-000-costs-to-widower-over-death-of-pregnant-wife-and-unborn-child/108-357496"
   },
   {
-   "section": "Local / Crime & Courts",
-   "headline": "Five sentenced to death over 2014 murder",
-   "summary": "Tangalle High Court convicted five men from Weeraketiya after a lengthy trial.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/16/tangalle-high-court-sentences-five-men-to-death-over-2014-murder/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Court rejects Lakshapathi injunction bid",
-   "summary": "Court found the show's format infringed Sony's rights and ordered the channel to pay costs.",
+   "section": "Politics & Government",
+   "headline": "President seeks better use of state land in Colombo",
+   "summary": "UDA told to report on underused land, including sites held by the police and armed forces.",
    "sources": [
     "Newsfirst"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/16/court-dismisses-injunction-bid-over-lakshapathi-format-dispute"
+   "url": "https://english.newsfirst.lk/2026/12/17/president-calls-for-productive-use-of-government-lands-in-colombo"
   },
   {
-   "section": "Local / Crime & Courts",
-   "headline": "SriLankan London flight turns back briefly",
-   "summary": "UL503 returned to offload an unwell passenger, then resumed its journey to London.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/16/srilankan-flight-ul503-diverted-after-take-off-to-offload-passenger-later-resumes-to-london"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Elephant deaths fall to 334 this year",
-   "summary": "Wildlife Dept says deaths in Jan–Nov fell about 21% from 422 a year earlier.",
+   "section": "Politics & Government",
+   "headline": "Deputy Minister to sue SJB MP over Metro bus claims",
+   "summary": "Eranga Weeraratne denies MP Prasad Siriwardena's allegations; the MP says go to court.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/16/sri-lanka-records-334-elephant-deaths-down-from-422-last-year-wildlife-dept/"
+   "url": "https://www.newswire.lk/2026/12/17/deputy-minister-to-sue-sjb-mp-over-metro-bus-software-allegations-mp-challenges-him-to-go-ahead/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Indian Navy ship INS Jamuna arrives in Colombo",
+   "summary": "The Indian naval vessel is in Sri Lanka on an official visit.",
+   "sources": [
+    "Newswire",
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/17/indian-naval-ship-ins-jamuna-arrives-in-colombo-for-official-visit"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Rs. 600bn plan targets first electric train by 2029",
+   "summary": "Electrification to start in 2027 on Coastal, Main and Kelani Valley line sections.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/17/sri-lanka-targets-first-electric-train-by-2029-under-rs-600-billion-project/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Rupee edges lower against the US dollar",
+   "summary": "Some banks nudged dollar rates up slightly; selling rates stay around Rs. 337-338.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/17/dollar-rate-today-sri-lankan-rupee-depreciates-against-usd-4/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "9 kg of ICE and cocaine seized in Horana raid",
+   "summary": "A 32-year-old Gonapola man was arrested after a Police Narcotics Bureau raid.",
+   "sources": [
+    "Newswire",
+    "Newsfirst"
+   ],
+   "url": "https://www.newswire.lk/2026/12/17/man-arrested-with-9-kg-of-ice-narcotics-in-horana/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Two held with nearly Rs. 30 million at Aparekka",
+   "summary": "Two 21-year-olds were stopped on the Southern Expressway; source of cash under probe.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/17/two-arrested-with-nearly-rs-30-million-at-aparekka-interchange"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Patient critical after fall at National Hospital",
+   "summary": "A 42-year-old fell from the seventh floor onto a three-wheeler; police are investigating.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/17/patient-critically-injured-after-falling-from-seventh-floor-of-colombo-national-hospital/"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Rain to increase in East, Uva from tomorrow",
+   "summary": "Over 50 mm possible in places; afternoon thundershowers in the West and south.",
+   "sources": [
+    "Newsfirst",
+    "Newswire"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/17/rainfall-expected-to-increase-across-several-areas-from-tomorrow"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "More Colombo–Rambukkana trains resume",
+   "summary": "Two additional train services on the route are back in operation.",
+   "sources": [
+    "Newswire",
+    "Newsfirst"
+   ],
+   "url": "https://www.newswire.lk/2026/12/17/two-more-colombo-fort-rambukkana-train-services-resume/"
+  },
+  {
+   "section": "Sports",
+   "headline": "India beat Sri Lanka by 96 runs in 2nd ODI",
+   "summary": "Rohit's 179 set up 397/8; SL made 301 despite Wellalage's 94. Series 1-1, decider Dec 19.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lankas-late-resistance-falls-short-in-Bengaluru/108-357451"
+  },
+  {
+   "section": "Sports",
+   "headline": "MI explain record Rs. 28 crore bid for Pathirana",
+   "summary": "Akash Ambani says a 15-over camp session convinced Mumbai Indians to make the signing.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/international/MI-convinced-Pathirana-was-worth-28-crore-after-Mumbai-training-camp-Akash-Ambani/107-357461"
   },
   {
    "section": "International",
-   "headline": "China's economy weak again in November",
-   "summary": "Key November indicators came in below expectations.",
+   "headline": "Trump vetoes Epstein files bill before deadline",
+   "summary": "The veto came just before midnight, setting up a congressional override vote.",
    "sources": [
+    "Newswire",
+    "Newsfirst"
+   ],
+   "url": "https://www.newswire.lk/2026/12/17/trump-vetoes-epstein-bill-minutes-before-midnight-deadline/"
+  },
+  {
+   "section": "International",
+   "headline": "Israeli shelling kills four UN peacekeepers in Syria",
+   "summary": "Four Nepalese peacekeepers died in the artillery strike in southern Syria.",
+   "sources": [
+    "Newswire",
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/international/Chinas-economy-shows-continued-weakness-in-November-as-key-economic-indicators-disappoint/107-357450"
+   "url": "https://www.newswire.lk/2026/12/17/israeli-artillery-strike-kills-four-nepalese-un-peacekeepers-in-syria/"
+  },
+  {
+   "section": "International",
+   "headline": "Google to pay record $1bn over children's privacy",
+   "summary": "The settlement concerns children's online privacy and AI tools in schools.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/17/google-to-pay-record-1-billion-over-childrens-online-privacy-violations/"
+  },
+  {
+   "section": "International",
+   "headline": "EU and India sign major free trade agreement",
+   "summary": "The two sides signed a long-negotiated deal billed as one of the biggest ever.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/17/eu-india-sign-mother-of-all-trade-deals"
   }
  ]
 }

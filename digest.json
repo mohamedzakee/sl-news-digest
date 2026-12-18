@@ -1,20 +1,196 @@
-{"generatedAt": 1797525189100,
- "generatedAtText": "Thu 17 Dec 2026, 10:05 PM",
+{
+ "generatedAt": 1797575594311,
+ "generatedAtText": "Fri 18 Dec 2026, 12:05 PM",
  "status": "Couldn't read: Daily News",
  "items": [
-  {"section": "Top stories", "headline": "Sri Lanka tells Russia it wants to buy oil", "summary": "FM Herath says Colombo is ready to buy Russian oil; internal procurement steps are delaying the deal.", "sources": ["Newswire", "Daily Mirror"], "url": "https://www.newswire.lk/2026/12/17/sri-lanka-ready-to-buy-russian-oil-procurement-procedures-delaying-deal-fm/"},
-  {"section": "Top stories", "headline": "President: no change to 2027 Budget framework", "summary": "The President told a nurses' union the Budget's policy framework stays and spending will stay in check.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/17/president-rules-out-changes-to-2027-budget-policy-framework/"},
-  {"section": "Top stories", "headline": "Officer held over Ditwah compensation bribe", "summary": "CIABOC arrested a Development Officer for allegedly taking Rs. 50,000 from a cyclone victim's payout.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Development-Officer-arrested-over-Rs-50-000-bribe-for-Cyclone-Ditwah-compensation/108-357542"},
-  {"section": "Top stories", "headline": "CPC to build new Kolonnawa fuel tanks from Dec 29", "summary": "Two new tanks add 22,000 cubic metres as the state aims to lift fuel reserves from ~30 to 45 days.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/17/cpc-to-begin-construction-of-two-new-fuel-storage-tanks-in-kolonnawa-on-december-29/"},
-  {"section": "Top stories", "headline": "Muttur floodwaters draining back to Mahaweli", "summary": "Water over 1,000+ acres of Trincomalee paddy is receding after an embankment breach hit 523 families.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/17/floodwaters-drain-into-mahaweli-river-after-submerging-paddy-fields-for-days"},
-  {"section": "Politics & Government", "headline": "Sri Lanka, Russia sign sports cooperation deal", "summary": "Herath and Lavrov signed the pact in Moscow; Sri Lanka offered to help Russia develop cricket.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/17/cricket-diplomacy-in-moscow-sri-lanka-vows-to-help-russia-master-the-game"},
-  {"section": "Politics & Government", "headline": "Sri Maha Bodhi sapling to be planted in Russia", "summary": "The sapling, marking 70 years of ties in 2027, will be planted at a Buddhist Congress in Kazan.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/17/sacred-sri-maha-bodhi-sapling-to-be-planted-in-russia/"},
-  {"section": "Politics & Government", "headline": "Envoy presents credentials in Turkmenistan", "summary": "Ambassador Fazeeha Azmi, first woman in the post, pushed for visa waivers for official passports.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/17/sri-lanka-envoy-presents-credentials-in-turkmenistan-pushes-visa-deal/"},
-  {"section": "Politics & Government", "headline": "More counselling planned for university students", "summary": "The Health Ministry plans wider counselling as mental health problems rise among undergraduates.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-to-address-rising-mental-health-issues-among-university-students/108-357538"},
-  {"section": "Economy & Business", "headline": "Praja Shakthi aims to cut poverty 5 points by 2030", "summary": "The programme targets a five-point drop in multidimensional poverty, led by local authorities.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Praja-Shakthi-targets-5-reduction-in-multidimensional-poverty-by-2030/108-357536"},
-  {"section": "Economy & Business", "headline": "Festive Metro bus route serves Colombo", "summary": "A special Makumbura–BMICH–Pettah Metro bus runs until December 31; timings are on the LMT GO app.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Special-Metro-bus-service-for-festive-season-in-Colombo/108-357540"},
-  {"section": "Local / Crime & Courts", "headline": "Cannabis plantation found inside Yala park", "summary": "Wildlife officers destroyed about an acre of cannabis in Yala Block 1; two suspects were bailed.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/17/cannabis-plantation-discovered-inside-yala-national-park/"},
-  {"section": "Local / Crime & Courts", "headline": "Over 9kg of 'Ice' and cocaine seized in two raids", "summary": "Three suspects were held in Horana and near Mahara Junction with methamphetamine and cocaine.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/17/separate-raids-net-three-suspects-over-9kg-of-ice-and-cocaine/"},
-  {"section": "Weather & Disasters", "headline": "Kumana National Park reopens December 21", "summary": "Day visits and bungalow stays resume after weather damage was repaired; campsites stay closed.", "sources": ["Newswire", "Daily Mirror"], "url": "https://www.newswire.lk/2026/12/17/bad-weather-closure-ends-kumana-national-park-reopens-dec-21/"},
-  {"section": "International", "headline": "UK plans elected senate to replace House of Lords", "summary": "PM Andy Burnham unveiled a plan to swap the unelected upper house for a senate chosen by vote.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/international/Britains-prime-minister-unveils-plan-to-replace-centuries-old-House-of-Lords-with-elected-senate/107-357541"}
- ]}
+  {
+   "section": "Top stories",
+   "headline": "Namal Rajapaksa remanded till Dec 29",
+   "summary": "Remanded in the Krrish case after the High Court suspended his earlier bail.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Namal-Rajapaksa-remanded-till-December-29-following-High-Court-order-suspending-bail/108-357584"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Diana Gamage gets one-year jail term",
+   "summary": "Convicted of getting an ID card with forged papers; also fined Rs. 50,000.",
+   "sources": [
+    "Daily Mirror",
+    "Newsfirst",
+    "Newswire"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/18/former-state-minister-diana-gamage-sentenced-to-one-year-of-rigorous-imprisonment-fined-rs-50-000"
+  },
+  {
+   "section": "Top stories",
+   "headline": "GMOA meets President today amid strike threat",
+   "summary": "Doctors' union talks with the President at 3 pm; it says union action continues.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/GMOA-Presidential-talks-today-amid-strike-threat/108-357556"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Revised import levies on food items approved",
+   "summary": "Rice levy dropped; new per-kg levies on sugar, sprats, chillies till end-2027.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/18/finance-committee-approves-revised-import-taxes-on-essential-food-items/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Tourist arrivals hit record 2.2 million",
+   "summary": "Arrivals passed 2.22 million by Dec 16; India and Russia lead December.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/18/sri-lanka-tourist-arrivals-hit-record-2-2-million-in-2026"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Ranil questions direction after US court loss",
+   "summary": "Ex-President cites the US$370m Hamilton bond ruling in urging an economic rethink.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/18/ranil-questions-sri-lankas-direction-after-us370-million-us-court-defeat/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "SL seeks faster Russian visas, more trade",
+   "summary": "FM Herath met a Duma chairman on visas for workers, trade and tourism.",
+   "sources": [
+    "Daily Mirror",
+    "Newsfirst"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-seeks-faster-Russian-visas-for-workers/108-357544"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Disability allowance to reach 220,000 people",
+   "summary": "Cabinet expands the scheme from 2027, with Rs. 12,500 monthly for low earners.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Disability-allowance-beneficiaries-to-increase-to-220-000-from-2027/108-357550"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Airport taxi drivers' jobs safe, says govt",
+   "summary": "A deputy minister says the new airport taxi system won't cost drivers jobs.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Airport-taxi-drivers-wont-lose-livelihoods-under-new-system-Deputy-Minister/108-357554"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Renewable firms threaten suit over Rs. 5.5bn",
+   "summary": "Developers say curtailment compensation is unpaid and plan legal action by mid-Jan.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/18/renewable-energy-developers-threaten-legal-action-over-unpaid-rs-5-5bn-compensation/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "SL and China hold first maritime dialogue",
+   "summary": "Talks covered blue economy and disaster prevention; next round in China in 2027.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/18/sri-lanka-and-china-hold-inaugural-dialogue-on-maritime-cooperation-in-colombo"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "All courts ordered onto e-Courts system",
+   "summary": "JSC tells courts to switch to the new digital case system from next term.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/All-courts-ordered-to-go-digital-under-e-Courts-project/108-357557"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "98kg mislabelled chilli powder seized",
+   "summary": "Officials in Balangoda uncovered a fake labelling racket.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/18/chilli-powder-labelling-scam-busted-in-balangoda-98-kg-seized/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Officer hurt in Dehiwala drug raid",
+   "summary": "A police officer was injured and three suspects arrested.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/18/police-officer-injured-in-dehiwala-drug-raid-three-arrested"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "French tourist drowns off Habaraduwa",
+   "summary": "A 58-year-old died at Dalawella; five foreigners were rescued in Hikkaduwa.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/18/french-tourist-drowns-in-habaraduwa-five-foreigners-rescued-in-hikkaduwa/"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Heavy rain above 75mm forecast today",
+   "summary": "Uva, Batticaloa, Ampara, Polonnaruwa and Matale most at risk.",
+   "sources": [
+    "Newsfirst",
+    "Newswire"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/18/heavy-showers-above-75mm-expected-in-several-areas"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Army repairs Mandapathana Wewa bund",
+   "summary": "Troops are fixing the damaged tank bund.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/caption-story/Army-repairs-damaged-Mandapathana-Wewa-bund/110-357555"
+  },
+  {
+   "section": "Sports",
+   "headline": "Johann Peries skis to the South Pole",
+   "summary": "He is the first Sri Lankan to ski the last degree to the Geographic South Pole.",
+   "sources": [
+    "Daily Mirror",
+    "Newsfirst",
+    "Newswire"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/18/johann-peries-makes-history-as-first-sri-lankan-to-ski-to-the-geographic-south-pole"
+  },
+  {
+   "section": "International",
+   "headline": "Iran hits most tankers in a day since war began",
+   "summary": "Daily Mirror reports a record single-day number of tanker attacks.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/international/Iran-attacks-most-tankers-in-single-day-since-start-of-war/107-357551"
+  },
+  {
+   "section": "International",
+   "headline": "Madras HC warns of President's Rule in TN",
+   "summary": "The court cautioned Vijay's Tamil Nadu government.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/18/madras-high-court-warns-vijays-government-of-possible-presidents-rule/"
+  }
+ ]
+}

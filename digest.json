@@ -1,196 +1,179 @@
 {
- "generatedAt": 1797575594311,
- "generatedAtText": "Fri 18 Dec 2026, 12:05 PM",
- "status": "Couldn't read: Daily News",
+ "generatedAt": 1797593603347,
+ "generatedAtText": "Fri 18 Dec 2026, 5:05 PM",
+ "status": "Couldn't read: Daily News (blocked)",
  "items": [
   {
    "section": "Top stories",
-   "headline": "Namal Rajapaksa remanded till Dec 29",
-   "summary": "Remanded in the Krrish case after the High Court suspended his earlier bail.",
+   "headline": "Airbus case: open warrants for two accused abroad",
+   "summary": "Trial-at-Bar proceeds with Namal Rajapaksa present; Shamindra Rajapaksa and another accused overseas.",
    "sources": [
-    "Daily Mirror"
+    "Daily Mirror",
+    "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Namal-Rajapaksa-remanded-till-December-29-following-High-Court-order-suspending-bail/108-357584"
+   "url": "https://www.dailymirror.lk/breaking-news/Airbus-bribery-case-Open-warrants-issued-for-Shamindra-Rajapaksa-and-Priyanka-Wijenayake/108-357628"
   },
   {
    "section": "Top stories",
-   "headline": "Diana Gamage gets one-year jail term",
-   "summary": "Convicted of getting an ID card with forged papers; also fined Rs. 50,000.",
+   "headline": "23 crew rescued from burning tanker south of SL",
+   "summary": "MRCC Colombo coordinated the rescue after an engine-room fire 592 nm south of Hambantota.",
    "sources": [
-    "Daily Mirror",
     "Newsfirst",
+    "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/18/former-state-minister-diana-gamage-sentenced-to-one-year-of-rigorous-imprisonment-fined-rs-50-000"
+   "url": "https://english.newsfirst.lk/2026/12/18/23-foreign-crew-rescued-after-fire-aboard-oil-chemical-tanker-south-of-sri-lanka"
   },
   {
    "section": "Top stories",
-   "headline": "GMOA meets President today amid strike threat",
-   "summary": "Doctors' union talks with the President at 3 pm; it says union action continues.",
+   "headline": "Buddhika Pathirana remanded until January 1",
+   "summary": "Ex-MP and nine others held further over an alleged Matara cooperative society fraud.",
+   "sources": [
+    "Newsfirst",
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/18/former-mp-buddhika-pathirana-and-nine-others-further-remanded-until-january-1-over-matara-cooperative-society-fraud"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Heavy rain near 100mm forecast for east and Uva",
+   "summary": "A disturbance to the southeast brings heavy showers to Uva, Batticaloa, Ampara and nearby areas.",
    "sources": [
     "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/GMOA-Presidential-talks-today-amid-strike-threat/108-357556"
+   "url": "https://www.dailymirror.lk/breaking-news/Heavy-rainfall-of-around-100mm-on-the-cards/108-357625"
   },
   {
    "section": "Top stories",
-   "headline": "Revised import levies on food items approved",
-   "summary": "Rice levy dropped; new per-kg levies on sugar, sprats, chillies till end-2027.",
+   "headline": "10,000 police officers on desk duty for health",
+   "summary": "President says the shortage leaves field officers working long hours and urged new recruitment.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/18/finance-committee-approves-revised-import-taxes-on-essential-food-items/"
+   "url": "https://www.newswire.lk/2026/12/18/10000-of-sri-lankas-68000-police-officers-on-desk-duty-due-to-medical-reasons-president-reveals/"
   },
   {
-   "section": "Top stories",
-   "headline": "Tourist arrivals hit record 2.2 million",
-   "summary": "Arrivals passed 2.22 million by Dec 16; India and Russia lead December.",
+   "section": "Politics & Government",
+   "headline": "Separate electoral register for Lankans abroad",
+   "summary": "Election Commission to start the list next year as a first step toward overseas voting.",
    "sources": [
     "Newsfirst"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/18/sri-lanka-tourist-arrivals-hit-record-2-2-million-in-2026"
+   "url": "https://english.newsfirst.lk/2026/12/18/sri-lanka-to-compile-separate-electoral-register-for-citizens-living-abroad"
   },
   {
    "section": "Politics & Government",
-   "headline": "Ranil questions direction after US court loss",
-   "summary": "Ex-President cites the US$370m Hamilton bond ruling in urging an economic rethink.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/18/ranil-questions-sri-lankas-direction-after-us370-million-us-court-defeat/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "SL seeks faster Russian visas, more trade",
-   "summary": "FM Herath met a Duma chairman on visas for workers, trade and tourism.",
-   "sources": [
-    "Daily Mirror",
-    "Newsfirst"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-seeks-faster-Russian-visas-for-workers/108-357544"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Disability allowance to reach 220,000 people",
-   "summary": "Cabinet expands the scheme from 2027, with Rs. 12,500 monthly for low earners.",
+   "headline": "Opposition MP predicts possible snap poll",
+   "summary": "S.M. Marikkar says the government may need an early general election next year.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Disability-allowance-beneficiaries-to-increase-to-220-000-from-2027/108-357550"
+   "url": "https://www.dailymirror.lk/breaking-news/Government-may-have-to-go-for-snap-poll-next-year-MP/108-357620"
   },
   {
    "section": "Politics & Government",
-   "headline": "Airport taxi drivers' jobs safe, says govt",
-   "summary": "A deputy minister says the new airport taxi system won't cost drivers jobs.",
+   "headline": "Lal Kantha says union action disrupting state work",
+   "summary": "Minister says unions have until Dec 31 to submit grievances to the new salaries commission.",
    "sources": [
-    "Daily Mirror",
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Lal-Kantha-admits-trade-union-actions-have-disrupted-state-operations-in-several-areas/108-357605"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Sajith flags steep vegetable price hikes",
+   "summary": "Opposition Leader cites cabbage up 300% and carrots up 166%, urging the govt to keep pledges.",
+   "sources": [
     "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Airport-taxi-drivers-wont-lose-livelihoods-under-new-system-Deputy-Minister/108-357554"
+   "url": "https://www.newswire.lk/2026/12/18/beans-up-100-carrots-166-cabbage-300-sajith-raises-concerns/"
   },
   {
    "section": "Economy & Business",
-   "headline": "Renewable firms threaten suit over Rs. 5.5bn",
-   "summary": "Developers say curtailment compensation is unpaid and plan legal action by mid-Jan.",
+   "headline": "Only 38.1% of 2026 capital budget spent",
+   "summary": "Public finance committee also reviewed the 2027-29 investment plan covering 724 projects.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/18/renewable-energy-developers-threaten-legal-action-over-unpaid-rs-5-5bn-compensation/"
+   "url": "https://www.newswire.lk/2026/12/18/only-38-1-of-2026-capital-expenditure-allocation-utilised-parliament-told/"
   },
   {
    "section": "Economy & Business",
-   "headline": "SL and China hold first maritime dialogue",
-   "summary": "Talks covered blue economy and disaster prevention; next round in China in 2027.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/18/sri-lanka-and-china-hold-inaugural-dialogue-on-maritime-cooperation-in-colombo"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "All courts ordered onto e-Courts system",
-   "summary": "JSC tells courts to switch to the new digital case system from next term.",
+   "headline": "Foreign borrowing share seen rising to 15%",
+   "summary": "COPF told FX borrowing will climb from 12% to 15% of the total in 2029-2031.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/All-courts-ordered-to-go-digital-under-e-Courts-project/108-357557"
+   "url": "https://www.dailymirror.lk/breaking-news/Foreign-currency-borrowings-projected-to-rise-to-15-during-20292031-COPF/108-357616"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Electric trains possible within two years",
+   "summary": "Transport Minister says Rs. 80bn is set aside for railways in 2027 as stations are upgraded.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Electric-trains-on-Sri-Lankan-tracks-within-two-years-Minister/108-357601"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "98kg mislabelled chilli powder seized",
-   "summary": "Officials in Balangoda uncovered a fake labelling racket.",
+   "headline": "Police announce Colombo festive parking plan",
+   "summary": "Shoppers driving to Colombo for Christmas get designated parking areas and road advice.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire",
+    "Newsfirst"
+   ],
+   "url": "https://www.dailymirror.lk/recomended-news/Driving-to-Colombo-for-Christmas-shopping-Police-announce-parking-facilities/277-357627"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Police warn on sharing obscene content online",
+   "summary": "Warning follows a probe into semi-nude TikTok videos; offenders could face legal action.",
    "sources": [
     "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/18/chilli-powder-labelling-scam-busted-in-balangoda-98-kg-seized/"
+   "url": "https://www.dailymirror.lk/recomended-news/Sharing-obscene-content-online-could-lead-to-legal-action-Police/277-357623"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Officer hurt in Dehiwala drug raid",
-   "summary": "A police officer was injured and three suspects arrested.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/18/police-officer-injured-in-dehiwala-drug-raid-three-arrested"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "French tourist drowns off Habaraduwa",
-   "summary": "A 58-year-old died at Dalawella; five foreigners were rescued in Hikkaduwa.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/18/french-tourist-drowns-in-habaraduwa-five-foreigners-rescued-in-hikkaduwa/"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Heavy rain above 75mm forecast today",
-   "summary": "Uva, Batticaloa, Ampara, Polonnaruwa and Matale most at risk.",
-   "sources": [
-    "Newsfirst",
-    "Newswire"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/18/heavy-showers-above-75mm-expected-in-several-areas"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Army repairs Mandapathana Wewa bund",
-   "summary": "Troops are fixing the damaged tank bund.",
+   "headline": "Forest officer arrested over Rs. 50,000 bribe",
+   "summary": "The officer was taken into custody over an alleged bribe, Daily Mirror reported.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/caption-story/Army-repairs-damaged-Mandapathana-Wewa-bund/110-357555"
+   "url": "https://www.dailymirror.lk/breaking-news/Forest-officer-arrested-over-alleged-Rs-50-000-bribery/108-357610"
   },
   {
    "section": "Sports",
-   "headline": "Johann Peries skis to the South Pole",
-   "summary": "He is the first Sri Lankan to ski the last degree to the Geographic South Pole.",
-   "sources": [
-    "Daily Mirror",
-    "Newsfirst",
-    "Newswire"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/18/johann-peries-makes-history-as-first-sri-lankan-to-ski-to-the-geographic-south-pole"
-  },
-  {
-   "section": "International",
-   "headline": "Iran hits most tankers in a day since war began",
-   "summary": "Daily Mirror reports a record single-day number of tanker attacks.",
+   "headline": "Ethiopia, Kenya win Colombo half-marathon",
+   "summary": "Henok Getahun won the men's race in 1:04:26; Kenya's Lilian Jepkemboi took the women's title.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/international/Iran-attacks-most-tankers-in-single-day-since-start-of-war/107-357551"
+   "url": "https://www.dailymirror.lk/sports/Colombo-half-marathon-conquered-by-Ethiopia-and-Kenya/244-357615"
+  },
+  {
+   "section": "Sports",
+   "headline": "Bangladesh blocks Shakib from overseas T20s",
+   "summary": "No objection certificates will not be issued for Shakib Al Hasan to play foreign leagues.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/No-NOCs-for-Shakib-Al-Hasan-to-play-T20-leagues/108-357624"
   },
   {
    "section": "International",
-   "headline": "Madras HC warns of President's Rule in TN",
-   "summary": "The court cautioned Vijay's Tamil Nadu government.",
+   "headline": "US strike on Caribbean boat kills three",
+   "summary": "The US military carried out another strike on a vessel in the Caribbean, killing three.",
    "sources": [
-    "Newswire"
+    "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/18/madras-high-court-warns-vijays-government-of-possible-presidents-rule/"
+   "url": "https://www.dailymirror.lk/international/US-military-strike-on-boat-in-the-Caribbean-kills-three-people/107-357608"
   }
  ]
 }

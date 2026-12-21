@@ -1,203 +1,28 @@
-{
- "generatedAt": 1797834785905,
- "generatedAtText": "Mon 21 Dec 2026, 12:05 PM",
+{"generatedAt": 1797852764246,
+ "generatedAtText": "Mon 21 Dec 2026, 5:02 PM",
  "status": "Couldn't read: Daily News",
  "items": [
-  {
-   "section": "Top stories",
-   "headline": "Army officer held over Easter attack weapons",
-   "summary": "CID is questioning a Lt. Col. accused of supplying three T-56 rifles to NTJ extremists in 2018.",
-   "sources": [
-    "Daily Mirror",
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/21/probe-continues-in-easter-sunday-attacks-army-lieutenant-colonel-questioned-under-72-hour-detention-order"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Rail electrification to start in 2027",
-   "summary": "Rs. 80bn set aside for 2027 to electrify Colombo–Panadura, Homagama and Gampaha lines by 2031.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Work-on-electrification-of-rail-lines-to-begin-next-year-Transport-Minister/108-357741"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Air quality turns unhealthy in many areas",
-   "summary": "Jaffna hit AQI 173; Colombo, Kandy and several northern and eastern towns also reached unhealthy levels.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Air-quality-reaches-unhealthy-levels-in-several-parts-of-Sri-Lanka/108-357742"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Red sea warning as low-pressure area lingers",
-   "summary": "System sits 550 km SE of Hambantota; fishers told to avoid seas from Batticaloa to Galle.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/21/low-pressure-area-red-warning-issued-for-naval-and-fishing-communities/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "3,900 MT LP gas shipment arrives",
-   "summary": "Litro now holds 7,800 MT of gas and says stocks go to market from today after a weather delay.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/21/3-900mt-lp-gas-shipment-arrives-in-sri-lanka-stocks-to-be-released-to-market-from-today-21"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "FM Vijitha Herath begins Rwanda visit",
-   "summary": "The Foreign Minister started his first African tour in Rwanda after talks in Addis Ababa.",
-   "sources": [
-    "Newsfirst",
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/21/sri-lanka%e2%80%99s-foreign-minister-vijitha-herath-begins-first-ever-african-visit-in-rwanda"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "AIADMK objects to Republic Day invite for AKD",
-   "summary": "A Tamil Nadu MP questioned India's plan to make President Dissanayake chief guest in 2027.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/AIADMK-questions-Republic-Day-invitation-to-Sri-Lankan-President/108-357730"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Rohitha Abeygunawardena's daughter at CIABOC",
-   "summary": "Nithini Abeygunawardena gave a statement to the Bribery Commission in an assets probe.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Rohitha-Abeygunawardenas-daughter-appears-before-Bribery-Commission/108-357738"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Protest against Israel drone deal today",
-   "summary": "Activists plan a 5 pm protest at Fort Railway Station against the drone purchase from Israel.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/21/protest-against-drone-deal-with-israel-to-be-held-in-colombo-today/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "35 foreign firms eye Colombo electric rail",
-   "summary": "Companies from China, India and South Korea are interested in the 75 km first phase.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/China-India-South-Korea-Japan-eye-Colombo-electric-rail-project/108-357739"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "French Bee and S7 launch Colombo flights",
-   "summary": "New twice-weekly flights from Paris and Russia began, boosting winter tourist links.",
-   "sources": [
-    "Newsfirst",
-    "Newswire"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/21/inaugural-french-bee-flight-from-paris-touches-down-in-katunayake"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "SLTB staff to get record bonus",
-   "summary": "The bus board says this year's bonus will top last year's Rs. 21,000 and be paid by Dec 22.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/21/sltb-employees-to-receive-highest-ever-bonus-this-year/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Rupee steady against the dollar",
-   "summary": "Banks are selling dollars at about Rs. 337–338, little changed from last week.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/21/dollar-rate-today-sri-lankan-rupee-steady-against-usd-12/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Six prison officers suspended over escape",
-   "summary": "Five remandees fled at Angunukolapelessa on Dec 5; four are still at large.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Six-prison-officers-suspended-over-Angunukolapelessa-inmate-escape/108-357736"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "CID probes hoax bomb call to airport",
-   "summary": "The Dec 18 anonymous call to BIA was traced to a private institution in Galle.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/21/cid-launches-investigation-into-hoax-bomb-threat-at-bia/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Mt Lavinia train deaths: new details",
-   "summary": "Two sisters and a child stepped onto the wrong track despite warnings, police say.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/21/mount-lavinia-train-tragedy-new-details-emerge-on-how-three-lives-were-lost/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Three Indians held with smuggled Kendu leaves",
-   "summary": "The Navy seized 65 sacks of the leaves from an Indian boat off Puttalam.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/21/three-indians-arrested-with-65-sacks-of-smuggled-kendu-leaves-off-puttalam/"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Injured elephant found drowned in reservoir",
-   "summary": "A jumbo hit by a lorry on the Mahiyanganaya–Bibile road was found dead in a tank.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Another-Elephant-takes-a-hit/108-357747"
-  },
-  {
-   "section": "International",
-   "headline": "Fresh strikes halt rail on Crimean Bridge",
-   "summary": "Ukraine says new attacks stopped rail traffic on the bridge linking Crimea to Russia.",
-   "sources": [
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/21/fresh-strikes-on-putin-s-crimean-bridge-halt-rail-ukraine-says"
-  },
-  {
-   "section": "International",
-   "headline": "Iran orders Tuesday shutdown to save energy",
-   "summary": "Government offices will close on Tuesday as tighter US sanctions strain energy supply.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Iran-orders-government-shutdown-on-Tuesday-to-save-energy-as-U-S-sanctions-tighten/108-357732"
-  },
-  {
-   "section": "International",
-   "headline": "Four Seasons singer Frankie Valli dies at 92",
-   "summary": "The American singer, famed as the voice of the Four Seasons, has died.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/21/four-seasons-singer-frankie-valli-has-died-aged-92"
-  }
- ]
-}
+  {"section": "Top stories", "headline": "Inflation climbs to 9.8% in November", "summary": "NCPI inflation rose from 8.5% in October, driven by food, petrol and LP gas prices.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Sri-Lankas-national-inflation-surges-to-9-8-in-November/108-357817"},
+  {"section": "Top stories", "headline": "Low-pressure area may become a depression", "summary": "System 575 km SE of Hambantota; fishers told to avoid seas from Batticaloa to Matara.", "sources": ["Newswire", "Daily Mirror"], "url": "https://www.newswire.lk/2026/12/21/low-pressure-area-likely-to-intensify-into-depression-within-next-24-hours/"},
+  {"section": "Top stories", "headline": "TISL challenges PPP Bill in Supreme Court", "summary": "It says the Bill gives the Minister too much discretion and lacks transparency safeguards.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Ministerial-powers-secret-deals-TISL-challenges-Public-Private-Partnership-Bill/108-357812"},
+  {"section": "Top stories", "headline": "Media groups seek probe into attack on journalist", "summary": "Seven groups urged the IGP to investigate the Dec 15 armed attack on Hana Ibrahim's home.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/21/media-groups-demand-swift-probe-into-attack-on-journalist-hana-ibrahim/"},
+  {"section": "Top stories", "headline": "Australia beat SL women to win ODI series", "summary": "Australia won the third ODI at Dambulla by 51 runs to take the series 2-0.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/sports/Sri-Lanka-Women-Australia-Women-3rd-ODI-Litchfield-McGrath-Guide-Australia-Women-to-Series-Win/244-357774"},
+  {"section": "Politics & Government", "headline": "Sajith meets ex-Singapore Foreign Minister", "summary": "The Opposition Leader discussed foreign policy, geopolitics and economic growth.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Sajith-discusses-geopolitics-with-former-Singaporean-Minister/108-357816"},
+  {"section": "Politics & Government", "headline": "PM Harini meets young overseas Sri Lankans", "summary": "She met diaspora youth at the 'Rhythm of Lanka' cultural festival.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Harini-meets-second-and-third-generation-young-Sri-Lankans-living-overseas/108-357766"},
+  {"section": "Politics & Government", "headline": "British Aragalaya documenter may fly home soon", "summary": "A British woman stuck in Sri Lanka since the 2022 protests could return within days.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/international/British-woman-who-documented-Aragalaya-to-return-home-after-four-years-in-hiding/107-357744"},
+  {"section": "Economy & Business", "headline": "Credit card debt hits Rs. 217bn", "summary": "Card balances kept growing despite interest rates of about 28%.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/business/Credit-card-debt-shrugs-off-28-interest-to-hit-Rs-217bn/215-357803"},
+  {"section": "Economy & Business", "headline": "Grid bottlenecks stall BOI data-centre push", "summary": "Grid limits are holding up data-centre plans despite a surplus of solar power.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/business/Grid-bottlenecks-hold-up-BOIs-data-centre-push-amid-solar-surplus/215-357808"},
+  {"section": "Economy & Business", "headline": "Russian New Year bookings nearly triple", "summary": "Bookings from Russia to Sri Lanka are up sharply even though tours cost more.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/business/Russian-New-Year-bookings-to-Sri-Lanka-nearly-triple-despite-pricier-tours/215-357806"},
+  {"section": "Economy & Business", "headline": "Milco's Badalgama factory to reopen in a year", "summary": "The closed Badalgama dairy plant is set to be revived within a year.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/21/milcos-closed-badalgama-dairy-factory-to-be-revived-within-a-year/"},
+  {"section": "Local / Crime & Courts", "headline": "Three Colombo supermarkets fined over expired food", "summary": "The court fined them Rs. 300,000 in total in cases brought by the Consumer Affairs Authority.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/21/three-colombo-supermarkets-fined-rs-300-000-over-expired-food"},
+  {"section": "Local / Crime & Courts", "headline": "SC orders lawyer to pay Rs. 100,000", "summary": "The court found she had misused a contempt complaint to gain an edge in another case.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/21/supreme-court-orders-lawyer-to-pay-rs-100000-for-abuse-of-judicial-process/"},
+  {"section": "Local / Crime & Courts", "headline": "Rs. 500,000 in fines over plastic bottles", "summary": "Traders were fined for selling water in plastic bottles without certification.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/latest-news/Rs-500-000-in-fines-over-uncertified-plastic-water-bottles/342-357815"},
+  {"section": "Local / Crime & Courts", "headline": "Police warn of fake trading-app scams", "summary": "Fraudsters are using bogus investment apps to target elderly people.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/21/fake-trading-apps-police-warn-of-new-financial-scam-targeting-the-elderly/"},
+  {"section": "Weather & Disasters", "headline": "Watch for post-flood illness in children", "summary": "Doctors urged parents to look out for illnesses in children after the floods.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Parents-urged-to-watch-for-post-flood-illnesses-in-children/108-357818"},
+  {"section": "Weather & Disasters", "headline": "Kumana National Park reopens", "summary": "The park has reopened to visitors after closing because of bad weather.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/21/kumana-national-park-reopens-following-bad-weather"},
+  {"section": "Weather & Disasters", "headline": "Shortest day and longest night tomorrow", "summary": "Sri Lanka will have the shortest day of 2026 on Dec 22, and a supermoon is also visible.", "sources": ["Daily Mirror", "Newswire", "Newsfirst"], "url": "https://www.dailymirror.lk/breaking-news/Shortest-day-longest-night-for-Sri-Lanka-tomorrow/108-357811"},
+  {"section": "Sports", "headline": "Avish Silva takes second straight podium", "summary": "The young driver finished on the podium again at the IAME UAE Bambino Cup.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/21/avish-silva-claims-back-to-back-podiums-at-iame-uae-bambino-cup"},
+  {"section": "International", "headline": "Bangladesh steps up security before Hasina return", "summary": "At least nine people died in clashes; Hasina says she will return from India by Dec 31.", "sources": ["Daily Mirror", "Newsfirst"], "url": "https://www.dailymirror.lk/international/Bangladesh-tightens-security-ahead-of-ex-PM-Hasinas-possible-return-after-deadly-clashes/107-357820"},
+  {"section": "International", "headline": "Key bloc pulls support from Malaysia's Anwar", "summary": "A major partner in Malaysia's ruling alliance withdrew its backing for the PM.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/21/key-bloc-in-malaysia-s-ruling-alliance-pulls-support-from-pm-anwar"},
+  {"section": "International", "headline": "Floods stall search for India mine victims", "summary": "Flooding has held up recovery of miners missing after a coal mine blast in India.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/21/flooding-stalls-recovery-of-missing-miners-after-india-coal-mine-blast"}
+ ]}

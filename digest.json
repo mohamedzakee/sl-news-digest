@@ -1,203 +1,145 @@
 {
- "generatedAt": 1797939198172,
- "generatedAtText": "Tue 22 Dec 2026, 5:03 PM",
- "status": "Couldn't read: Daily News",
+ "generatedAt": 1797957202670,
+ "generatedAtText": "Tue 22 Dec 2026, 10:03 PM",
+ "status": "Daily News site blocked; used search results",
  "items": [
   {
    "section": "Top stories",
-   "headline": "Govt rejects Church call for Deputy Minister to quit",
-   "summary": "Cabinet spokesman says no inquiry has implicated Deputy Defence Minister Aruna Jayasekara.",
+   "headline": "Cabinet extends Ditwah rent allowance to March",
+   "summary": "Families displaced by Cyclone Ditwah keep their Rs. 25,000 monthly rent aid until March 2027.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/22/govt-says-no-to-catholic-churchs-call-for-deputy-defence-minister-to-resign/"
+   "url": "https://www.newswire.lk/2026/12/22/ditwah-rent-allowance-extended-until-march-2027/"
   },
   {
    "section": "Top stories",
-   "headline": "Army Lt. Colonel held 90 days over Easter attacks",
-   "summary": "Officer arrested in Eravur is accused of supplying firearms and aiding the 2019 bombings.",
+   "headline": "Grenade blast kills father in Kebithigollewa",
+   "summary": "A grenade children found in a tank exploded at a shelter, killing their father and injuring three.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Father-killed-three-injured-in-hand-grenade-explosion-in-Kebithigollewa/108-357919"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Q1 2027 power tariff proposal sent to PUCSL",
+   "summary": "The NSO filed its January–March 2027 tariff revision; PUCSL will review it before deciding.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Army-Lieutenant-Colonel-detained-for-90-days-over-Easter-Sunday-attacks/108-357912"
+   "url": "https://www.dailymirror.lk/breaking-news/NSO-submits-first-quarter-2027-electricity-tariff-revision-proposal-to-PUCSL/108-357923"
   },
   {
    "section": "Top stories",
-   "headline": "India's NIA raids 13 Tamil Nadu sites in LTTE probe",
-   "summary": "Raids target an alleged plot to revive the LTTE and form a new separatist group.",
+   "headline": "Litro blames gas shortage on delayed shipments",
+   "summary": "Storm-delayed cargoes and festive demand caused the LPG shortage; Litro says supply recovers in January.",
    "sources": [
-    "Daily Mirror",
-    "Newswire"
+    "Newswire",
+    "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/22/ltte-revival-plot-indian-authorities-raid-13-locations-in-tamil-nadu/"
+   "url": "https://www.dailymirror.lk/breaking-news/Litro-attributes-gas-shortage-to-shipment-delays-festive-demand/108-357918"
   },
   {
    "section": "Top stories",
-   "headline": "Cabinet clears new Transport Safety Commission Bills",
-   "summary": "An independent commission with wider powers will replace the National Road Safety Council.",
+   "headline": "Arindam Bagchi named India's envoy to Sri Lanka",
+   "summary": "India appointed its Geneva UN envoy Arindam Bagchi as the next High Commissioner in Colombo.",
    "sources": [
     "Newsfirst",
-    "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/22/cabinet-approves-gazetting-of-national-transport-safety-commission-and-motor-traffic-amendment-bills"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Three more added to terrorism designation list",
-   "summary": "Gazette lifts the list to 208 people and 16 groups, freezing their funds and assets.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Defence-Ministry-blacklists-three-more-individuals-over-alleged-terrorism-links/108-357893"
+   "url": "https://english.newsfirst.lk/2026/12/22/india-appoints-shri-arindam-bagchi-as-next-high-commissioner-to-sri-lanka"
   },
   {
    "section": "Politics & Government",
-   "headline": "Bribery complaints against Deputy Minister Senaratne",
-   "summary": "Complaints allege conflicts of interest; two senior Health officials are also named.",
+   "headline": "PM reviews faster resettlement of Ditwah survivors",
+   "summary": "A task force chaired by the PM looked at land-release delays holding up new houses for displaced families.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Two-corruption-complaints-filed-with-Bribery-Commission-against-Deputy-Minister-Health-officials/108-357910"
+   "url": "https://www.dailymirror.lk/breaking-news/PM-chairs-talks-on-accelerating-resettlement-of-Ditwah-survivors/108-357922"
   },
   {
    "section": "Politics & Government",
-   "headline": "Indian panel affirms Katchatheevu is on SL side",
-   "summary": "Parliamentary report backs the 1974/76 boundary pacts, though the issue remains in India's top court.",
+   "headline": "TISL challenges PPP Bill in Supreme Court",
+   "summary": "Transparency International Sri Lanka petitioned against several provisions of the PPP Bill.",
+   "sources": [
+    "Daily News"
+   ],
+   "url": "https://dailynews.lk/2026/12/22/breaking-news/1058690/provisions-of-public-private-partnership-bill-challenged-in-sc/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "SLBFE counters shut on Dec 26; airport stays open",
+   "summary": "Bureau offices close for Christmas on Dec 26, but airport and Katunayake registration continue.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/22/slbfe-counters-to-close-on-december-26-bia-service-to-continue/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "HRCSL summons police over attack on journalist",
+   "summary": "Four senior officers must explain on Dec 24 why 119 calls went unanswered during the Hana Ibrahim raid.",
    "sources": [
     "Newsfirst"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/22/katchatheevu-india-stands-by-agreements-recognising-sri-lanka%e2%80%99s-maritime-boundary"
+   "url": "https://english.newsfirst.lk/2026/12/22/why-did-119-calls-go-unanswered-human-rights-commission-questions-police-over-journalist%e2%80%99s-attack"
   },
   {
-   "section": "Politics & Government",
-   "headline": "Cabinet approves 15-storey CID headquarters",
-   "summary": "A new CID building is planned at Union Place, plus police housing in Slave Island.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/22/cid-to-get-new-15-storey-headquarters-in-union-place/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "President meets youth recovering from addiction",
-   "summary": "President visited a Pelmadulla centre and urged second chances for young people.",
+   "section": "Local / Crime & Courts",
+   "headline": "Suspect in Hana Ibrahim home invasion remanded",
+   "summary": "One of four masked intruders was identified by a relative and remanded; three are still sought.",
    "sources": [
     "Newsfirst"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/22/you-deserve-a-second-chance-president-meets-youth-battling-drug-addiction-in-pelmadulla"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "US$24M Kolonnawa battery storage deal approved",
-   "summary": "Hayleys Fentons-led group wins ADB-backed 100 MW battery project from eight bidders.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/22/usd-24m-contract-awarded-for-100-mw-battery-storage-system-in-kolonnawa/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Chinese mint to supply 425 million coins",
-   "summary": "Shenyang Mint wins a EUR 6.4M deal for Rs.10, 5, 2 and 1 coins for 2026-28.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/22/chinese-firm-awarded-contract-to-supply-425-million-coins-to-sri-lanka/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "CAA warns of Rs.100,000 fine for water overcharging",
-   "summary": "Consumer authority also targets roadside eateries exploiting bus passengers.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Rs-100-000-minimum-fine-for-overcharging-on-bottled-water-CAA-warns/108-357890"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Colombo stocks close lower in holiday lull",
-   "summary": "Indices ended in the red as investor activity stayed thin before the holidays.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/business-news/Indices-close-in-red/273-357866"
+   "url": "https://english.newsfirst.lk/2026/12/22/hana-ibrahim-home-invasion-suspect-identified-by-family-member"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Man held over airport bomb threat call",
-   "summary": "A Maharagama phone shop owner was arrested over a hoax threat to the airport.",
+   "headline": "Maskeliya bus driver had used drugs and alcohol",
+   "summary": "The minister said the driver in Sunday's crash that hurt nine had taken ICE, cannabis and alcohol.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Maharagama-phone-exchange-owner-arrested-over-airport-bomb-threat/108-357878"
+   "url": "https://www.dailymirror.lk/breaking-news/Bus-crash-in-Maskeliya-Driver-had-used-ICE-cannabis-and-alcohol/108-357917"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "CID probes alleged fake Airbus A320 pilot licence",
-   "summary": "Investigators are examining a licence suspected to be fraudulent.",
+   "headline": "Railway accidents killed 265 people in 2025",
+   "summary": "Most of the deaths were people hit by trains; 39 died at level crossings, the minister said.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/22/cid-launches-probe-into-alleged-fraudulent-airbus-a320-pilot-licence/"
+   "url": "https://www.newswire.lk/2026/12/22/railway-accidents-killed-265-in-sri-lanka-in-2025-transport-minister/"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Prison escapee recaptured in Borella after 2 years",
-   "summary": "Police re-arrested a man who had been on the run since escaping custody.",
+   "headline": "CERT warns of AI-made festive scams",
+   "summary": "Fake AI-generated prizes, lotteries and promotions are circulating online, Sri Lanka CERT warned.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/22/prison-escapees-two-year-freedom-ends-in-borella/"
+   "url": "https://www.newswire.lk/2026/12/22/sri-lanka-cert-warns-of-ai-generated-festive-scams/"
   },
   {
-   "section": "Local / Crime & Courts",
-   "headline": "Dengue cases top 121,000 with 87 deaths in 2026",
-   "summary": "Western Province accounts for over half of cases, led by Gampaha and Colombo.",
+   "section": "Weather & Disasters",
+   "headline": "WMO: strongest El Niño since 1950 peaks in January",
+   "summary": "El Niño will stay very strong for three months, with drought, floods and heat lingering into 2027.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/22/dengue-cases-pass-121000-deaths-reach-87-so-far-in-2026/"
+   "url": "https://www.newswire.lk/2026/12/22/strongest-el-nino-since-1950-set-to-peak-in-january-un-warns/"
   },
   {
-   "section": "Sports",
-   "headline": "Colombo FC stay unbeaten with late win over Red Star",
-   "summary": "Colombo FC came from behind late on to keep their unbeaten run going.",
+   "section": "Weather & Disasters",
+   "headline": "Supermoon on Unduvap Poya, first in eight years",
+   "summary": "A supermoon will be visible on the night of Unduvap Poya, Wednesday 23 December.",
    "sources": [
-    "Daily Mirror"
+    "Daily News"
    ],
-   "url": "https://www.dailymirror.lk/sports/Unbeaten-Colombo-FC-stage-late-comeback-to-beat-Red-Star/244-357891"
-  },
-  {
-   "section": "Sports",
-   "headline": "HNB win netball title for sixth year running",
-   "summary": "HNB retained the netball crown, extending their title run to six straight years.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/sports/HNB-netball-champs-for-six-years-running/244-357887"
-  },
-  {
-   "section": "International",
-   "headline": "India bars foreigners from joining protests",
-   "summary": "New rule covers OCI cardholders too; violators may be refused entry or stay.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/22/india-bans-foreigners-from-joining-anti-government-protests"
-  },
-  {
-   "section": "International",
-   "headline": "Trump and Israel's Eisenkot to hold first talks",
-   "summary": "Leaders are set to discuss Iran, Gaza and Syria in their first meeting.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/international/Trump-and-Eisenkot-to-discuss-Iran-Gaza-and-Syria-in-first-face-to-face-talks/107-357913"
+   "url": "https://dailynews.lk/2026/12/22/local/1058694/super-moon-set-to-return-on-unduvap-poya-after-eight-years/"
   }
  ]
 }

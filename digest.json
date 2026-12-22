@@ -1,255 +1,203 @@
 {
- "generatedAt": 1797921182229,
- "generatedAtText": "Tue 22 Dec 2026, 12:03 PM",
- "status": "Daily News homepage blocked; used search results",
+ "generatedAt": 1797939198172,
+ "generatedAtText": "Tue 22 Dec 2026, 5:03 PM",
+ "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "Church urges Deputy Defence Minister to step aside",
-   "summary": "Catholic Church wants Aruna Jayasekara out or reassigned while the Easter attacks probe continues.",
+   "headline": "Govt rejects Church call for Deputy Minister to quit",
+   "summary": "Cabinet spokesman says no inquiry has implicated Deputy Defence Minister Aruna Jayasekara.",
    "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/22/easter-attacks-probe-catholic-church-calls-for-deputy-defence-ministers-resignation/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Low-pressure area may become a depression today",
-   "summary": "Heavy rain and very rough seas expected; fishers told to avoid deep-sea areas.",
-   "sources": [
-    "Daily News",
     "Newswire"
    ],
-   "url": "https://dailynews.lk/2026/12/22/breaking-news/1058688/depression-over-bay-of-bengal-likely-today/"
+   "url": "https://www.newswire.lk/2026/12/22/govt-says-no-to-catholic-churchs-call-for-deputy-defence-minister-to-resign/"
   },
   {
    "section": "Top stories",
-   "headline": "184,148 A/L candidates qualify for university",
-   "summary": "62.68% of 2026 A/L candidates are eligible; Bio Systems Technology had the highest rate.",
+   "headline": "Army Lt. Colonel held 90 days over Easter attacks",
+   "summary": "Officer arrested in Eravur is accused of supplying firearms and aiding the 2019 bombings.",
    "sources": [
-    "Newsfirst",
-    "Daily News",
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Army-Lieutenant-Colonel-detained-for-90-days-over-Easter-Sunday-attacks/108-357912"
+  },
+  {
+   "section": "Top stories",
+   "headline": "India's NIA raids 13 Tamil Nadu sites in LTTE probe",
+   "summary": "Raids target an alleged plot to revive the LTTE and form a new separatist group.",
+   "sources": [
     "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/22/184-148-a-l-candidates-qualify-for-university-admission"
+   "url": "https://www.newswire.lk/2026/12/22/ltte-revival-plot-indian-authorities-raid-13-locations-in-tamil-nadu/"
   },
   {
    "section": "Top stories",
-   "headline": "Indian panel pushes 30 km bridge, flags spy ships",
-   "summary": "Lok Sabha report says SL agreed to a preliminary bridge study and lists Indian Ocean threats.",
+   "headline": "Cabinet clears new Transport Safety Commission Bills",
+   "summary": "An independent commission with wider powers will replace the National Road Safety Council.",
    "sources": [
     "Newsfirst",
     "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/22/india-wants-a-bridge-to-sri-lanka-but-colombo%e2%80%99s-final-decision-remains-unclear"
+   "url": "https://english.newsfirst.lk/2026/12/22/cabinet-approves-gazetting-of-national-transport-safety-commission-and-motor-traffic-amendment-bills"
   },
   {
    "section": "Top stories",
-   "headline": "Tax revenue beats 2026 target by Rs. 243.5bn",
-   "summary": "Inland Revenue collected Rs. 2,645.5bn by Dec 17, above even its revised annual target.",
+   "headline": "Three more added to terrorism designation list",
+   "summary": "Gazette lifts the list to 208 people and 16 groups, freezing their funds and assets.",
    "sources": [
+    "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/22/tax-revenue-exceeds-annual-target-by-rs-243-5-billion/"
+   "url": "https://www.dailymirror.lk/breaking-news/Defence-Ministry-blacklists-three-more-individuals-over-alleged-terrorism-links/108-357893"
   },
   {
    "section": "Politics & Government",
-   "headline": "PPP Bill provisions challenged in Supreme Court",
-   "summary": "Transparency International says parts of the bill weaken transparency and oversight.",
+   "headline": "Bribery complaints against Deputy Minister Senaratne",
+   "summary": "Complaints allege conflicts of interest; two senior Health officials are also named.",
    "sources": [
-    "Daily News"
+    "Daily Mirror"
    ],
-   "url": "https://dailynews.lk/2026/12/22/breaking-news/1058690/provisions-of-public-private-partnership-bill-challenged-in-sc/"
+   "url": "https://www.dailymirror.lk/breaking-news/Two-corruption-complaints-filed-with-Bribery-Commission-against-Deputy-Minister-Health-officials/108-357910"
   },
   {
    "section": "Politics & Government",
-   "headline": "State to take over 50 estate hospitals",
-   "summary": "Health Ministry plans to bring them under government control as rural hospitals.",
+   "headline": "Indian panel affirms Katchatheevu is on SL side",
+   "summary": "Parliamentary report backs the 1974/76 boundary pacts, though the issue remains in India's top court.",
    "sources": [
     "Newsfirst"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/22/government-to-take-over-50-estate-hospitals"
+   "url": "https://english.newsfirst.lk/2026/12/22/katchatheevu-india-stands-by-agreements-recognising-sri-lanka%e2%80%99s-maritime-boundary"
   },
   {
    "section": "Politics & Government",
-   "headline": "Editors' Guild backs RTI Commission independence",
-   "summary": "The Guild asked the Media Ministry to protect the Commission's independence.",
+   "headline": "Cabinet approves 15-storey CID headquarters",
+   "summary": "A new CID building is planned at Union Place, plus police housing in Slave Island.",
    "sources": [
+    "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/22/editors-guild-urges-media-ministry-to-safeguard-independence-of-rti-commission/"
+   "url": "https://www.newswire.lk/2026/12/22/cid-to-get-new-15-storey-headquarters-in-union-place/"
   },
   {
    "section": "Politics & Government",
-   "headline": "Foreign Minister holds talks with Rwanda",
-   "summary": "Vijitha Herath met Rwanda's development board CEO and sports minister on trade and tourism.",
-   "sources": [
-    "Newsfirst",
-    "Newswire"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/22/vijitha-herath-meets-rwanda-development-board-ceo"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Plans to narrow US$3.29bn trade gap with India",
-   "summary": "Minister Wasantha Samarasinghe welcomed revived trade and investment treaty talks.",
-   "sources": [
-    "Newswire",
-    "Daily News",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/22/minister-wasantha-outlines-plans-to-bridge-us-3-29-billion-trade-deficit-with-india/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "CEJ asks court to void 350MW LNG power deal",
-   "summary": "Writ filed against the Sahasdhanavi Kerawalapitiya plant's agreement and approvals.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/CEJ-seeks-to-annul-Sahasdhanavi-power-deal-on-350MW-LNG-project/108-357877"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Rupee weakens slightly against US dollar",
-   "summary": "Newswire reported a small depreciation in today's exchange rate.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/22/dollar-rate-today-sri-lankan-rupee-depreciates-slightly-against-usd-11/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "'Yathra' app launched for train passengers",
-   "summary": "Built by railway guards, it aims to cut uncertainty over train delays.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Can-Yathra-put-an-end-to-uncertainty-over-train-delays/108-357843"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Police fire at van in Kataragama",
-   "summary": "Six occupants held after driver ignored orders; sharp weapons found inside.",
-   "sources": [
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/22/police-open-fire-after-van-driver-ignores-orders-to-stop"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Dickoya hospital worker held over abuse of girl",
-   "summary": "A labourer was arrested over the alleged abuse of a schoolgirl.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Hospital-worker-held-over-alleged-abuse-of-schoolgirl/108-357875"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "5 Sri Lankans held in India over jewellery thefts",
-   "summary": "The five, on tourist visas, were arrested by Indian police.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/22/5-sri-lankans-on-tourist-visas-arrested-in-india-over-jewellery-thefts/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Six rescued from drowning in Hikkaduwa",
-   "summary": "Two foreign tourists were among those pulled from the sea.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/22/six-people-including-two-foreign-tourists-rescued-from-drowning-in-hikkaduwa/"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Unhealthy air quality in several provinces",
-   "summary": "The Central Environmental Authority reports poor air in multiple provinces.",
+   "headline": "President meets youth recovering from addiction",
+   "summary": "President visited a Pelmadulla centre and urged second chances for young people.",
    "sources": [
     "Newsfirst"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/22/air-quality-reaches-unhealthy-levels-across-several-provinces"
+   "url": "https://english.newsfirst.lk/2026/12/22/you-deserve-a-second-chance-president-meets-youth-battling-drug-addiction-in-pelmadulla"
   },
   {
-   "section": "Weather & Disasters",
-   "headline": "Fishing curbs lifted from Batticaloa to Matara",
-   "summary": "Coastal fishing restrictions eased even as deep-sea warnings remain.",
+   "section": "Economy & Business",
+   "headline": "US$24M Kolonnawa battery storage deal approved",
+   "summary": "Hayleys Fentons-led group wins ADB-backed 100 MW battery project from eight bidders.",
    "sources": [
+    "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/22/fishing-restrictions-lifted-in-coastal-areas-from-batticaloa-to-matara/"
+   "url": "https://www.newswire.lk/2026/12/22/usd-24m-contract-awarded-for-100-mw-battery-storage-system-in-kolonnawa/"
   },
   {
-   "section": "Weather & Disasters",
-   "headline": "Study warns of rising sea-level threat to coast",
-   "summary": "New research points to growing vulnerability along Sri Lanka's coastline.",
+   "section": "Economy & Business",
+   "headline": "Chinese mint to supply 425 million coins",
+   "summary": "Shenyang Mint wins a EUR 6.4M deal for Rs.10, 5, 2 and 1 coins for 2026-28.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/22/chinese-firm-awarded-contract-to-supply-425-million-coins-to-sri-lanka/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "CAA warns of Rs.100,000 fine for water overcharging",
+   "summary": "Consumer authority also targets roadside eateries exploiting bus passengers.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lankas-coastline-faces-rising-sea-level-threat/108-357876"
+   "url": "https://www.dailymirror.lk/breaking-news/Rs-100-000-minimum-fine-for-overcharging-on-bottled-water-CAA-warns/108-357890"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Colombo stocks close lower in holiday lull",
+   "summary": "Indices ended in the red as investor activity stayed thin before the holidays.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/business-news/Indices-close-in-red/273-357866"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Man held over airport bomb threat call",
+   "summary": "A Maharagama phone shop owner was arrested over a hoax threat to the airport.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Maharagama-phone-exchange-owner-arrested-over-airport-bomb-threat/108-357878"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "CID probes alleged fake Airbus A320 pilot licence",
+   "summary": "Investigators are examining a licence suspected to be fraudulent.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/22/cid-launches-probe-into-alleged-fraudulent-airbus-a320-pilot-licence/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Prison escapee recaptured in Borella after 2 years",
+   "summary": "Police re-arrested a man who had been on the run since escaping custody.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/22/prison-escapees-two-year-freedom-ends-in-borella/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Dengue cases top 121,000 with 87 deaths in 2026",
+   "summary": "Western Province accounts for over half of cases, led by Gampaha and Colombo.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/22/dengue-cases-pass-121000-deaths-reach-87-so-far-in-2026/"
   },
   {
    "section": "Sports",
-   "headline": "SL seek first T20I series win in India since 2009",
-   "summary": "Kusal Mendis backs a young squad for the series against India.",
+   "headline": "Colombo FC stay unbeaten with late win over Red Star",
+   "summary": "Colombo FC came from behind late on to keep their unbeaten run going.",
    "sources": [
-    "Daily News",
     "Daily Mirror"
    ],
-   "url": "https://dailynews.lk/2026/12/22/sports/1058613/sl-out-to-end-17-year-t-20-series-victory-drought-in-india/"
+   "url": "https://www.dailymirror.lk/sports/Unbeaten-Colombo-FC-stage-late-comeback-to-beat-Red-Star/244-357891"
   },
   {
    "section": "Sports",
-   "headline": "Panadura Sumangala crush S. Thomas' by an innings",
-   "summary": "Sumangala won by an innings and 61 runs in schools cricket.",
+   "headline": "HNB win netball title for sixth year running",
+   "summary": "HNB retained the netball crown, extending their title run to six straight years.",
    "sources": [
-    "Daily News"
+    "Daily Mirror"
    ],
-   "url": "https://dailynews.lk/2026/12/22/sports/1058615/panadura-sumangala-thrashes-strong-thomians-by-innings-and-61-runs/"
+   "url": "https://www.dailymirror.lk/sports/HNB-netball-champs-for-six-years-running/244-357887"
   },
   {
    "section": "International",
-   "headline": "Bangladesh clash toll at 8; Hasina hints at return",
-   "summary": "Hasina says she may return Dec 25-27 as Dhaka tightens security.",
-   "sources": [
-    "Newsfirst",
-    "Daily News"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/22/sheikh-hasina-says-she-could-return-to-bangladesh-between-december-25-and-27"
-  },
-  {
-   "section": "International",
-   "headline": "Iran says it targeted US Patriot system in Kuwait",
-   "summary": "Iran's Revolutionary Guard claimed a strike on a US air base missile defence system.",
-   "sources": [
-    "Daily News"
-   ],
-   "url": "https://dailynews.lk/2026/12/22/breaking-news/1058707/iran-targets-us-patriot-missile-defence-system-at-kuwait-air-base/"
-  },
-  {
-   "section": "International",
-   "headline": "UN Council backs Pollard as interim Secretary-General",
-   "summary": "Catherine Pollard was recommended as caretaker head of the UN.",
+   "headline": "India bars foreigners from joining protests",
+   "summary": "New rule covers OCI cardholders too; violators may be refused entry or stay.",
    "sources": [
     "Newsfirst"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/22/security-council-recommends-catherine-pollard-as-caretaker-un-secretary-general"
+   "url": "https://english.newsfirst.lk/2026/12/22/india-bans-foreigners-from-joining-anti-government-protests"
   },
   {
    "section": "International",
-   "headline": "US Congress passes AI chip export curbs",
-   "summary": "The law follows a scandal involving Nvidia chips.",
+   "headline": "Trump and Israel's Eisenkot to hold first talks",
+   "summary": "Leaders are set to discuss Iran, Gaza and Syria in their first meeting.",
    "sources": [
-    "Newsfirst"
+    "Daily Mirror"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/22/us-congress-passes-ai-chip-export-restrictions-in-wake-of-nvidia-scandal"
+   "url": "https://www.dailymirror.lk/international/Trump-and-Eisenkot-to-discuss-Iran-Gaza-and-Syria-in-first-face-to-face-talks/107-357913"
   }
  ]
 }

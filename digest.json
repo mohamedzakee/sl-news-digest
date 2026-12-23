@@ -1,217 +1,29 @@
-{
- "generatedAt": 1798007602647,
- "generatedAtText": "Wed 23 Dec 2026, 12:03 PM",
+{"generatedAt": 1798025591454,
+ "generatedAtText": "Wed 23 Dec 2026, 5:03 PM",
  "status": "Couldn't read: Daily News",
  "items": [
-  {
-   "section": "Top stories",
-   "headline": "SriLankan cabin crew begin union action",
-   "summary": "Over 1,000 flight attendants started action over pay cuts, rosters and layovers, warning of disruption.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/23/srilankan-airlines-cabin-crew-launch-tu-action-over-4-issues-warn-of-possible-disruptions/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Amber alert for strong winds and rough seas",
-   "summary": "Low-pressure area in SW Bay of Bengal may bring 55-60 km/h winds; it is expected to weaken slowly.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror",
-    "Newsfirst"
-   ],
-   "url": "https://www.newswire.lk/2026/12/23/low-pressure-area-amber-advisory-issued-for-strong-winds-and-rough-seas/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Rooftop solar cut off until Dec 27",
-   "summary": "100-500 kW rooftop solar systems will be temporarily disconnected over the Christmas low-demand period.",
-   "sources": [
-    "Newswire",
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/23/rooftop-solar-systems-100-kw500-kw-to-be-temporarily-disconnected-for-christmas"
-  },
-  {
-   "section": "Top stories",
-   "headline": "India-SL land bridge study gets nod",
-   "summary": "An Indian parliamentary panel says a pre-feasibility study of the proposed 30 km land bridge is approved.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/top-story/Govt-gives-go-ahead-for-feasibility-study/155-357937"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Health Minister denies 15.6m-record leak",
-   "summary": "Dr. Nalinda Jayathissa said the ministry holds no data on the scale a hacker claimed to have stolen.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Health-Minister-rejects-claims-of-15-6-mn-records-leaked-from-ministry-website/108-357947"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Sri Lanka and Rwanda sign two agreements",
-   "summary": "FM Vijitha Herath signed a diplomatic visa waiver and a consultation mechanism in Kigali.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/23/sri-lanka-and-rwanda-sign-two-key-agreements-during-minister-vijitha-herath%e2%80%99s-historic-visit"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Indian report backs SL on Katchatheevu",
-   "summary": "An Indian parliamentary report reaffirms that Katchatheevu island belongs to Sri Lanka.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/23/indian-parliamentary-report-reaffirms-katchatheevu-belongs-to-sri-lanka/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Sajith: no government plan for El Niño",
-   "summary": "The Opposition Leader says the government has no plan for the expected strong El Niño.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/23/el-nino-threat-sajith-says-govt-has-no-plan/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Music to be banned on SLTB buses from 2027",
-   "summary": "The Transport Minister says music and unnecessary noise will not be allowed on state buses.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/23/no-music-or-unnecessary-noise-on-sltb-buses-from-2027-transport-minister/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "CAA sues 2,000 traders after festive raids",
-   "summary": "The Consumer Affairs Authority filed cases against about 2,000 shops for consumer-law violations.",
-   "sources": [
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/23/2-000-traders-face-legal-action-over-festive-season-violations"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Consultant sought for rail electrification",
-   "summary": "Sri Lanka invited bids from consultancy firms for a multi-billion-rupee railway electrification project.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-seeks-international-consultant-for-Rs-billions-worth-railway-electrification-project/108-357946"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "50 live revolver rounds found in Colombo",
-   "summary": "A theft suspect arrested in Kompannavidiya was found holding 50 live revolver rounds.",
-   "sources": [
-    "Newswire",
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/23/50-live-revolver-rounds-seized-in-kompannavidiya-suspect-arrested"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Panel to probe Jaffna Museum theft",
-   "summary": "The Archaeology Department appointed a committee to investigate artefacts stolen from the Jaffna Museum.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/23/committee-appointed-to-investigate-jaffna-museum-artifact-theft"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Sri Pada season begins on Unduvap Poya",
-   "summary": "The pilgrimage season opened with the year's last Poya; extra trains and buses are running.",
-   "sources": [
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/23/unduvap-poya-day-sri-pada-pilgrimage-season-begins"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Two tourists rescued at Hikkaduwa",
-   "summary": "An Indian and a Russian national were rescued from drowning off Hikkaduwa.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/23/indian-and-russian-nationals-rescued-from-drowning-in-hikkaduwa/"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Showers in Uva and Eastern provinces",
-   "summary": "Showers are expected in several areas today, mainly in the Uva and Eastern provinces.",
-   "sources": [
-    "Newswire",
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/23/showers-expected-in-uva-and-eastern-provinces-today"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Somawathiya-Sungawila road reopened",
-   "summary": "The flood-hit Polonnaruwa road reopened to all vehicles from 7 a.m.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Somawathiya-Sungawila-road-reopened-to-all-vehicles/108-357933"
-  },
-  {
-   "section": "Sports",
-   "headline": "India beat Sri Lanka in 1st T20I",
-   "summary": "Axar Patel took 4/26 as India chased 168 in Rajkot; Kamindu Mendis made 58 off 26 balls.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/India-overpower-Sri-Lanka-to-take-1-0-T20I-lead/108-357925"
-  },
-  {
-   "section": "Sports",
-   "headline": "New Cricket Act to be re-gazetted",
-   "summary": "The law will be gazetted again with amendments proposed by former cricketers.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/23/new-cricket-act-to-be-re-gazetted-with-amendments-proposed-by-veteran-cricketers/"
-  },
-  {
-   "section": "International",
-   "headline": "Clint Eastwood dies at 96",
-   "summary": "The Hollywood actor and director has died, aged 96.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/23/hollywood-legend-clint-eastwood-dies-at-96"
-  },
-  {
-   "section": "International",
-   "headline": "Six Maradona medics found guilty",
-   "summary": "An Argentine court found six members of his medical team responsible for his 2020 death.",
-   "sources": [
-    "Newsfirst",
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/23/six-members-of-maradona-s-medical-team-guilty-of-contributing-to-his-death"
-  },
-  {
-   "section": "International",
-   "headline": "Trump: no immediate plan on Iran",
-   "summary": "Trump said this after first talks with Israeli PM Eisenkot at Mar-a-Lago.",
-   "sources": [
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/23/trump-meets-israel%e2%80%99s-eisenkot-says-he-has-%e2%80%98no-immediate-plan%e2%80%99-on-iran"
-  }
- ]
-}
+  {"section": "Top stories", "headline": "PM urges faster housing for Ditwah victims", "summary": "Rebuilding task force told to clear land issues and speed up homes for cyclone-displaced families.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/23/prime-minister-calls-for-faster-housing-and-resettlement-for-ditwah-victims"},
+  {"section": "Top stories", "headline": "Easter probe: 15 phones seized from Army officer", "summary": "CID sent phones and SIMs to forensics; officer is accused of giving T-56 rifles to NTJ in 2018.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/23/easter-attack-probe-15-phones-six-sim-cards-seized-from-army-officer%e2%80%99s-home"},
+  {"section": "Top stories", "headline": "Cabin crew start work-to-rule; airline says talks on", "summary": "Union seeks pay-cut reversal and fair rosters; SriLankan says service not yet affected.", "sources": ["Newsfirst", "Daily Mirror", "Newswire"], "url": "https://english.newsfirst.lk/2026/12/23/srilankan-airlines-cabin-crew-launch-work-to-rule-action-over-pay-and-roster-disputes"},
+  {"section": "Top stories", "headline": "2026 O/L results due before New Year", "summary": "Results of the 2026 O/L exam are to be released before the Sinhala and Tamil New Year in April.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/23/2026-o-l-results-to-be-released-before-sinhala-and-tamil-new-year"},
+  {"section": "Top stories", "headline": "1,000 extra police for Western Province", "summary": "Police are deploying 1,000 more officers in the Western Province for the festive season.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/23/police-deploy-1000-extra-officers-in-western-province-during-festive-season/"},
+  {"section": "Politics & Government", "headline": "Canadian envoy meets Tilvin Silva", "summary": "Canada's High Commissioner praised the anti-corruption drive in talks at JVP headquarters.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Canadian-High-Commissioner-praises-anti-corruption-drive-in-talks-with-Tilvin-Silva/108-357972"},
+  {"section": "Politics & Government", "headline": "High-level Chinese delegation to visit", "summary": "China's ambassador told the JVP General Secretary a senior delegation will visit Sri Lanka.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/23/high-level-chinese-delegation-to-visit-sri-lanka-jvp-general-secretary/"},
+  {"section": "Politics & Government", "headline": "A/L certificates to be issued online only", "summary": "2026 A/L exam certificates will be issued exclusively through an online system.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/23/2026-a-l-exam-certificates-to-be-issued-exclusively-through-online-system/"},
+  {"section": "Politics & Government", "headline": "Talaimannar fishers want Navy action", "summary": "Fishermen demand the Navy act against Indian trawlers fishing in Talaimannar waters.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/23/fishermen-demand-navy-action-against-indian-fishing-vessels-in-talaimannar/"},
+  {"section": "Economy & Business", "headline": "SL seeks balanced gains in India FTA talks", "summary": "Talks to upgrade the 1998 FTA resumed; SL exports ~$1bn to India but imports over $4bn.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-seeks-balanced-trade-gains-as-India-FTA-renegotiations-resume/108-357967"},
+  {"section": "Economy & Business", "headline": "Rs. 72bn Samurdhi microfinance loans in 2027", "summary": "Samurdhi banks will lend Rs. 72 billion next year; staff told to stay free of politics.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Govt-to-provide-Rs-72-billion-in-Samurdhi-microfinance-loans-in-2027/108-357958"},
+  {"section": "Economy & Business", "headline": "Lankem buys Koggala factory to double paint", "summary": "Lankem is acquiring a Koggala factory to double its paint production capacity.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/business-247/Lankem-moves-to-double-paint-production-with-Koggala-factory-acquisition/395-357971"},
+  {"section": "Economy & Business", "headline": "Motorist awarded Rs. 85,000 by CAA", "summary": "A service centre must pay after seven failed repair visits, the CAA ruled.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Consumer-wins-Rs-85-000-after-repeated-repair-failures/108-357960"},
+  {"section": "Local / Crime & Courts", "headline": "7 students hurt in Labuduwa institute clash", "summary": "First- and second-year IT students fought in Galle; seven were taken to Karapitiya Hospital.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/23/7-students-hospitalized-following-clash-at-labuduwa-advanced-technological-institute/"},
+  {"section": "Local / Crime & Courts", "headline": "Police saved 206 from drowning in 2026", "summary": "Police rescued 206 people from drowning this year, 106 of them foreigners.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/23/sri-lanka-police-rescue-206-from-drowning-in-2026-including-106-foreigners/"},
+  {"section": "Local / Crime & Courts", "headline": "New tree scorpion species discovered", "summary": "Scientists found a new scorpion species, the first addition to its genus in 128 years.", "sources": ["Newsfirst", "Newswire"], "url": "https://english.newsfirst.lk/2026/12/23/hidden-for-128-years-sri-lankan-scientists-discover-new-%e2%80%98elegant-tree-scorpion%e2%80%99"},
+  {"section": "Local / Crime & Courts", "headline": "Kalagedihena–Veyangoda road closures Dec 24-26", "summary": "The road will face temporary closures over three days from December 24.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/KalagedihenaVeyangoda-road-to-face-temporary-closures-from-Dec-24-to-26/108-357940"},
+  {"section": "Weather & Disasters", "headline": "Bay of Bengal low to weaken gradually", "summary": "The Met Department expects the low-pressure area to weaken over the next few days.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Low-pressure-system-over-Bay-of-Bengal-to-weaken-gradually/108-357948"},
+  {"section": "Sports", "headline": "England to tour Pakistan instead of SL", "summary": "England's switch of tour from Sri Lanka to Pakistan has frustrated travelling fans.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/23/england-to-tour-pakistan-instead-of-sri-lanka-frustrating-barmy-army/"},
+  {"section": "Sports", "headline": "Rs. 80m Navinna sports ground opened", "summary": "The new Navinna public sports ground, built for Rs. 80 million, is now open to the public.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/23/rs-80-million-navinna-public-sports-ground-opened-to-the-public/"},
+  {"section": "Sports", "headline": "NBA awards franchise to Las Vegas", "summary": "Las Vegas will get an NBA expansion team joining for the 2029-30 season.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/23/nba-awards-expansion-franchise-to-las-vegas-which-will-join-for-2029-30-season"},
+  {"section": "International", "headline": "Pakistani airstrike in Afghanistan kills 12", "summary": "The Taliban government says a Pakistani airstrike killed 12 people.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Pakistani-airstrike-in-Afghanistan-kills-12-Taliban-government-says/108-357957"},
+  {"section": "International", "headline": "Spain upholds Rubiales 'kiss' conviction", "summary": "Spain's Supreme Court upheld the ex-football chief's conviction.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Spanish-Supreme-Court-upholds-ex-football-chief-Rubiales-kiss-conviction/108-357927"},
+  {"section": "International", "headline": "NASA's Odyssey sends final Mars images", "summary": "The orbiter beamed back its last images as its 25-year mission ended.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/23/nasa-s-odyssey-beams-back-final-mars-images-after-25-year-mission-ends"}
+ ]}

@@ -1,29 +1,117 @@
-{"generatedAt": 1798025591454,
- "generatedAtText": "Wed 23 Dec 2026, 5:03 PM",
+{
+ "generatedAt": 1798043594429,
+ "generatedAtText": "Wed 23 Dec 2026, 10:03 PM",
  "status": "Couldn't read: Daily News",
  "items": [
-  {"section": "Top stories", "headline": "PM urges faster housing for Ditwah victims", "summary": "Rebuilding task force told to clear land issues and speed up homes for cyclone-displaced families.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/23/prime-minister-calls-for-faster-housing-and-resettlement-for-ditwah-victims"},
-  {"section": "Top stories", "headline": "Easter probe: 15 phones seized from Army officer", "summary": "CID sent phones and SIMs to forensics; officer is accused of giving T-56 rifles to NTJ in 2018.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/23/easter-attack-probe-15-phones-six-sim-cards-seized-from-army-officer%e2%80%99s-home"},
-  {"section": "Top stories", "headline": "Cabin crew start work-to-rule; airline says talks on", "summary": "Union seeks pay-cut reversal and fair rosters; SriLankan says service not yet affected.", "sources": ["Newsfirst", "Daily Mirror", "Newswire"], "url": "https://english.newsfirst.lk/2026/12/23/srilankan-airlines-cabin-crew-launch-work-to-rule-action-over-pay-and-roster-disputes"},
-  {"section": "Top stories", "headline": "2026 O/L results due before New Year", "summary": "Results of the 2026 O/L exam are to be released before the Sinhala and Tamil New Year in April.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/23/2026-o-l-results-to-be-released-before-sinhala-and-tamil-new-year"},
-  {"section": "Top stories", "headline": "1,000 extra police for Western Province", "summary": "Police are deploying 1,000 more officers in the Western Province for the festive season.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/23/police-deploy-1000-extra-officers-in-western-province-during-festive-season/"},
-  {"section": "Politics & Government", "headline": "Canadian envoy meets Tilvin Silva", "summary": "Canada's High Commissioner praised the anti-corruption drive in talks at JVP headquarters.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Canadian-High-Commissioner-praises-anti-corruption-drive-in-talks-with-Tilvin-Silva/108-357972"},
-  {"section": "Politics & Government", "headline": "High-level Chinese delegation to visit", "summary": "China's ambassador told the JVP General Secretary a senior delegation will visit Sri Lanka.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/23/high-level-chinese-delegation-to-visit-sri-lanka-jvp-general-secretary/"},
-  {"section": "Politics & Government", "headline": "A/L certificates to be issued online only", "summary": "2026 A/L exam certificates will be issued exclusively through an online system.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/23/2026-a-l-exam-certificates-to-be-issued-exclusively-through-online-system/"},
-  {"section": "Politics & Government", "headline": "Talaimannar fishers want Navy action", "summary": "Fishermen demand the Navy act against Indian trawlers fishing in Talaimannar waters.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/23/fishermen-demand-navy-action-against-indian-fishing-vessels-in-talaimannar/"},
-  {"section": "Economy & Business", "headline": "SL seeks balanced gains in India FTA talks", "summary": "Talks to upgrade the 1998 FTA resumed; SL exports ~$1bn to India but imports over $4bn.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-seeks-balanced-trade-gains-as-India-FTA-renegotiations-resume/108-357967"},
-  {"section": "Economy & Business", "headline": "Rs. 72bn Samurdhi microfinance loans in 2027", "summary": "Samurdhi banks will lend Rs. 72 billion next year; staff told to stay free of politics.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Govt-to-provide-Rs-72-billion-in-Samurdhi-microfinance-loans-in-2027/108-357958"},
-  {"section": "Economy & Business", "headline": "Lankem buys Koggala factory to double paint", "summary": "Lankem is acquiring a Koggala factory to double its paint production capacity.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/business-247/Lankem-moves-to-double-paint-production-with-Koggala-factory-acquisition/395-357971"},
-  {"section": "Economy & Business", "headline": "Motorist awarded Rs. 85,000 by CAA", "summary": "A service centre must pay after seven failed repair visits, the CAA ruled.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Consumer-wins-Rs-85-000-after-repeated-repair-failures/108-357960"},
-  {"section": "Local / Crime & Courts", "headline": "7 students hurt in Labuduwa institute clash", "summary": "First- and second-year IT students fought in Galle; seven were taken to Karapitiya Hospital.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/23/7-students-hospitalized-following-clash-at-labuduwa-advanced-technological-institute/"},
-  {"section": "Local / Crime & Courts", "headline": "Police saved 206 from drowning in 2026", "summary": "Police rescued 206 people from drowning this year, 106 of them foreigners.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/23/sri-lanka-police-rescue-206-from-drowning-in-2026-including-106-foreigners/"},
-  {"section": "Local / Crime & Courts", "headline": "New tree scorpion species discovered", "summary": "Scientists found a new scorpion species, the first addition to its genus in 128 years.", "sources": ["Newsfirst", "Newswire"], "url": "https://english.newsfirst.lk/2026/12/23/hidden-for-128-years-sri-lankan-scientists-discover-new-%e2%80%98elegant-tree-scorpion%e2%80%99"},
-  {"section": "Local / Crime & Courts", "headline": "Kalagedihena–Veyangoda road closures Dec 24-26", "summary": "The road will face temporary closures over three days from December 24.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/KalagedihenaVeyangoda-road-to-face-temporary-closures-from-Dec-24-to-26/108-357940"},
-  {"section": "Weather & Disasters", "headline": "Bay of Bengal low to weaken gradually", "summary": "The Met Department expects the low-pressure area to weaken over the next few days.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Low-pressure-system-over-Bay-of-Bengal-to-weaken-gradually/108-357948"},
-  {"section": "Sports", "headline": "England to tour Pakistan instead of SL", "summary": "England's switch of tour from Sri Lanka to Pakistan has frustrated travelling fans.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/23/england-to-tour-pakistan-instead-of-sri-lanka-frustrating-barmy-army/"},
-  {"section": "Sports", "headline": "Rs. 80m Navinna sports ground opened", "summary": "The new Navinna public sports ground, built for Rs. 80 million, is now open to the public.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/23/rs-80-million-navinna-public-sports-ground-opened-to-the-public/"},
-  {"section": "Sports", "headline": "NBA awards franchise to Las Vegas", "summary": "Las Vegas will get an NBA expansion team joining for the 2029-30 season.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/23/nba-awards-expansion-franchise-to-las-vegas-which-will-join-for-2029-30-season"},
-  {"section": "International", "headline": "Pakistani airstrike in Afghanistan kills 12", "summary": "The Taliban government says a Pakistani airstrike killed 12 people.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Pakistani-airstrike-in-Afghanistan-kills-12-Taliban-government-says/108-357957"},
-  {"section": "International", "headline": "Spain upholds Rubiales 'kiss' conviction", "summary": "Spain's Supreme Court upheld the ex-football chief's conviction.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Spanish-Supreme-Court-upholds-ex-football-chief-Rubiales-kiss-conviction/108-357927"},
-  {"section": "International", "headline": "NASA's Odyssey sends final Mars images", "summary": "The orbiter beamed back its last images as its 25-year mission ended.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/23/nasa-s-odyssey-beams-back-final-mars-images-after-25-year-mission-ends"}
- ]}
+  {
+   "section": "Top stories",
+   "headline": "SL, Pakistan to jointly fight terror, drugs, cybercrime",
+   "summary": "A new joint working group of agency heads will lead the security cooperation agreed in Islamabad.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/23/sri-lanka-pakistan-agree-to-jointly-tackle-terrorism-drug-trafficking-and-cybercrime/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Litro to release 800,000 gas cylinders by Dec 30",
+   "summary": "Litro will issue about 90,000 cylinders a day to ease a shortage caused by cyclone-delayed LPG ships.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Litro-plans-to-release-800-000-gas-cylinders-by-December-30/108-357976"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Laugfs says gas supply secured to end of January",
+   "summary": "Laugfs holds over 6,500 tonnes in stock, and another 3,500 tonnes arrive in mid-January.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/23/laugfs-gas-says-supplies-secured-until-end-of-january-2027/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Easter probe: Lt Col accused of arming NTJ in 2018",
+   "summary": "CID alleges the arrested camp commander passed three T-56 rifles to NTJ; he is held on a 90-day order.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/23/did-an-active-army-officer-arm-zahran%e2%80%99s-network-lt-colonel-lands-in-easter-sunday-probe"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Special Colombo traffic plan for Christmas, New Year",
+   "summary": "Police traffic measures will cover Colombo and Galle Face on December 24, 25 and 31.",
+   "sources": [
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/23/special-traffic-plan-for-colombo-during-christmas-and-new-year-celebrations"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Anil Jasinghe runs for WHO South-East Asia chief",
+   "summary": "The health secretary is one of four candidates; WHO nominates the new regional director on January 23.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/23/dr-anil-jasinghe-contests-who-south-east-asia-top-role/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Mahinda Rajapaksa hosts farewell for Indian envoy",
+   "summary": "The former president held a farewell dinner for outgoing Indian High Commissioner Santosh Jha.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Mahinda-Rajapaksa-hosts-farewell-dinner-for-outgoing-Indian-High-Commissioner/108-357978"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "CAA seizes 80+ tonnes of unfit rice and lentils",
+   "summary": "In a Peliyagoda warehouse raid, the CAA found spoiled or mislabelled stock kept in unsanitary conditions.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/23/caa-seizes-over-80-tonnes-of-unfit-rice-and-lentils-in-peliyagoda/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "421 forged seals and fake IDs found in Negombo",
+   "summary": "A 51-year-old businessman was arrested; he is due before the Negombo Magistrate.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/23/police-raid-uncovers-421-forged-seals-and-fake-ids-in-negombo/"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Rare supermoon on Unduvap Poya tonight",
+   "summary": "Tonight's full moon will look about 14% larger and 30% brighter than an average full moon.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/23/sri-lanka-set-for-rare-supermoon-tonight/"
+  },
+  {
+   "section": "Sports",
+   "headline": "India's Naman Dhir fined over Kamindu send-off",
+   "summary": "Dhir lost 15% of his match fee and got a demerit point over the first T20I in Rajkot.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/23/indias-naman-dhir-fined-over-kamindu-mendis-incident/"
+  },
+  {
+   "section": "Sports",
+   "headline": "UAE sailor wins Optimist title in Colombo",
+   "summary": "13-year-old Jean-Luc Herve won the Asian & Oceanian Optimist title at Port City; 21 nations took part.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/latest-news/Sri-Lanka-hosts-Asian-Oceanian-Optimist-Championship-as-UAE-sailor-makes-history/342-357973"
+  }
+ ]
+}

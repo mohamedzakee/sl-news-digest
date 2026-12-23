@@ -1,145 +1,217 @@
 {
- "generatedAt": 1797957202670,
- "generatedAtText": "Tue 22 Dec 2026, 10:03 PM",
- "status": "Daily News site blocked; used search results",
+ "generatedAt": 1798007602647,
+ "generatedAtText": "Wed 23 Dec 2026, 12:03 PM",
+ "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "Cabinet extends Ditwah rent allowance to March",
-   "summary": "Families displaced by Cyclone Ditwah keep their Rs. 25,000 monthly rent aid until March 2027.",
+   "headline": "SriLankan cabin crew begin union action",
+   "summary": "Over 1,000 flight attendants started action over pay cuts, rosters and layovers, warning of disruption.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/23/srilankan-airlines-cabin-crew-launch-tu-action-over-4-issues-warn-of-possible-disruptions/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Amber alert for strong winds and rough seas",
+   "summary": "Low-pressure area in SW Bay of Bengal may bring 55-60 km/h winds; it is expected to weaken slowly.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror",
+    "Newsfirst"
+   ],
+   "url": "https://www.newswire.lk/2026/12/23/low-pressure-area-amber-advisory-issued-for-strong-winds-and-rough-seas/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Rooftop solar cut off until Dec 27",
+   "summary": "100-500 kW rooftop solar systems will be temporarily disconnected over the Christmas low-demand period.",
+   "sources": [
+    "Newswire",
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/23/rooftop-solar-systems-100-kw500-kw-to-be-temporarily-disconnected-for-christmas"
+  },
+  {
+   "section": "Top stories",
+   "headline": "India-SL land bridge study gets nod",
+   "summary": "An Indian parliamentary panel says a pre-feasibility study of the proposed 30 km land bridge is approved.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/top-story/Govt-gives-go-ahead-for-feasibility-study/155-357937"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Health Minister denies 15.6m-record leak",
+   "summary": "Dr. Nalinda Jayathissa said the ministry holds no data on the scale a hacker claimed to have stolen.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Health-Minister-rejects-claims-of-15-6-mn-records-leaked-from-ministry-website/108-357947"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Sri Lanka and Rwanda sign two agreements",
+   "summary": "FM Vijitha Herath signed a diplomatic visa waiver and a consultation mechanism in Kigali.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/23/sri-lanka-and-rwanda-sign-two-key-agreements-during-minister-vijitha-herath%e2%80%99s-historic-visit"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Indian report backs SL on Katchatheevu",
+   "summary": "An Indian parliamentary report reaffirms that Katchatheevu island belongs to Sri Lanka.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/22/ditwah-rent-allowance-extended-until-march-2027/"
+   "url": "https://www.newswire.lk/2026/12/23/indian-parliamentary-report-reaffirms-katchatheevu-belongs-to-sri-lanka/"
   },
   {
-   "section": "Top stories",
-   "headline": "Grenade blast kills father in Kebithigollewa",
-   "summary": "A grenade children found in a tank exploded at a shelter, killing their father and injuring three.",
+   "section": "Politics & Government",
+   "headline": "Sajith: no government plan for El Niño",
+   "summary": "The Opposition Leader says the government has no plan for the expected strong El Niño.",
    "sources": [
-    "Newswire",
-    "Daily Mirror"
+    "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Father-killed-three-injured-in-hand-grenade-explosion-in-Kebithigollewa/108-357919"
+   "url": "https://www.newswire.lk/2026/12/23/el-nino-threat-sajith-says-govt-has-no-plan/"
   },
   {
-   "section": "Top stories",
-   "headline": "Q1 2027 power tariff proposal sent to PUCSL",
-   "summary": "The NSO filed its January–March 2027 tariff revision; PUCSL will review it before deciding.",
+   "section": "Politics & Government",
+   "headline": "Music to be banned on SLTB buses from 2027",
+   "summary": "The Transport Minister says music and unnecessary noise will not be allowed on state buses.",
    "sources": [
-    "Daily Mirror"
+    "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/NSO-submits-first-quarter-2027-electricity-tariff-revision-proposal-to-PUCSL/108-357923"
+   "url": "https://www.newswire.lk/2026/12/23/no-music-or-unnecessary-noise-on-sltb-buses-from-2027-transport-minister/"
   },
   {
-   "section": "Top stories",
-   "headline": "Litro blames gas shortage on delayed shipments",
-   "summary": "Storm-delayed cargoes and festive demand caused the LPG shortage; Litro says supply recovers in January.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Litro-attributes-gas-shortage-to-shipment-delays-festive-demand/108-357918"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Arindam Bagchi named India's envoy to Sri Lanka",
-   "summary": "India appointed its Geneva UN envoy Arindam Bagchi as the next High Commissioner in Colombo.",
+   "section": "Economy & Business",
+   "headline": "CAA sues 2,000 traders after festive raids",
+   "summary": "The Consumer Affairs Authority filed cases against about 2,000 shops for consumer-law violations.",
    "sources": [
     "Newsfirst",
-    "Newswire"
+    "Daily Mirror"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/22/india-appoints-shri-arindam-bagchi-as-next-high-commissioner-to-sri-lanka"
+   "url": "https://english.newsfirst.lk/2026/12/23/2-000-traders-face-legal-action-over-festive-season-violations"
   },
   {
-   "section": "Politics & Government",
-   "headline": "PM reviews faster resettlement of Ditwah survivors",
-   "summary": "A task force chaired by the PM looked at land-release delays holding up new houses for displaced families.",
+   "section": "Economy & Business",
+   "headline": "Consultant sought for rail electrification",
+   "summary": "Sri Lanka invited bids from consultancy firms for a multi-billion-rupee railway electrification project.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/PM-chairs-talks-on-accelerating-resettlement-of-Ditwah-survivors/108-357922"
+   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-seeks-international-consultant-for-Rs-billions-worth-railway-electrification-project/108-357946"
   },
   {
-   "section": "Politics & Government",
-   "headline": "TISL challenges PPP Bill in Supreme Court",
-   "summary": "Transparency International Sri Lanka petitioned against several provisions of the PPP Bill.",
+   "section": "Local / Crime & Courts",
+   "headline": "50 live revolver rounds found in Colombo",
+   "summary": "A theft suspect arrested in Kompannavidiya was found holding 50 live revolver rounds.",
    "sources": [
-    "Daily News"
+    "Newswire",
+    "Newsfirst"
    ],
-   "url": "https://dailynews.lk/2026/12/22/breaking-news/1058690/provisions-of-public-private-partnership-bill-challenged-in-sc/"
+   "url": "https://english.newsfirst.lk/2026/12/23/50-live-revolver-rounds-seized-in-kompannavidiya-suspect-arrested"
   },
   {
-   "section": "Politics & Government",
-   "headline": "SLBFE counters shut on Dec 26; airport stays open",
-   "summary": "Bureau offices close for Christmas on Dec 26, but airport and Katunayake registration continue.",
+   "section": "Local / Crime & Courts",
+   "headline": "Panel to probe Jaffna Museum theft",
+   "summary": "The Archaeology Department appointed a committee to investigate artefacts stolen from the Jaffna Museum.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/23/committee-appointed-to-investigate-jaffna-museum-artifact-theft"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Sri Pada season begins on Unduvap Poya",
+   "summary": "The pilgrimage season opened with the year's last Poya; extra trains and buses are running.",
+   "sources": [
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/23/unduvap-poya-day-sri-pada-pilgrimage-season-begins"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Two tourists rescued at Hikkaduwa",
+   "summary": "An Indian and a Russian national were rescued from drowning off Hikkaduwa.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/22/slbfe-counters-to-close-on-december-26-bia-service-to-continue/"
+   "url": "https://www.newswire.lk/2026/12/23/indian-and-russian-nationals-rescued-from-drowning-in-hikkaduwa/"
   },
   {
-   "section": "Local / Crime & Courts",
-   "headline": "HRCSL summons police over attack on journalist",
-   "summary": "Four senior officers must explain on Dec 24 why 119 calls went unanswered during the Hana Ibrahim raid.",
+   "section": "Weather & Disasters",
+   "headline": "Showers in Uva and Eastern provinces",
+   "summary": "Showers are expected in several areas today, mainly in the Uva and Eastern provinces.",
    "sources": [
+    "Newswire",
     "Newsfirst"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/22/why-did-119-calls-go-unanswered-human-rights-commission-questions-police-over-journalist%e2%80%99s-attack"
+   "url": "https://english.newsfirst.lk/2026/12/23/showers-expected-in-uva-and-eastern-provinces-today"
   },
   {
-   "section": "Local / Crime & Courts",
-   "headline": "Suspect in Hana Ibrahim home invasion remanded",
-   "summary": "One of four masked intruders was identified by a relative and remanded; three are still sought.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/22/hana-ibrahim-home-invasion-suspect-identified-by-family-member"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Maskeliya bus driver had used drugs and alcohol",
-   "summary": "The minister said the driver in Sunday's crash that hurt nine had taken ICE, cannabis and alcohol.",
+   "section": "Weather & Disasters",
+   "headline": "Somawathiya-Sungawila road reopened",
+   "summary": "The flood-hit Polonnaruwa road reopened to all vehicles from 7 a.m.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Bus-crash-in-Maskeliya-Driver-had-used-ICE-cannabis-and-alcohol/108-357917"
+   "url": "https://www.dailymirror.lk/breaking-news/Somawathiya-Sungawila-road-reopened-to-all-vehicles/108-357933"
   },
   {
-   "section": "Local / Crime & Courts",
-   "headline": "Railway accidents killed 265 people in 2025",
-   "summary": "Most of the deaths were people hit by trains; 39 died at level crossings, the minister said.",
+   "section": "Sports",
+   "headline": "India beat Sri Lanka in 1st T20I",
+   "summary": "Axar Patel took 4/26 as India chased 168 in Rajkot; Kamindu Mendis made 58 off 26 balls.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/India-overpower-Sri-Lanka-to-take-1-0-T20I-lead/108-357925"
+  },
+  {
+   "section": "Sports",
+   "headline": "New Cricket Act to be re-gazetted",
+   "summary": "The law will be gazetted again with amendments proposed by former cricketers.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/22/railway-accidents-killed-265-in-sri-lanka-in-2025-transport-minister/"
+   "url": "https://www.newswire.lk/2026/12/23/new-cricket-act-to-be-re-gazetted-with-amendments-proposed-by-veteran-cricketers/"
   },
   {
-   "section": "Local / Crime & Courts",
-   "headline": "CERT warns of AI-made festive scams",
-   "summary": "Fake AI-generated prizes, lotteries and promotions are circulating online, Sri Lanka CERT warned.",
+   "section": "International",
+   "headline": "Clint Eastwood dies at 96",
+   "summary": "The Hollywood actor and director has died, aged 96.",
    "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/23/hollywood-legend-clint-eastwood-dies-at-96"
+  },
+  {
+   "section": "International",
+   "headline": "Six Maradona medics found guilty",
+   "summary": "An Argentine court found six members of his medical team responsible for his 2020 death.",
+   "sources": [
+    "Newsfirst",
+    "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/22/sri-lanka-cert-warns-of-ai-generated-festive-scams/"
+   "url": "https://english.newsfirst.lk/2026/12/23/six-members-of-maradona-s-medical-team-guilty-of-contributing-to-his-death"
   },
   {
-   "section": "Weather & Disasters",
-   "headline": "WMO: strongest El Niño since 1950 peaks in January",
-   "summary": "El Niño will stay very strong for three months, with drought, floods and heat lingering into 2027.",
+   "section": "International",
+   "headline": "Trump: no immediate plan on Iran",
+   "summary": "Trump said this after first talks with Israeli PM Eisenkot at Mar-a-Lago.",
    "sources": [
-    "Newswire"
+    "Newsfirst",
+    "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/22/strongest-el-nino-since-1950-set-to-peak-in-january-un-warns/"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Supermoon on Unduvap Poya, first in eight years",
-   "summary": "A supermoon will be visible on the night of Unduvap Poya, Wednesday 23 December.",
-   "sources": [
-    "Daily News"
-   ],
-   "url": "https://dailynews.lk/2026/12/22/local/1058694/super-moon-set-to-return-on-unduvap-poya-after-eight-years/"
+   "url": "https://english.newsfirst.lk/2026/12/23/trump-meets-israel%e2%80%99s-eisenkot-says-he-has-%e2%80%98no-immediate-plan%e2%80%99-on-iran"
   }
  ]
 }

@@ -1,26 +1,159 @@
-{"generatedAt": 1798093974478,
- "generatedAtText": "Thu 24 Dec 2026, 12:02 PM",
- "status": "Couldn't read: Daily News",
+{
+ "generatedAt": 1798111980153,
+ "generatedAtText": "Thu 24 Dec 2026, 5:03 PM",
+ "status": "",
  "items": [
-  {"section": "Top stories", "headline": "Gazette reshuffles duties of 13 ministries", "summary": "New gazette moves bodies such as the Cashew Corporation and Kidney Fund to other ministries.", "sources": ["Newswire", "Newsfirst", "Daily Mirror"], "url": "https://www.newswire.lk/2026/12/24/president-issues-gazette-revising-functions-and-institutions-under-13-ministries/"},
-  {"section": "Top stories", "headline": "Kohuwala shooting victim dies in hospital", "summary": "A 43-year-old three-wheeler driver shot by motorcycle gunmen died at Kalubowila; suspects sought.", "sources": ["Newswire", "Daily Mirror"], "url": "https://www.newswire.lk/2026/12/24/three-wheeler-driver-injured-in-kohuwala-shooting-dies/"},
-  {"section": "Top stories", "headline": "Sri Lanka, Pakistan form joint security group", "summary": "Interior ministries will jointly tackle drug smuggling, terrorism and cybercrime.", "sources": ["Newsfirst", "Newswire"], "url": "https://english.newsfirst.lk/2026/12/24/sri-lanka-and-pakistan-to-set-up-joint-security-group-to-fight-drugs-terrorism-and-cybercrime"},
-  {"section": "Top stories", "headline": "Ditwah victims get 26% off building materials", "summary": "Deal with the construction industry cuts prices of cement, sand and more for cyclone survivors.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/24/cyclone-ditwah-victims-to-get-26-discount-on-building-materials"},
-  {"section": "Top stories", "headline": "Heavy showers above 50 mm forecast today", "summary": "Western, Sabaragamuwa and Kandy, Nuwara Eliya, Galle, Matara districts may see heavy rain.", "sources": ["Newswire", "Newsfirst"], "url": "https://www.newswire.lk/2026/12/24/fairly-heavy-showers-above-50-mm-expected-in-several-areas/"},
-  {"section": "Politics & Government", "headline": "Opposition takes Speaker motion row to IPU, CPA", "summary": "MPs complain to global bodies after their no-confidence motion was dropped without debate.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/24/opposition-takes-speakers-no-confidence-motion-dispute-to-ipu-and-cpa/"},
-  {"section": "Politics & Government", "headline": "RTI body orders CC to reveal AG nominee votes", "summary": "Constitutional Council must disclose members' votes on the rejected Auditor General pick by Jan 18.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/RTI-Commission-orders-CC-to-reveal-members-votes-on-rejected-AG-nominee/108-357990"},
-  {"section": "Politics & Government", "headline": "ITAK concerned over UK talks on Tamil issues", "summary": "The party says little progress was made on Tamil issues during discussions in the UK.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/24/itak-raises-concerns-over-lack-of-progress-on-tamil-issues-in-uk-talks/"},
-  {"section": "Economy & Business", "headline": "Rupee slips slightly against US dollar", "summary": "Most banks quote the dollar a little higher, with selling rates around Rs. 337-338.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/24/dollar-rate-today-sri-lankan-rupee-depreciates-further-against-usd-7/"},
-  {"section": "Economy & Business", "headline": "Vegetable prices to stay high until February", "summary": "Traders blame months of rain; beans near Rs. 1,300 a kilo.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Vegetable-prices-to-remain-high-until-early-next-year-Traders/108-357989"},
-  {"section": "Economy & Business", "headline": "Litro, Laugfs pledge steady festive gas supply", "summary": "Both suppliers say there will be no gas shortage over Christmas and New Year.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/24/litro-and-laugfs-promise-uninterrupted-gas-for-christmas-and-new-year"},
-  {"section": "Local / Crime & Courts", "headline": "India seizes cocaine bound for Sri Lanka", "summary": "About 10 kg of cocaine was seized in Thoothukudi, Tamil Nadu; one suspect was arrested.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/24/india-seizes-rs-1-bn-worth-of-cocaine-destined-for-sri-lanka"},
-  {"section": "Local / Crime & Courts", "headline": "Over 12,000 social media accounts hacked", "summary": "Sri Lanka CERT also logged over 900 cyber fraud complaints this year.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/24/over-12-000-social-media-accounts-hacked-in-sri-lanka-this-year-cert-reveals"},
-  {"section": "Local / Crime & Courts", "headline": "Man stabbed to death in Borella warehouse", "summary": "Police are investigating a fatal stabbing inside a warehouse in Borella.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Man-stabbed-to-death-inside-Borella-warehouse/108-357981"},
-  {"section": "Local / Crime & Courts", "headline": "Hospital attendant found dead in Madu Ganga", "summary": "Police are probing the death, which they describe as suspicious.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/24/hospital-attendant-found-dead-in-madu-ganga-under-suspicious-circumstances/"},
-  {"section": "Weather & Disasters", "headline": "Rough seas likely as low-pressure area weakens", "summary": "Showers and 25-35 kmph winds are expected over coastal seas; seas may get rough in places.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/24/low-pressure-area-fairly-rough-seas-forecast-off-sri-lanka/"},
-  {"section": "Sports", "headline": "India eye 2-0 lead in Cuttack T20I today", "summary": "After losing the opener in Rajkot, Sri Lanka need a better bowling effort to level the series.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/headline/India-eye-2-0-lead-as-Sri-Lanka-seek-comeback-in-Cuttack/419-357992"},
-  {"section": "Sports", "headline": "Colombo FC, Upcountry Lions in title race", "summary": "Unbeaten Colombo FC lead the Super League Super Six, with three games left for each side.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/sports/Colombo-FC-and-Upcountry-Lions-battle-for-Super-League-title/244-358007"},
-  {"section": "International", "headline": "Catherine Pollard named UN caretaker chief", "summary": "She is the first woman to lead the UN, after members failed to agree on a permanent head.", "sources": ["Newsfirst", "Daily Mirror", "Newswire"], "url": "https://english.newsfirst.lk/2026/12/24/catherine-pollard-is-sworn-in-as-un-caretaker-secretary-general-she-is-the-first-woman-to-lead-the-un"},
-  {"section": "International", "headline": "Two-day Ukraine-Russia Christmas ceasefire begins", "summary": "A short holiday truce between Ukraine and Russia has come into effect.", "sources": ["Newsfirst", "Daily Mirror"], "url": "https://english.newsfirst.lk/2026/12/24/two-day-christmas-ceasefire-between-ukraine-and-russia-begins"},
-  {"section": "International", "headline": "Hasina to return to Bangladesh on Saturday", "summary": "Former PM Sheikh Hasina is set to travel back to Bangladesh by land.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/23/bangladesh-ex-pm-hasina-to-return-home-saturday-via-land"}
- ]}
+  {
+   "section": "Top stories",
+   "headline": "Govt denies land bridge talks with India",
+   "summary": "Cabinet spokesman says no talks were held and the idea dates from the Wickremesinghe era.",
+   "sources": [
+    "Newsfirst",
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/24/govt-rejects-india-land-bridge-talks-says-proposal-was-from-ranil-s-era"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Rs 45m in Badowita Asanka assets frozen",
+   "summary": "A Kesbewa house and Dehiwala land allegedly bought with drug money were frozen.",
+   "sources": [
+    "Newsfirst",
+    "Newswire"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/24/rs-45-million-in-assets-linked-to-badowita-asanka-frozen"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Amber lightning warning for 13 districts",
+   "summary": "Severe lightning alert covers Colombo, Gampaha, Galle and others until midnight tonight.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/24/weather-alert-amber-warning-issued-for-severe-lightning-in-13-districts/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Another part of Deegawapiya Stupa collapses",
+   "summary": "More of the ancient stupa gave way; the President has ordered prompt clearing and rebuilding.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/24/another-section-of-historic-deegawapiya-stupa-collapses/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "18,000 police on festive traffic duty",
+   "summary": "Police warn noisy, speeding biker groups and set a Galle Face traffic plan for 24, 25 and 31 Dec.",
+   "sources": [
+    "Newsfirst",
+    "Newswire"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/24/police-to-crack-down-on-reckless-motorcyclists-during-festive-season"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Sri Lanka, Rwanda sign two MoUs",
+   "summary": "Deals in Kigali waive visas for official passports and set up regular bilateral talks.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/24/sri-lanka-and-rwanda-sign-two-mous-agree-on-visa-exemptions-for-officials/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Arindam Bagchi named India's envoy",
+   "summary": "India picked its former deputy envoy in Colombo to succeed Santosh Jha as High Commissioner.",
+   "sources": [
+    "Daily News"
+   ],
+   "url": "https://dailynews.lk/2026/12/24/local/1059118/bagchi-named-as-indias-envoy-here/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "New police uniforms from next June",
+   "summary": "Sri Lanka Police will switch to a new uniform from June 2027.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/24/sri-lanka-to-introduce-new-police-uniforms-next-june"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "LPG ship arrives; Litro promises January supply",
+   "summary": "Litro expects about 54,000 t of gas in January, well above monthly demand; another ship due 28 Dec.",
+   "sources": [
+    "Newswire",
+    "Daily News"
+   ],
+   "url": "https://www.newswire.lk/2026/12/24/lpg-shipment-arrives-today-litro-assures-adequate-supplies-for-january/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "154 workers get tickets for Israel jobs",
+   "summary": "Workers bound for factory, restaurant, hotel and service jobs got tickets under a G2G scheme.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/24/154-sri-lankans-receive-air-tickets-for-jobs-in-israel/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Collect number plates by 31 January: DMT",
+   "summary": "Unclaimed vehicle number plates will be destroyed after the deadline.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/24/last-warning-dmt-to-destroy-unclaimed-vehicle-number-plates-after-january-31/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "CAA raids festive markets and bus stops",
+   "summary": "Consumer authority targeted overpricing at Welisara and Peliyagoda markets and bus halts.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/24/caa-conducts-festive-season-raids-at-welisara-and-peliyagoda-markets/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "11 drivers test positive for drugs",
+   "summary": "Surprise roadside drug tests at Galle Face caught 11 drivers.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/24/11-drivers-test-positive-for-narcotics-during-surprise-checks-at-galle-face/"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Up to 100 mm of rain on Christmas Day",
+   "summary": "Heavy showers are expected mainly in the East and parts of Central and North Central provinces.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/24/heavy-showers-of-up-to-100-mm-expected-in-several-areas-on-christmas-day/"
+  },
+  {
+   "section": "International",
+   "headline": "US and China extend trade truce",
+   "summary": "The two powers agreed to prolong their trade truce by six months.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/international/US-and-China-agree-to-extend-trade-truce-by-six-months/107-358013"
+  },
+  {
+   "section": "International",
+   "headline": "Myanmar army to pause offensive for Christmas",
+   "summary": "Myanmar's army-backed leader says military operations will stop for two days.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/24/myanmar-military-to-stop-offensive-for-two-days-for-christmas-army-backed-leader-says"
+  }
+ ]
+}

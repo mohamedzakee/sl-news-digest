@@ -1,159 +1,17 @@
-{
- "generatedAt": 1798111980153,
- "generatedAtText": "Thu 24 Dec 2026, 5:03 PM",
- "status": "",
+{"generatedAt": 1798129974241,
+ "generatedAtText": "Thu 24 Dec 2026, 10:03 PM",
+ "status": "Couldn't read: Daily News",
  "items": [
-  {
-   "section": "Top stories",
-   "headline": "Govt denies land bridge talks with India",
-   "summary": "Cabinet spokesman says no talks were held and the idea dates from the Wickremesinghe era.",
-   "sources": [
-    "Newsfirst",
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/24/govt-rejects-india-land-bridge-talks-says-proposal-was-from-ranil-s-era"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Rs 45m in Badowita Asanka assets frozen",
-   "summary": "A Kesbewa house and Dehiwala land allegedly bought with drug money were frozen.",
-   "sources": [
-    "Newsfirst",
-    "Newswire"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/24/rs-45-million-in-assets-linked-to-badowita-asanka-frozen"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Amber lightning warning for 13 districts",
-   "summary": "Severe lightning alert covers Colombo, Gampaha, Galle and others until midnight tonight.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/24/weather-alert-amber-warning-issued-for-severe-lightning-in-13-districts/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Another part of Deegawapiya Stupa collapses",
-   "summary": "More of the ancient stupa gave way; the President has ordered prompt clearing and rebuilding.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/24/another-section-of-historic-deegawapiya-stupa-collapses/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "18,000 police on festive traffic duty",
-   "summary": "Police warn noisy, speeding biker groups and set a Galle Face traffic plan for 24, 25 and 31 Dec.",
-   "sources": [
-    "Newsfirst",
-    "Newswire"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/24/police-to-crack-down-on-reckless-motorcyclists-during-festive-season"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Sri Lanka, Rwanda sign two MoUs",
-   "summary": "Deals in Kigali waive visas for official passports and set up regular bilateral talks.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/24/sri-lanka-and-rwanda-sign-two-mous-agree-on-visa-exemptions-for-officials/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Arindam Bagchi named India's envoy",
-   "summary": "India picked its former deputy envoy in Colombo to succeed Santosh Jha as High Commissioner.",
-   "sources": [
-    "Daily News"
-   ],
-   "url": "https://dailynews.lk/2026/12/24/local/1059118/bagchi-named-as-indias-envoy-here/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "New police uniforms from next June",
-   "summary": "Sri Lanka Police will switch to a new uniform from June 2027.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/24/sri-lanka-to-introduce-new-police-uniforms-next-june"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "LPG ship arrives; Litro promises January supply",
-   "summary": "Litro expects about 54,000 t of gas in January, well above monthly demand; another ship due 28 Dec.",
-   "sources": [
-    "Newswire",
-    "Daily News"
-   ],
-   "url": "https://www.newswire.lk/2026/12/24/lpg-shipment-arrives-today-litro-assures-adequate-supplies-for-january/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "154 workers get tickets for Israel jobs",
-   "summary": "Workers bound for factory, restaurant, hotel and service jobs got tickets under a G2G scheme.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/24/154-sri-lankans-receive-air-tickets-for-jobs-in-israel/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Collect number plates by 31 January: DMT",
-   "summary": "Unclaimed vehicle number plates will be destroyed after the deadline.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/24/last-warning-dmt-to-destroy-unclaimed-vehicle-number-plates-after-january-31/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "CAA raids festive markets and bus stops",
-   "summary": "Consumer authority targeted overpricing at Welisara and Peliyagoda markets and bus halts.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/24/caa-conducts-festive-season-raids-at-welisara-and-peliyagoda-markets/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "11 drivers test positive for drugs",
-   "summary": "Surprise roadside drug tests at Galle Face caught 11 drivers.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/24/11-drivers-test-positive-for-narcotics-during-surprise-checks-at-galle-face/"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Up to 100 mm of rain on Christmas Day",
-   "summary": "Heavy showers are expected mainly in the East and parts of Central and North Central provinces.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/24/heavy-showers-of-up-to-100-mm-expected-in-several-areas-on-christmas-day/"
-  },
-  {
-   "section": "International",
-   "headline": "US and China extend trade truce",
-   "summary": "The two powers agreed to prolong their trade truce by six months.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/international/US-and-China-agree-to-extend-trade-truce-by-six-months/107-358013"
-  },
-  {
-   "section": "International",
-   "headline": "Myanmar army to pause offensive for Christmas",
-   "summary": "Myanmar's army-backed leader says military operations will stop for two days.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/24/myanmar-military-to-stop-offensive-for-two-days-for-christmas-army-backed-leader-says"
-  }
- ]
-}
+  {"section": "Top stories", "headline": "Govt says no ETCA talks with India", "summary": "Cabinet spokesman says only a separate trade pact is under discussion, despite an Indian mission post.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/No-discussion-on-ETCA-with-India-Nalinda/108-358024"},
+  {"section": "Top stories", "headline": "Tharoor: Ranil backed India-SL land bridge", "summary": "Indian MP says the ex-president strongly backed the bridge, a day after Colombo denied any talks.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Ranil-strongly-backed-proposed-India-Sri-Lanka-land-bridge-says-Tharoor/108-358021"},
+  {"section": "Top stories", "headline": "Tourist arrivals pass 2.3 million for 2026", "summary": "SLTDA counts over 2,301,021 arrivals this year; India and the UK lead December visitors.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/24/sri-lanka-tourist-arrivals-surpass-2-3-million-in-2026/"},
+  {"section": "Top stories", "headline": "Herath ends Rwanda visit with two agreements", "summary": "Deals cover visa exemption for official passports and tourism; defence and ICT ties also discussed.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Foreign-Minister-Vijitha-Herath-concludes-official-visit-to-Rwanda/108-358025"},
+  {"section": "Top stories", "headline": "Air Astana launches flights to Colombo", "summary": "The Kazakh airline's first service landed at BIA, adding a new route expected to help tourism.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/24/air-astana-arrives-in-sri-lanka-strengthening-international-connectivity/"},
+  {"section": "Politics & Government", "headline": "Free spectacles scheme for students into 2027", "summary": "President's Fund will take the programme to every university, starting at Wayamba on 9 January.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/24/free-spectacles-programme-for-university-students-to-continue-in-2027/"},
+  {"section": "Economy & Business", "headline": "Western Province made up 42.5% of 2025 GDP", "summary": "CBSL data show national nominal GDP grew to Rs. 32.75 trillion; North Western ranked second.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/24/western-province-accounts-for-42-5-of-sri-lankas-gdp-in-2025/"},
+  {"section": "Economy & Business", "headline": "CSE edges lower; turnover up nearly 50%", "summary": "ASPI slipped 0.09% to 20,790.95 as turnover rose to Rs. 1.33 billion, still well below average.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/CSE-trading-activity-improves-as-market-tests-key-psychological-levels/108-358023"},
+  {"section": "Economy & Business", "headline": "Weather delays Litro gas shipments", "summary": "About 15,000 MT due in December will come in January; Litro says daily demand is covered to Dec 31.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Bad-weather-delays-Litro-gas-shipments-Chairman/108-358019"},
+  {"section": "Local / Crime & Courts", "headline": "Body of man, 41, found in well in Mathugama", "summary": "Police identified the Aluthgama father of two and are probing the death; a magistrate will visit.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/24/body-of-41-year-old-man-found-in-well-near-aluthgama-mathugama-road/"},
+  {"section": "Local / Crime & Courts", "headline": "CAA raids eateries near Fort Railway Station", "summary": "Cases filed at Maligakanda court over unpriced goods and poor hygiene; others were warned.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/24/watch-caa-inspects-eateries-near-fort-railway-station-ahead-of-christmas/"},
+  {"section": "International", "headline": "Funeral bombing in Pakistan kills at least 19", "summary": "Suspected suicide attack hit a funeral in Khyber district; the TTP denied involvement.", "sources": ["Newsfirst", "Newswire"], "url": "https://english.newsfirst.lk/2026/12/24/bombing-at-funeral-in-northwest-pakistan-kills-at-least-19-police-say"}
+ ]}

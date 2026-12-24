@@ -1,117 +1,26 @@
-{
- "generatedAt": 1798043594429,
- "generatedAtText": "Wed 23 Dec 2026, 10:03 PM",
+{"generatedAt": 1798093974478,
+ "generatedAtText": "Thu 24 Dec 2026, 12:02 PM",
  "status": "Couldn't read: Daily News",
  "items": [
-  {
-   "section": "Top stories",
-   "headline": "SL, Pakistan to jointly fight terror, drugs, cybercrime",
-   "summary": "A new joint working group of agency heads will lead the security cooperation agreed in Islamabad.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/23/sri-lanka-pakistan-agree-to-jointly-tackle-terrorism-drug-trafficking-and-cybercrime/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Litro to release 800,000 gas cylinders by Dec 30",
-   "summary": "Litro will issue about 90,000 cylinders a day to ease a shortage caused by cyclone-delayed LPG ships.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Litro-plans-to-release-800-000-gas-cylinders-by-December-30/108-357976"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Laugfs says gas supply secured to end of January",
-   "summary": "Laugfs holds over 6,500 tonnes in stock, and another 3,500 tonnes arrive in mid-January.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/23/laugfs-gas-says-supplies-secured-until-end-of-january-2027/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Easter probe: Lt Col accused of arming NTJ in 2018",
-   "summary": "CID alleges the arrested camp commander passed three T-56 rifles to NTJ; he is held on a 90-day order.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/23/did-an-active-army-officer-arm-zahran%e2%80%99s-network-lt-colonel-lands-in-easter-sunday-probe"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Special Colombo traffic plan for Christmas, New Year",
-   "summary": "Police traffic measures will cover Colombo and Galle Face on December 24, 25 and 31.",
-   "sources": [
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/23/special-traffic-plan-for-colombo-during-christmas-and-new-year-celebrations"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Anil Jasinghe runs for WHO South-East Asia chief",
-   "summary": "The health secretary is one of four candidates; WHO nominates the new regional director on January 23.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/23/dr-anil-jasinghe-contests-who-south-east-asia-top-role/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Mahinda Rajapaksa hosts farewell for Indian envoy",
-   "summary": "The former president held a farewell dinner for outgoing Indian High Commissioner Santosh Jha.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Mahinda-Rajapaksa-hosts-farewell-dinner-for-outgoing-Indian-High-Commissioner/108-357978"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "CAA seizes 80+ tonnes of unfit rice and lentils",
-   "summary": "In a Peliyagoda warehouse raid, the CAA found spoiled or mislabelled stock kept in unsanitary conditions.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/23/caa-seizes-over-80-tonnes-of-unfit-rice-and-lentils-in-peliyagoda/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "421 forged seals and fake IDs found in Negombo",
-   "summary": "A 51-year-old businessman was arrested; he is due before the Negombo Magistrate.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/23/police-raid-uncovers-421-forged-seals-and-fake-ids-in-negombo/"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Rare supermoon on Unduvap Poya tonight",
-   "summary": "Tonight's full moon will look about 14% larger and 30% brighter than an average full moon.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/23/sri-lanka-set-for-rare-supermoon-tonight/"
-  },
-  {
-   "section": "Sports",
-   "headline": "India's Naman Dhir fined over Kamindu send-off",
-   "summary": "Dhir lost 15% of his match fee and got a demerit point over the first T20I in Rajkot.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/23/indias-naman-dhir-fined-over-kamindu-mendis-incident/"
-  },
-  {
-   "section": "Sports",
-   "headline": "UAE sailor wins Optimist title in Colombo",
-   "summary": "13-year-old Jean-Luc Herve won the Asian & Oceanian Optimist title at Port City; 21 nations took part.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/latest-news/Sri-Lanka-hosts-Asian-Oceanian-Optimist-Championship-as-UAE-sailor-makes-history/342-357973"
-  }
- ]
-}
+  {"section": "Top stories", "headline": "Gazette reshuffles duties of 13 ministries", "summary": "New gazette moves bodies such as the Cashew Corporation and Kidney Fund to other ministries.", "sources": ["Newswire", "Newsfirst", "Daily Mirror"], "url": "https://www.newswire.lk/2026/12/24/president-issues-gazette-revising-functions-and-institutions-under-13-ministries/"},
+  {"section": "Top stories", "headline": "Kohuwala shooting victim dies in hospital", "summary": "A 43-year-old three-wheeler driver shot by motorcycle gunmen died at Kalubowila; suspects sought.", "sources": ["Newswire", "Daily Mirror"], "url": "https://www.newswire.lk/2026/12/24/three-wheeler-driver-injured-in-kohuwala-shooting-dies/"},
+  {"section": "Top stories", "headline": "Sri Lanka, Pakistan form joint security group", "summary": "Interior ministries will jointly tackle drug smuggling, terrorism and cybercrime.", "sources": ["Newsfirst", "Newswire"], "url": "https://english.newsfirst.lk/2026/12/24/sri-lanka-and-pakistan-to-set-up-joint-security-group-to-fight-drugs-terrorism-and-cybercrime"},
+  {"section": "Top stories", "headline": "Ditwah victims get 26% off building materials", "summary": "Deal with the construction industry cuts prices of cement, sand and more for cyclone survivors.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/24/cyclone-ditwah-victims-to-get-26-discount-on-building-materials"},
+  {"section": "Top stories", "headline": "Heavy showers above 50 mm forecast today", "summary": "Western, Sabaragamuwa and Kandy, Nuwara Eliya, Galle, Matara districts may see heavy rain.", "sources": ["Newswire", "Newsfirst"], "url": "https://www.newswire.lk/2026/12/24/fairly-heavy-showers-above-50-mm-expected-in-several-areas/"},
+  {"section": "Politics & Government", "headline": "Opposition takes Speaker motion row to IPU, CPA", "summary": "MPs complain to global bodies after their no-confidence motion was dropped without debate.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/24/opposition-takes-speakers-no-confidence-motion-dispute-to-ipu-and-cpa/"},
+  {"section": "Politics & Government", "headline": "RTI body orders CC to reveal AG nominee votes", "summary": "Constitutional Council must disclose members' votes on the rejected Auditor General pick by Jan 18.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/RTI-Commission-orders-CC-to-reveal-members-votes-on-rejected-AG-nominee/108-357990"},
+  {"section": "Politics & Government", "headline": "ITAK concerned over UK talks on Tamil issues", "summary": "The party says little progress was made on Tamil issues during discussions in the UK.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/24/itak-raises-concerns-over-lack-of-progress-on-tamil-issues-in-uk-talks/"},
+  {"section": "Economy & Business", "headline": "Rupee slips slightly against US dollar", "summary": "Most banks quote the dollar a little higher, with selling rates around Rs. 337-338.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/24/dollar-rate-today-sri-lankan-rupee-depreciates-further-against-usd-7/"},
+  {"section": "Economy & Business", "headline": "Vegetable prices to stay high until February", "summary": "Traders blame months of rain; beans near Rs. 1,300 a kilo.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Vegetable-prices-to-remain-high-until-early-next-year-Traders/108-357989"},
+  {"section": "Economy & Business", "headline": "Litro, Laugfs pledge steady festive gas supply", "summary": "Both suppliers say there will be no gas shortage over Christmas and New Year.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/24/litro-and-laugfs-promise-uninterrupted-gas-for-christmas-and-new-year"},
+  {"section": "Local / Crime & Courts", "headline": "India seizes cocaine bound for Sri Lanka", "summary": "About 10 kg of cocaine was seized in Thoothukudi, Tamil Nadu; one suspect was arrested.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/24/india-seizes-rs-1-bn-worth-of-cocaine-destined-for-sri-lanka"},
+  {"section": "Local / Crime & Courts", "headline": "Over 12,000 social media accounts hacked", "summary": "Sri Lanka CERT also logged over 900 cyber fraud complaints this year.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/24/over-12-000-social-media-accounts-hacked-in-sri-lanka-this-year-cert-reveals"},
+  {"section": "Local / Crime & Courts", "headline": "Man stabbed to death in Borella warehouse", "summary": "Police are investigating a fatal stabbing inside a warehouse in Borella.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Man-stabbed-to-death-inside-Borella-warehouse/108-357981"},
+  {"section": "Local / Crime & Courts", "headline": "Hospital attendant found dead in Madu Ganga", "summary": "Police are probing the death, which they describe as suspicious.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/24/hospital-attendant-found-dead-in-madu-ganga-under-suspicious-circumstances/"},
+  {"section": "Weather & Disasters", "headline": "Rough seas likely as low-pressure area weakens", "summary": "Showers and 25-35 kmph winds are expected over coastal seas; seas may get rough in places.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/24/low-pressure-area-fairly-rough-seas-forecast-off-sri-lanka/"},
+  {"section": "Sports", "headline": "India eye 2-0 lead in Cuttack T20I today", "summary": "After losing the opener in Rajkot, Sri Lanka need a better bowling effort to level the series.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/headline/India-eye-2-0-lead-as-Sri-Lanka-seek-comeback-in-Cuttack/419-357992"},
+  {"section": "Sports", "headline": "Colombo FC, Upcountry Lions in title race", "summary": "Unbeaten Colombo FC lead the Super League Super Six, with three games left for each side.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/sports/Colombo-FC-and-Upcountry-Lions-battle-for-Super-League-title/244-358007"},
+  {"section": "International", "headline": "Catherine Pollard named UN caretaker chief", "summary": "She is the first woman to lead the UN, after members failed to agree on a permanent head.", "sources": ["Newsfirst", "Daily Mirror", "Newswire"], "url": "https://english.newsfirst.lk/2026/12/24/catherine-pollard-is-sworn-in-as-un-caretaker-secretary-general-she-is-the-first-woman-to-lead-the-un"},
+  {"section": "International", "headline": "Two-day Ukraine-Russia Christmas ceasefire begins", "summary": "A short holiday truce between Ukraine and Russia has come into effect.", "sources": ["Newsfirst", "Daily Mirror"], "url": "https://english.newsfirst.lk/2026/12/24/two-day-christmas-ceasefire-between-ukraine-and-russia-begins"},
+  {"section": "International", "headline": "Hasina to return to Bangladesh on Saturday", "summary": "Former PM Sheikh Hasina is set to travel back to Bangladesh by land.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/23/bangladesh-ex-pm-hasina-to-return-home-saturday-via-land"}
+ ]}

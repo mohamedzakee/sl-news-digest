@@ -1,17 +1,184 @@
-{"generatedAt": 1798129974241,
- "generatedAtText": "Thu 24 Dec 2026, 10:03 PM",
+{
+ "generatedAt": 1798180366332,
+ "generatedAtText": "Fri 25 Dec 2026, 12:02 PM",
  "status": "Couldn't read: Daily News",
  "items": [
-  {"section": "Top stories", "headline": "Govt says no ETCA talks with India", "summary": "Cabinet spokesman says only a separate trade pact is under discussion, despite an Indian mission post.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/No-discussion-on-ETCA-with-India-Nalinda/108-358024"},
-  {"section": "Top stories", "headline": "Tharoor: Ranil backed India-SL land bridge", "summary": "Indian MP says the ex-president strongly backed the bridge, hours after Colombo denied any talks.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Ranil-strongly-backed-proposed-India-Sri-Lanka-land-bridge-says-Tharoor/108-358021"},
-  {"section": "Top stories", "headline": "Tourist arrivals pass 2.3 million for 2026", "summary": "SLTDA counts over 2,301,021 arrivals this year; India and the UK lead December visitors.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/24/sri-lanka-tourist-arrivals-surpass-2-3-million-in-2026/"},
-  {"section": "Top stories", "headline": "Herath ends Rwanda visit with two agreements", "summary": "Deals cover visa exemption for official passports and tourism; defence and ICT ties also discussed.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Foreign-Minister-Vijitha-Herath-concludes-official-visit-to-Rwanda/108-358025"},
-  {"section": "Top stories", "headline": "Air Astana launches flights to Colombo", "summary": "The Kazakh airline's first service landed at BIA, adding a new route expected to help tourism.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/24/air-astana-arrives-in-sri-lanka-strengthening-international-connectivity/"},
-  {"section": "Politics & Government", "headline": "Free spectacles scheme for students into 2027", "summary": "President's Fund will take the programme to every university, starting at Wayamba on 9 January.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/24/free-spectacles-programme-for-university-students-to-continue-in-2027/"},
-  {"section": "Economy & Business", "headline": "Western Province made up 42.5% of 2025 GDP", "summary": "CBSL data show national nominal GDP grew to Rs. 32.75 trillion; North Western ranked second.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/24/western-province-accounts-for-42-5-of-sri-lankas-gdp-in-2025/"},
-  {"section": "Economy & Business", "headline": "CSE edges lower; turnover up nearly 50%", "summary": "ASPI slipped 0.09% to 20,790.95 as turnover rose to Rs. 1.33 billion, still well below average.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/CSE-trading-activity-improves-as-market-tests-key-psychological-levels/108-358023"},
-  {"section": "Economy & Business", "headline": "Weather delays Litro gas shipments", "summary": "About 15,000 MT due in December will come in January; Litro says daily demand is covered to Dec 31.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/Bad-weather-delays-Litro-gas-shipments-Chairman/108-358019"},
-  {"section": "Local / Crime & Courts", "headline": "Body of man, 41, found in well in Mathugama", "summary": "Police identified the Aluthgama father of two and are probing the death; a magistrate will visit.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/24/body-of-41-year-old-man-found-in-well-near-aluthgama-mathugama-road/"},
-  {"section": "Local / Crime & Courts", "headline": "CAA raids eateries near Fort Railway Station", "summary": "Cases filed at Maligakanda court over unpriced goods and poor hygiene; others were warned.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/24/watch-caa-inspects-eateries-near-fort-railway-station-ahead-of-christmas/"},
-  {"section": "International", "headline": "Funeral bombing in Pakistan kills at least 19", "summary": "Suspected suicide attack hit a funeral in Khyber district; the TTP denied involvement.", "sources": ["Newsfirst", "Newswire"], "url": "https://english.newsfirst.lk/2026/12/24/bombing-at-funeral-in-northwest-pakistan-kills-at-least-19-police-say"}
- ]}
+  {
+   "section": "Top stories",
+   "headline": "President, PM urge unity in Christmas messages",
+   "summary": "Leaders called for unity, trust and rebuilding lives and the economy this Christmas.",
+   "sources": [
+    "Newswire",
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/25/president-calls-for-unity-to-rebuild-lives-and-revitalize-economy-in-christmas-message/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Sajith slams govt over Christmas gas queues",
+   "summary": "Opposition leader says Litro supplier runs 2 ships, not 4, and urges penalties.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/25/people-forced-into-gas-queues-instead-of-celebrating-christmas-sajith/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Heavy rain up to 100 mm forecast",
+   "summary": "East, Matale, Nuwara Eliya and Polonnaruwa may see 100 mm as the monsoon stays active.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/25/todays-weather-heavy-rains-of-around-100-mm-expected-in-several-areas/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Pakistan PM seeks closer security ties with SL",
+   "summary": "Sharif and Minister Wijepala agreed to fast-track an anti-crime pact and share intelligence.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Pakistan-PM-Shehbaz-Sharif-calls-for-enhanced-bilateral-security-ties-with-Sri-Lanka/108-358038"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Economist: 2.6% growth too slow for debt crisis",
+   "summary": "Advocata's Dhananath Fernando says 6–7% annual growth is needed to escape the debt trap.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/25/economist-warns-2-6-growth-insufficient-to-overcome-sri-lanka-debt-crisis/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "SLPP urges Bangladesh to protect Hasina",
+   "summary": "The party asked for her safety and a fair judicial process if she returns home.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/SLPP-urges-Bangladesh-to-protect-Hasina-from-political-persecution/108-358041"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "87 inmates released for Christmas",
+   "summary": "Prison authorities freed 87 inmates to mark Christmas Day.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/25/87-inmates-released-in-view-of-christmas"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Stranded workers in Mauritius brought home",
+   "summary": "Sri Lankans who lost fisheries jobs returned after Foreign Ministry intervention.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/25/stranded-sri-lankan-workers-in-mauritius-brought-back-home-following-govt-intervention/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "UAE holiday bookings to SL jump 250%",
+   "summary": "Christmas and New Year bookings from UAE travellers to Sri Lanka have surged.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/25/sri-lanka-holiday-bookings-surge-250-among-uae-travellers-for-christmas-new-year/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "SLBFE staff get record annual bonus",
+   "summary": "Foreign Employment Bureau employees received their highest-ever yearly bonus.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/25/slbfe-employees-receive-highest-ever-annual-bonus/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Arrest over Sahaspura warehouse murder",
+   "summary": "Police arrested a 22-year-old suspect over a killing inside a warehouse.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/22-year-old-arrested-over-Sahaspura-warehouse-murder/108-358036"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Arisimale fence removed after court order",
+   "summary": "Fence between a forest monastery and a cemetery in Pulmudei was taken down.",
+   "sources": [
+    "Newsfirst",
+    "Newswire"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/25/court-order-leads-to-removal-of-fence-at-disputed-arisimale-land-in-pulmudei"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Security tightened at churches islandwide",
+   "summary": "Police stepped up protection at churches for Christmas services.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/25/police-tighten-security-at-churches-islandwide-for-christmas/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "PHIs carry out 3,000+ festive-season raids",
+   "summary": "Health inspectors checked food outlets ahead of the holidays.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/PHIs-conduct-over-3-000-raids-ahead-of-festive-season/108-358039"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Low-pressure area to weaken; rough seas",
+   "summary": "Fairly rough seas are still expected off parts of the coast.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/25/low-pressure-area-to-weaken-fairly-rough-seas-expected-off-parts-of-sri-lanka/"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Tsunami victims to be remembered tomorrow",
+   "summary": "Sri Lanka marks 22 years since the 2004 tsunami on December 26.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/25/22-years-since-the-tsunami-sri-lanka-to-remember-disaster-victims-tomorrow/"
+  },
+  {
+   "section": "Sports",
+   "headline": "SLC seeks university help on slow pitches",
+   "summary": "Low clay content (about 6%) blamed; SLC teams up with University of Ruhuna.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/25/low-clay-content-behind-sri-lankas-slow-pitches-slc-seeks-university-of-ruhunas-help/"
+  },
+  {
+   "section": "International",
+   "headline": "Pope prays for peace as Ukraine truce holds",
+   "summary": "The Pope's Christmas prayer came as a Russia–Ukraine truce held.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Pope-prays-for-peace-of-Christmas-as-Ukraine-and-Russia-truce-holds/108-358040"
+  },
+  {
+   "section": "International",
+   "headline": "Dutch court halts Meta smart glasses sales",
+   "summary": "The court cited privacy concerns in ordering a stop to sales.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/25/dutch-court-orders-meta-to-halt-smart-glasses-sales-over-privacy-concerns/"
+  }
+ ]
+}

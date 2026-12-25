@@ -1,144 +1,97 @@
 {
- "generatedAt": 1798198387745,
- "generatedAtText": "Fri 25 Dec 2026, 5:03 PM",
+ "generatedAt": 1798216397015,
+ "generatedAtText": "Fri 25 Dec 2026, 10:03 PM",
  "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "Lightning amber warning for 14 districts",
-   "summary": "Met Dept warns of severe thunderstorms in the west, south and hill country until 11:30 PM.",
+   "headline": "Hasina to return to Bangladesh on Dec 28",
+   "summary": "Awami League says ex-PM will cross at Benapole; Dhaka warns she will be arrested on arrival.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/25/sheikh-hasina-to-return-to-bangladesh-on-december-28"
+  },
+  {
+   "section": "Top stories",
+   "headline": "PHIs take legal action against 5,012 businesses",
+   "summary": "Over 3,000 raids since Dec 1 found expired goods, unhygienic kitchens and harmful additives.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/25/amber-warning-issued-for-severe-lightning-and-thunderstorms-in-14-districts/"
+   "url": "https://www.newswire.lk/2026/12/25/phis-take-legal-action-against-over-5000-businesses-during-festive-season/"
   },
   {
    "section": "Top stories",
-   "headline": "Landslide alerts in Kandy, Nuwara Eliya",
-   "summary": "NBRI issued amber alerts for six divisions, valid until noon on Friday 26 Dec.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/25/amber-landslide-alerts-issued-for-parts-of-kandy-and-nuwara-eliya/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Cancer machines idle at two hospitals",
-   "summary": "Radiation machines at Badulla and Hambantota sit unused amid a dispute, leaving patients waiting.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Cancer-patients-wait-months-as-costly-treatment-machines-remain-idle/108-358044"
-  },
-  {
-   "section": "Top stories",
-   "headline": "IRD beats 2026 revenue target",
-   "summary": "Inland Revenue collected Rs. 2,645.5 bn by 17 Dec, above its revised Rs. 2,611.6 bn target.",
+   "headline": "Cardinal condemns calls to legalise abortion",
+   "summary": "In his midnight Mass homily he rejected recent proposals, including one raised in Parliament.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/25/ird-surpasses-2026-revenue-target-collects-rs-2645-5-billion/"
+   "url": "https://www.newswire.lk/2026/12/25/cardinal-ranjith-condemns-calls-to-legalise-abortion-in-sri-lanka/"
   },
   {
    "section": "Top stories",
-   "headline": "Two women remanded over Israel job scam",
-   "summary": "Held till 5 Jan after about 150 jobseekers arrived at the airport without visas or passports.",
+   "headline": "Up to 100 mm of rain forecast tonight",
+   "summary": "Met Department warns of heavy showers in several areas over the next 36 hours.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/25/two-women-remanded-over-israel-job-scam/"
+   "url": "https://www.newswire.lk/2026/12/25/100-mm-rain-forecast-in-several-areas-of-sri-lanka-tonight/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Two-minute silence for tsunami victims tomorrow",
+   "summary": "Public asked to pause 9:25–9:27 am on Dec 26, National Safety Day, 22 years after the 2004 tsunami.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/25/public-urged-to-observe-two-minute-silence-in-memory-of-2004-tsunami-victims/"
   },
   {
    "section": "Politics & Government",
-   "headline": "Sajith urges rule by trust, not fear",
-   "summary": "The Opposition Leader's Christmas message called for governance built on public trust.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/25/sajith-calls-for-governance-based-on-trust-not-fear-in-christmas-message/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Cardinal calls for a society that values children",
-   "summary": "Cardinal Ranjith's Christmas message urged care and protection for every child.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/25/cardinal-ranjith-calls-for-a-society-that-cherishes-every-child-in-his-christmas-message"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Over 2.3 million tourists so far in 2026",
-   "summary": "Arrivals reached 2,301,021; India and the UK led December's 218,178 visitors.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/25/sri-lanka-welcomes-over-2-3-million-tourists-so-far-in-2026"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Expressways earn Rs. 239.7m in four days",
-   "summary": "About 626,000 vehicles used expressways from 20 to 24 Dec, the RDA said.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/25/rs-239-7-million-earned-from-expressways-in-four-days"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Two held over illegal motorcycle racket",
-   "summary": "FCID raid in Ekala seized seven illegally imported bikes and boxes of parts.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/25/two-arrested-over-illegal-high-powered-motorcycle-racket"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Navy, STF seize 1,200 tablets in Pulmoddai",
-   "summary": "A 56-year-old man was arrested after a house was searched in Thakwanagar.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/25/navy-stf-seize-1200-illegal-tablets-in-pulmoddai/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Head-on crash on Colombo–Kandy Road",
-   "summary": "A collision near Bogamuwa blocked traffic for a time; the road has since reopened.",
-   "sources": [
-    "Newswire",
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/25/traffic-returns-to-normal-on-colombokandy-road-after-accident-near-bogamuwa"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Father killed as tipper truck hits bicycle",
-   "summary": "A man died and his daughter was injured when a tipper truck struck their bicycle.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/25/father-killed-daughter-injured-after-tipper-truck-hits-bicycle/"
-  },
-  {
-   "section": "International",
-   "headline": "WHO reviews China's first MERS cases since 2015",
-   "summary": "The WHO is assessing new MERS infections reported in China, the first there in a decade.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/25/who-reviews-chinas-first-mers-cases-since-2015/"
-  },
-  {
-   "section": "International",
-   "headline": "Toyota recalls 146,000 hybrids",
-   "summary": "The recall covers hybrid vehicles with a risk of engine failure.",
+   "headline": "Sri Lanka and Rwanda sign two MoUs",
+   "summary": "Deals waive visas for official passports and boost tourism ties after FM Herath's visit.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/international/Toyota-recalls-146-000-hybrids-over-engine-failure-risk/107-358046"
+   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-Rwanda-sign-two-MoUs-as-Vijitha-Herath-concludes-African-visit/108-358052"
+  },
+  {
+   "section": "Sports",
+   "headline": "Dilruwan backs Kusal–Pathum opening pair",
+   "summary": "Ex-player says the duo's strong T20I record is what Sri Lanka misses with Mendis at No. 3.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/25/kusal-pathum-opening-pair-dilruwan-highlights-what-sri-lanka-is-missing/"
+  },
+  {
+   "section": "International",
+   "headline": "Iran ties Hormuz reopening to end of US war",
+   "summary": "FM Araghchi says the strait reopens only if Washington halts attacks and accepts Iran's terms.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/international/Irans-FM-says-reopening-Strait-of-Hormuz-depends-on-US-halting-aggression-and-ending-war/107-358050"
+  },
+  {
+   "section": "International",
+   "headline": "Ukraine–Russia Christmas truce nears expiry",
+   "summary": "Both sides report breaches of the 48-hour truce, and Moscow rejects calls to extend it.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/25/ukraine-russia-christmas-truce-nears-expiry-amid-breaches/"
+  },
+  {
+   "section": "International",
+   "headline": "US storms cut power to over 200,000",
+   "summary": "Winter storms disrupted Christmas travel, with hundreds of flights delayed or cancelled.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/25/us-storms-disrupt-christmas-day-travel-leaving-over-200000-without-power/"
   }
  ]
 }

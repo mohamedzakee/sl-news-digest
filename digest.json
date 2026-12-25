@@ -1,184 +1,144 @@
 {
- "generatedAt": 1798180366332,
- "generatedAtText": "Fri 25 Dec 2026, 12:02 PM",
+ "generatedAt": 1798198387745,
+ "generatedAtText": "Fri 25 Dec 2026, 5:03 PM",
  "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "President, PM urge unity in Christmas messages",
-   "summary": "Leaders called for unity, trust and rebuilding lives and the economy this Christmas.",
-   "sources": [
-    "Newswire",
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/25/president-calls-for-unity-to-rebuild-lives-and-revitalize-economy-in-christmas-message/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Sajith slams govt over Christmas gas queues",
-   "summary": "Opposition leader says Litro supplier runs 2 ships, not 4, and urges penalties.",
+   "headline": "Lightning amber warning for 14 districts",
+   "summary": "Met Dept warns of severe thunderstorms in the west, south and hill country until 11:30 PM.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/25/people-forced-into-gas-queues-instead-of-celebrating-christmas-sajith/"
+   "url": "https://www.newswire.lk/2026/12/25/amber-warning-issued-for-severe-lightning-and-thunderstorms-in-14-districts/"
   },
   {
    "section": "Top stories",
-   "headline": "Heavy rain up to 100 mm forecast",
-   "summary": "East, Matale, Nuwara Eliya and Polonnaruwa may see 100 mm as the monsoon stays active.",
+   "headline": "Landslide alerts in Kandy, Nuwara Eliya",
+   "summary": "NBRI issued amber alerts for six divisions, valid until noon on Friday 26 Dec.",
    "sources": [
     "Newswire",
     "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/25/todays-weather-heavy-rains-of-around-100-mm-expected-in-several-areas/"
+   "url": "https://www.newswire.lk/2026/12/25/amber-landslide-alerts-issued-for-parts-of-kandy-and-nuwara-eliya/"
   },
   {
    "section": "Top stories",
-   "headline": "Pakistan PM seeks closer security ties with SL",
-   "summary": "Sharif and Minister Wijepala agreed to fast-track an anti-crime pact and share intelligence.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Pakistan-PM-Shehbaz-Sharif-calls-for-enhanced-bilateral-security-ties-with-Sri-Lanka/108-358038"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Economist: 2.6% growth too slow for debt crisis",
-   "summary": "Advocata's Dhananath Fernando says 6–7% annual growth is needed to escape the debt trap.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/25/economist-warns-2-6-growth-insufficient-to-overcome-sri-lanka-debt-crisis/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "SLPP urges Bangladesh to protect Hasina",
-   "summary": "The party asked for her safety and a fair judicial process if she returns home.",
+   "headline": "Cancer machines idle at two hospitals",
+   "summary": "Radiation machines at Badulla and Hambantota sit unused amid a dispute, leaving patients waiting.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/SLPP-urges-Bangladesh-to-protect-Hasina-from-political-persecution/108-358041"
+   "url": "https://www.dailymirror.lk/breaking-news/Cancer-patients-wait-months-as-costly-treatment-machines-remain-idle/108-358044"
+  },
+  {
+   "section": "Top stories",
+   "headline": "IRD beats 2026 revenue target",
+   "summary": "Inland Revenue collected Rs. 2,645.5 bn by 17 Dec, above its revised Rs. 2,611.6 bn target.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/25/ird-surpasses-2026-revenue-target-collects-rs-2645-5-billion/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Two women remanded over Israel job scam",
+   "summary": "Held till 5 Jan after about 150 jobseekers arrived at the airport without visas or passports.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/25/two-women-remanded-over-israel-job-scam/"
   },
   {
    "section": "Politics & Government",
-   "headline": "87 inmates released for Christmas",
-   "summary": "Prison authorities freed 87 inmates to mark Christmas Day.",
+   "headline": "Sajith urges rule by trust, not fear",
+   "summary": "The Opposition Leader's Christmas message called for governance built on public trust.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/25/sajith-calls-for-governance-based-on-trust-not-fear-in-christmas-message/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Cardinal calls for a society that values children",
+   "summary": "Cardinal Ranjith's Christmas message urged care and protection for every child.",
    "sources": [
     "Newsfirst"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/25/87-inmates-released-in-view-of-christmas"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Stranded workers in Mauritius brought home",
-   "summary": "Sri Lankans who lost fisheries jobs returned after Foreign Ministry intervention.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/25/stranded-sri-lankan-workers-in-mauritius-brought-back-home-following-govt-intervention/"
+   "url": "https://english.newsfirst.lk/2026/12/25/cardinal-ranjith-calls-for-a-society-that-cherishes-every-child-in-his-christmas-message"
   },
   {
    "section": "Economy & Business",
-   "headline": "UAE holiday bookings to SL jump 250%",
-   "summary": "Christmas and New Year bookings from UAE travellers to Sri Lanka have surged.",
+   "headline": "Over 2.3 million tourists so far in 2026",
+   "summary": "Arrivals reached 2,301,021; India and the UK led December's 218,178 visitors.",
    "sources": [
-    "Newswire"
+    "Newsfirst"
    ],
-   "url": "https://www.newswire.lk/2026/12/25/sri-lanka-holiday-bookings-surge-250-among-uae-travellers-for-christmas-new-year/"
+   "url": "https://english.newsfirst.lk/2026/12/25/sri-lanka-welcomes-over-2-3-million-tourists-so-far-in-2026"
   },
   {
    "section": "Economy & Business",
-   "headline": "SLBFE staff get record annual bonus",
-   "summary": "Foreign Employment Bureau employees received their highest-ever yearly bonus.",
+   "headline": "Expressways earn Rs. 239.7m in four days",
+   "summary": "About 626,000 vehicles used expressways from 20 to 24 Dec, the RDA said.",
    "sources": [
-    "Newswire"
+    "Newsfirst"
    ],
-   "url": "https://www.newswire.lk/2026/12/25/slbfe-employees-receive-highest-ever-annual-bonus/"
+   "url": "https://english.newsfirst.lk/2026/12/25/rs-239-7-million-earned-from-expressways-in-four-days"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Arrest over Sahaspura warehouse murder",
-   "summary": "Police arrested a 22-year-old suspect over a killing inside a warehouse.",
+   "headline": "Two held over illegal motorcycle racket",
+   "summary": "FCID raid in Ekala seized seven illegally imported bikes and boxes of parts.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/25/two-arrested-over-illegal-high-powered-motorcycle-racket"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Navy, STF seize 1,200 tablets in Pulmoddai",
+   "summary": "A 56-year-old man was arrested after a house was searched in Thakwanagar.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/25/navy-stf-seize-1200-illegal-tablets-in-pulmoddai/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Head-on crash on Colombo–Kandy Road",
+   "summary": "A collision near Bogamuwa blocked traffic for a time; the road has since reopened.",
    "sources": [
     "Newswire",
-    "Daily Mirror"
+    "Newsfirst"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/22-year-old-arrested-over-Sahaspura-warehouse-murder/108-358036"
+   "url": "https://english.newsfirst.lk/2026/12/25/traffic-returns-to-normal-on-colombokandy-road-after-accident-near-bogamuwa"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Arisimale fence removed after court order",
-   "summary": "Fence between a forest monastery and a cemetery in Pulmudei was taken down.",
-   "sources": [
-    "Newsfirst",
-    "Newswire"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/25/court-order-leads-to-removal-of-fence-at-disputed-arisimale-land-in-pulmudei"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Security tightened at churches islandwide",
-   "summary": "Police stepped up protection at churches for Christmas services.",
+   "headline": "Father killed as tipper truck hits bicycle",
+   "summary": "A man died and his daughter was injured when a tipper truck struck their bicycle.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/25/police-tighten-security-at-churches-islandwide-for-christmas/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "PHIs carry out 3,000+ festive-season raids",
-   "summary": "Health inspectors checked food outlets ahead of the holidays.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/PHIs-conduct-over-3-000-raids-ahead-of-festive-season/108-358039"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Low-pressure area to weaken; rough seas",
-   "summary": "Fairly rough seas are still expected off parts of the coast.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/25/low-pressure-area-to-weaken-fairly-rough-seas-expected-off-parts-of-sri-lanka/"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Tsunami victims to be remembered tomorrow",
-   "summary": "Sri Lanka marks 22 years since the 2004 tsunami on December 26.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/25/22-years-since-the-tsunami-sri-lanka-to-remember-disaster-victims-tomorrow/"
-  },
-  {
-   "section": "Sports",
-   "headline": "SLC seeks university help on slow pitches",
-   "summary": "Low clay content (about 6%) blamed; SLC teams up with University of Ruhuna.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/25/low-clay-content-behind-sri-lankas-slow-pitches-slc-seeks-university-of-ruhunas-help/"
+   "url": "https://www.newswire.lk/2026/12/25/father-killed-daughter-injured-after-tipper-truck-hits-bicycle/"
   },
   {
    "section": "International",
-   "headline": "Pope prays for peace as Ukraine truce holds",
-   "summary": "The Pope's Christmas prayer came as a Russia–Ukraine truce held.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Pope-prays-for-peace-of-Christmas-as-Ukraine-and-Russia-truce-holds/108-358040"
-  },
-  {
-   "section": "International",
-   "headline": "Dutch court halts Meta smart glasses sales",
-   "summary": "The court cited privacy concerns in ordering a stop to sales.",
+   "headline": "WHO reviews China's first MERS cases since 2015",
+   "summary": "The WHO is assessing new MERS infections reported in China, the first there in a decade.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/25/dutch-court-orders-meta-to-halt-smart-glasses-sales-over-privacy-concerns/"
+   "url": "https://www.newswire.lk/2026/12/25/who-reviews-chinas-first-mers-cases-since-2015/"
+  },
+  {
+   "section": "International",
+   "headline": "Toyota recalls 146,000 hybrids",
+   "summary": "The recall covers hybrid vehicles with a risk of engine failure.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/international/Toyota-recalls-146-000-hybrids-over-engine-failure-risk/107-358046"
   }
  ]
 }

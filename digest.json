@@ -1,97 +1,24 @@
-{
- "generatedAt": 1798216397015,
- "generatedAtText": "Fri 25 Dec 2026, 10:03 PM",
- "status": "Couldn't read: Daily News",
+{"generatedAt": 1798266748484,
+ "generatedAtText": "Sat 26 Dec 2026, 12:02 PM",
+ "status": "",
  "items": [
-  {
-   "section": "Top stories",
-   "headline": "Hasina to return to Bangladesh on Dec 28",
-   "summary": "Awami League says ex-PM will cross at Benapole; Dhaka warns she will be arrested on arrival.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/25/sheikh-hasina-to-return-to-bangladesh-on-december-28"
-  },
-  {
-   "section": "Top stories",
-   "headline": "PHIs take legal action against 5,012 businesses",
-   "summary": "Over 3,000 raids since Dec 1 found expired goods, unhygienic kitchens and harmful additives.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/25/phis-take-legal-action-against-over-5000-businesses-during-festive-season/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Cardinal condemns calls to legalise abortion",
-   "summary": "In his midnight Mass homily he rejected recent proposals, including one raised in Parliament.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/25/cardinal-ranjith-condemns-calls-to-legalise-abortion-in-sri-lanka/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Up to 100 mm of rain forecast tonight",
-   "summary": "Met Department warns of heavy showers in several areas over the next 36 hours.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/25/100-mm-rain-forecast-in-several-areas-of-sri-lanka-tonight/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Two-minute silence for tsunami victims tomorrow",
-   "summary": "Public asked to pause 9:25–9:27 am on Dec 26, National Safety Day, 22 years after the 2004 tsunami.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/25/public-urged-to-observe-two-minute-silence-in-memory-of-2004-tsunami-victims/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Sri Lanka and Rwanda sign two MoUs",
-   "summary": "Deals waive visas for official passports and boost tourism ties after FM Herath's visit.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-Rwanda-sign-two-MoUs-as-Vijitha-Herath-concludes-African-visit/108-358052"
-  },
-  {
-   "section": "Sports",
-   "headline": "Dilruwan backs Kusal–Pathum opening pair",
-   "summary": "Ex-player says the duo's strong T20I record is what Sri Lanka misses with Mendis at No. 3.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/25/kusal-pathum-opening-pair-dilruwan-highlights-what-sri-lanka-is-missing/"
-  },
-  {
-   "section": "International",
-   "headline": "Iran ties Hormuz reopening to end of US war",
-   "summary": "FM Araghchi says the strait reopens only if Washington halts attacks and accepts Iran's terms.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/international/Irans-FM-says-reopening-Strait-of-Hormuz-depends-on-US-halting-aggression-and-ending-war/107-358050"
-  },
-  {
-   "section": "International",
-   "headline": "Ukraine–Russia Christmas truce nears expiry",
-   "summary": "Both sides report breaches of the 48-hour truce, and Moscow rejects calls to extend it.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/25/ukraine-russia-christmas-truce-nears-expiry-amid-breaches/"
-  },
-  {
-   "section": "International",
-   "headline": "US storms cut power to over 200,000",
-   "summary": "Winter storms disrupted Christmas travel, with hundreds of flights delayed or cancelled.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/25/us-storms-disrupt-christmas-day-travel-leaving-over-200000-without-power/"
-  }
- ]
-}
+  {"section": "Top stories", "headline": "Nation marks 22 years since 2004 tsunami", "summary": "A two-minute silence was observed on National Safety Day to honour tsunami and disaster victims.", "sources": ["Newswire", "Newsfirst", "Daily Mirror"], "url": "https://english.newsfirst.lk/2026/12/26/sri-lanka-observes-two-minute-silence-remembering-2004-tsunami-victims"},
+  {"section": "Top stories", "headline": "Amber flood warning along Mahaweli River", "summary": "Low-lying areas along the Mahaweli face possible minor flooding; the alert runs until Sunday night.", "sources": ["Daily News", "Newswire"], "url": "https://dailynews.lk/2026/12/26/local/1059338/amber-flood-warning-issued-for-low-lying-areas-along-mahaweli-river/"},
+  {"section": "Top stories", "headline": "MP Kowsalya Narenthiran delays ethics hearing again", "summary": "The MP skipped a Dec 29 slot over her inaugural speech; the committee reset it for January 5.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/26/mp-kowsalya-narenthiran-postpones-appearance-before-ethics-committee-for-second-time/"},
+  {"section": "Top stories", "headline": "Over 5,000 shops face food safety action", "summary": "PHIs moved legally against 5,012 businesses for food safety violations over the festive season.", "sources": ["Newsfirst", "Newswire"], "url": "https://english.newsfirst.lk/2026/12/26/legal-action-against-5-012-shops-over-food-safety-violations"},
+  {"section": "Top stories", "headline": "Special buses and trains back to Colombo", "summary": "Extra buses run Dec 26-28 and special trains Dec 26-27; the 1955 hotline has details.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/26/special-transport-services-for-those-travelling-back-to-colombo-after-christmas"},
+  {"section": "Politics & Government", "headline": "Hasina to return to Bangladesh on Dec 28", "summary": "Former Bangladesh PM Sheikh Hasina is reported to be returning home on December 28.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/25/sheikh-hasina-to-return-to-bangladesh-on-december-28"},
+  {"section": "Economy & Business", "headline": "Tourist arrivals pass 2.3 million in 2026", "summary": "Sri Lanka logged 2,301,021 arrivals up to December 23, with India the top source market.", "sources": ["Daily News"], "url": "https://dailynews.lk/2026/12/26/local/1059336/india-remains-top-source-market-as-sri-lanka-surpasses-2-3-million-tourist-arrivals/"},
+  {"section": "Economy & Business", "headline": "Influencer Younes Zarou visiting Sri Lanka", "summary": "The creator, with over 120 million followers, is touring the island.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/26/global-influencer-younes-zarou-with-over-120-million-followers-currently-in-sri-lanka/"},
+  {"section": "Local / Crime & Courts", "headline": "Heroin and Ice seized in Mulleriyawa", "summary": "A man was arrested with more than 900 grams of heroin and crystal meth.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/26/man-arrested-with-over-900-grams-of-heroin-and-ice-in-mulleriyawa/"},
+  {"section": "Local / Crime & Courts", "headline": "Road crashes kill two adults and a toddler", "summary": "Two died in Negombo and Thalawa accidents, and a girl aged 3 died in a van-three-wheeler crash.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/26/accidents-claim-two-lives-in-negombo-and-thalawa/"},
+  {"section": "Local / Crime & Courts", "headline": "Two held with elephant pearl for sale", "summary": "Police arrested two suspects allegedly trying to sell an elephant pearl.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/26/two-arrested-with-elephant-pearl-intended-for-sale/"},
+  {"section": "Local / Crime & Courts", "headline": "Lady Ridgeway staff win service awards", "summary": "Fifty staff at the children's hospital were honoured at the Suwa Abhiman Awards 2026.", "sources": ["Daily News"], "url": "https://dailynews.lk/2026/12/26/local/1059340/50-lady-ridgeway-hospital-staff-honoured-at-suwa-abhiman-awards-2026/"},
+  {"section": "Weather & Disasters", "headline": "Showers over 50 mm expected in several areas", "summary": "Heaviest rain likely in the East and in Nuwara Eliya, Matale and Polonnaruwa districts.", "sources": ["Daily News", "Newswire"], "url": "https://dailynews.lk/2026/12/26/local/1059334/fairly-heavy-showers-above-50-mm-expected-in-several-areas-today/"},
+  {"section": "Weather & Disasters", "headline": "Rough seas, winds up to 50 kmph offshore", "summary": "Fishing and naval communities are warned of fairly rough seas around the island.", "sources": ["Newsfirst", "Newswire"], "url": "https://english.newsfirst.lk/2026/12/26/rough-seas-and-strong-winds-expected-around-sri-lanka"},
+  {"section": "Sports", "headline": "India eye changes for final T20I vs Sri Lanka", "summary": "India, already 2-0 up, may make three changes for Sunday's third T20I in Pune.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Agarkar-backs-three-India-changes-for-final-T20I/108-358053"},
+  {"section": "Sports", "headline": "SA sprinter Clarence Munyai dies at 28", "summary": "South Africa's 200m record holder has died aged 28.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/26/south-africas-200m-record-holder-clarence-munyai-dies-aged-28/"},
+  {"section": "International", "headline": "478 held in Myanmar scam-compound crackdown", "summary": "Chinese, Myanmar and Thai police arrested 478 telecom fraud suspects in Myawaddy.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/26/three-country-crackdown-on-myanmar-scam-networks-478-arrested"},
+  {"section": "International", "headline": "Pakistan shuts Al Jazeera's Islamabad bureau", "summary": "Al Jazeera condemned Pakistan's decision to close its Islamabad office.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/26/al-jazeera-condemns-pakistans-decision-to-shut-down-islamabad-bureau/"},
+  {"section": "International", "headline": "5.5 magnitude quake hits Sulawesi, Indonesia", "summary": "A moderate earthquake struck Indonesia's Sulawesi island.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/26/5-5-magnitude-earthquake-strikes-indonesias-sulawesi-island/"}
+ ]}

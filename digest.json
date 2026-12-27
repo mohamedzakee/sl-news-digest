@@ -1,24 +1,137 @@
-{"generatedAt": 1798353161176,
- "generatedAtText": "Sun 27 Dec 2026, 12:02 PM",
+{
+ "generatedAt": 1798371184034,
+ "generatedAtText": "Sun 27 Dec 2026, 5:03 PM",
  "status": "Couldn't read: Daily News",
  "items": [
-  {"section": "Top stories", "headline": "Train derails near Bothale Tunnel, Main Line disrupted", "summary": "A Rambukkana–Fort train derailed overnight; services are running on a single track while crews rerail it.", "sources": ["Newsfirst", "Daily Mirror"], "url": "https://english.newsfirst.lk/2026/12/27/train-derailment-near-bothale-disrupts-main-line-services"},
-  {"section": "Top stories", "headline": "Constable shot by colleague at Kalawana Police", "summary": "A dispute between two officers ended in a shooting; the injured constable was moved to Ratnapura hospital.", "sources": ["Newsfirst", "Daily Mirror", "Newswire"], "url": "https://english.newsfirst.lk/2026/12/27/cop-shoots-cop-after-heated-dispute-in-kalawana"},
-  {"section": "Top stories", "headline": "49 reservoirs spill; Polonnaruwa road closed", "summary": "Flooding shut the Sungawila–Somawathiya road to heavy vehicles as heavy rain above 50 mm is forecast.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/breaking-news/SungawilaSomawathiya-road-closed-as-49-reservoirs-spill/108-358073"},
-  {"section": "Top stories", "headline": "Bank app outages raise cybersecurity questions", "summary": "Several banks' digital services faltered; no link to cyberattacks abroad has been confirmed.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/27/sri-lankas-digital-banking-services-in-focus-amid-global-cybersecurity-concerns/"},
-  {"section": "Top stories", "headline": "Former SL spin coach Oshadee Weerasinghe dies at 63", "summary": "The ex-Test player and national spin coach died in Colombo; funeral at Borella on Tuesday.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/27/former-sri-lankan-cricket-coach-oshadee-weerasinghe-passes-away-at-63"},
-  {"section": "Politics & Government", "headline": "Namal Rajapaksa voices support for Sheikh Hasina", "summary": "His team released a statement urging due process and safety for Hasina ahead of her planned return.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/27/namal-extends-support-to-sheikh-hasina-while-in-prison/"},
-  {"section": "Politics & Government", "headline": "Dayan Jayatilleka speaks at SJB workshop", "summary": "He outlined former President Premadasa's political vision to opposition party members.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/27/dayan-jayatilleka-highlights-ranasinghe-premadasas-political-vision-at-sjb-workshop/"},
-  {"section": "Economy & Business", "headline": "Battery storage project to start in January", "summary": "Households adding batteries to rooftop solar will get partial state support; target is 560 MW by 2027.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/27/battery-energy-storage-project-set-to-begin-in-january"},
-  {"section": "Local / Crime & Courts", "headline": "Second arrest over Galle station restaurant killing", "summary": "A 23-year-old from Aluthwala is held for allegedly aiding the 19 December shooting.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/latest-news/Suspect-arrested-over-Galle-restaurant-shooting/342-358068"},
-  {"section": "Local / Crime & Courts", "headline": "Fire at Military Police centre in Polhengoda put out", "summary": "Three fire engines brought the early-morning blaze under control; the cause is being probed.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/27/fire-at-military-police-regimental-centre-in-polhengoda-brought-under-control"},
-  {"section": "Local / Crime & Courts", "headline": "Over 10,000 narcotic tablets seized in two raids", "summary": "Police seized more than 10,000 narcotic pills in two separate operations.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/27/over-10000-narcotic-tablets-seized-in-two-separate-raids/"},
-  {"section": "Local / Crime & Courts", "headline": "Body found floating in Beira Lake", "summary": "Police are working to identify a body recovered from Colombo's Beira Lake.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/27/unidentified-body-found-floating-in-colombos-beira-lake/"},
-  {"section": "Weather & Disasters", "headline": "Heavy rain over 50 mm forecast in several provinces", "summary": "Showers hit North, North-Central, East and Uva; thundershowers elsewhere after 2 PM.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/27/rain-above-50-mm-expected-in-parts-of-sri-lanka-today/"},
-  {"section": "Weather & Disasters", "headline": "Mason killed as embankment collapses in Rattota", "summary": "A 55-year-old man died while digging a foundation for a retaining wall in Koswanagama.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/27/man-dies-after-earth-embankment-collapses-in-rattota/"},
-  {"section": "Weather & Disasters", "headline": "Coast Guard warns of festive-season drowning risk", "summary": "Holidaymakers are urged to take care at beaches and waterways over the holidays.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Coast-Guard-raises-alarm-over-festive-season-drowning-risks/108-358072"},
-  {"section": "Sports", "headline": "SL face India in final T20I in Pune tonight", "summary": "Trailing 0-2, Sri Lanka may make changes to avoid a whitewash; play starts at 7 PM.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/27/sri-lanka-eye-changes-as-they-look-to-avoid-series-whitewash-against-india/"},
-  {"section": "International", "headline": "Unrest in Bangladesh border town before Hasina return", "summary": "Tensions rose ahead of former PM Sheikh Hasina's planned homecoming on Monday.", "sources": ["Daily Mirror", "Newswire"], "url": "https://www.dailymirror.lk/international/Unrest-grows-in-Bangladesh-border-town-ahead-of-Sheikh-Hasinas-planned-return/107-358069"},
-  {"section": "International", "headline": "Nigeria crowd crush kills 21 at food handout", "summary": "People waiting for food and Christmas gifts died in a crush; the toll rose to 21.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/international/Crowd-crush-kills-21-people-waiting-for-food-and-Christmas-gifts-in-Nigeria/107-358074"},
-  {"section": "International", "headline": "Pro-Netanyahu protesters clash with Israeli police", "summary": "Scores of people were injured in clashes between demonstrators and police in Israel.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/international/Scores-injured-as-Pro-Netanyahu-protesters-clash-with-Israeli-police/107-358071"}
- ]}
+  {
+   "section": "Top stories",
+   "headline": "Probe underway into Media Ministry fire",
+   "summary": "Police and the Government Analyst are investigating the Asidisi Medura blaze; cause not yet known.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/27/media-ministry-fire-deputy-minister-clarifies-inquiry-underway/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "CBSL orders 12 free banking services",
+   "summary": "New rules from June 2027 make balance checks and cash deposits free and require upfront fee disclosure.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/27/cbsl-issues-guidelines-on-disclosure-and-pricing-transparency-of-fees-and-charges"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Customs duty on all vehicle batteries dropped",
+   "summary": "From 1 January the 10% duty on non-EV batteries goes, covering lead-acid and lithium-ion types.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/recomended-news/Government-removes-customs-duty-on-vehicle-batteries-from-January-1/277-358080"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Chameera, Binura out of final T20I vs India",
+   "summary": "Ankle and back injuries rule both pacers out of tonight's series finale in Pune.",
+   "sources": [
+    "Newsfirst",
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/27/injured-chameera-and-fernando-ruled-out-of-final-t20i-against-india"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Amber thunderstorm alert for 12 districts",
+   "summary": "Lightning, rain over 50 mm and 60-70 km/h gusts are possible in the west and south until 11:30 PM.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/27/amber-thunderstorm-warnings-issued-for-12-districts/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Kilinochchi salt works revived after 36 years",
+   "summary": "A Rs 1.2 billion project aims to produce 25,000 tonnes of salt a year at Kurinchathivu.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/27/kilinochchi-salt-works-to-be-revived-after-36-years-with-rs-1-2-billion-investment/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "UAE bookings to Sri Lanka up 250%",
+   "summary": "A UAE travel firm reports a surge in holiday bookings, helped by direct flights and lower costs.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/27/uae-travelers-show-growing-interest-in-sri-lanka-as-holiday-destination"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Tuition teacher's family held in Kurunegala robbery",
+   "summary": "Robbers tied up the family, took cash and jewellery, and fled in the teacher's jeep, later found abandoned.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/27/tuition-teachers-home-robbed-after-family-held-captive-in-kurunegala/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Principal held over Grade 1 bribe allegation",
+   "summary": "A Walasmulla principal is accused of seeking sexual favours for a school place; he denies it.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Principal-arrested-over-alleged-sexual-bribery-demand-for-Grade-1-admission/108-358082"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Bail for woman in Ududumbara DS dispute",
+   "summary": "A woman from a Kalugala shelter was bailed after a row in which the Divisional Secretary was hurt.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/27/woman-released-on-bail-over-dispute-with-ududumbara-divisional-secretary"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "3 tonnes of unlabelled coconut oil seized",
+   "summary": "The CAA seized the oil in Mattakkuliya and sealed a truck of grain kept in rat-infested conditions.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/27/3-tonnes-of-mystery-coconut-oil-uncovered-in-colombo-raid/"
+  },
+  {
+   "section": "International",
+   "headline": "Maldives makes Israeli passport ban permanent",
+   "summary": "The Maldives has made its entry ban on Israeli passport holders permanent.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/international/Maldives-makes-ban-on-Israeli-passport-holders-permanent/107-358083"
+  },
+  {
+   "section": "International",
+   "headline": "Top Hezbollah commander killed in air strike",
+   "summary": "Hezbollah's top military commander was killed in an Israeli air strike.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/international/Hezbollahs-top-military-commander-killed-in-Israeli-air-strike/107-358075"
+  },
+  {
+   "section": "International",
+   "headline": "Four killed in Nepal helicopter crash",
+   "summary": "A helicopter crash in Nepal left four people dead.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/international/Four-killed-in-Nepal-helicopter-crash/107-358081"
+  }
+ ]
+}

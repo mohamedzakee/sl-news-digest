@@ -1,137 +1,17 @@
-{
- "generatedAt": 1798371184034,
- "generatedAtText": "Sun 27 Dec 2026, 5:03 PM",
+{"generatedAt": 1798389183227,
+ "generatedAtText": "Sun 27 Dec 2026, 10:03 PM",
  "status": "Couldn't read: Daily News",
  "items": [
-  {
-   "section": "Top stories",
-   "headline": "Probe underway into Media Ministry fire",
-   "summary": "Police and the Government Analyst are investigating the Asidisi Medura blaze; cause not yet known.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/27/media-ministry-fire-deputy-minister-clarifies-inquiry-underway/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "CBSL orders 12 free banking services",
-   "summary": "New rules from June 2027 make balance checks and cash deposits free and require upfront fee disclosure.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/27/cbsl-issues-guidelines-on-disclosure-and-pricing-transparency-of-fees-and-charges"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Customs duty on all vehicle batteries dropped",
-   "summary": "From 1 January the 10% duty on non-EV batteries goes, covering lead-acid and lithium-ion types.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/recomended-news/Government-removes-customs-duty-on-vehicle-batteries-from-January-1/277-358080"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Chameera, Binura out of final T20I vs India",
-   "summary": "Ankle and back injuries rule both pacers out of tonight's series finale in Pune.",
-   "sources": [
-    "Newsfirst",
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/27/injured-chameera-and-fernando-ruled-out-of-final-t20i-against-india"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Amber thunderstorm alert for 12 districts",
-   "summary": "Lightning, rain over 50 mm and 60-70 km/h gusts are possible in the west and south until 11:30 PM.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/27/amber-thunderstorm-warnings-issued-for-12-districts/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Kilinochchi salt works revived after 36 years",
-   "summary": "A Rs 1.2 billion project aims to produce 25,000 tonnes of salt a year at Kurinchathivu.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/27/kilinochchi-salt-works-to-be-revived-after-36-years-with-rs-1-2-billion-investment/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "UAE bookings to Sri Lanka up 250%",
-   "summary": "A UAE travel firm reports a surge in holiday bookings, helped by direct flights and lower costs.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/27/uae-travelers-show-growing-interest-in-sri-lanka-as-holiday-destination"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Tuition teacher's family held in Kurunegala robbery",
-   "summary": "Robbers tied up the family, took cash and jewellery, and fled in the teacher's jeep, later found abandoned.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/27/tuition-teachers-home-robbed-after-family-held-captive-in-kurunegala/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Principal held over Grade 1 bribe allegation",
-   "summary": "A Walasmulla principal is accused of seeking sexual favours for a school place; he denies it.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Principal-arrested-over-alleged-sexual-bribery-demand-for-Grade-1-admission/108-358082"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Bail for woman in Ududumbara DS dispute",
-   "summary": "A woman from a Kalugala shelter was bailed after a row in which the Divisional Secretary was hurt.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/27/woman-released-on-bail-over-dispute-with-ududumbara-divisional-secretary"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "3 tonnes of unlabelled coconut oil seized",
-   "summary": "The CAA seized the oil in Mattakkuliya and sealed a truck of grain kept in rat-infested conditions.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/27/3-tonnes-of-mystery-coconut-oil-uncovered-in-colombo-raid/"
-  },
-  {
-   "section": "International",
-   "headline": "Maldives makes Israeli passport ban permanent",
-   "summary": "The Maldives has made its entry ban on Israeli passport holders permanent.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/international/Maldives-makes-ban-on-Israeli-passport-holders-permanent/107-358083"
-  },
-  {
-   "section": "International",
-   "headline": "Top Hezbollah commander killed in air strike",
-   "summary": "Hezbollah's top military commander was killed in an Israeli air strike.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/international/Hezbollahs-top-military-commander-killed-in-Israeli-air-strike/107-358075"
-  },
-  {
-   "section": "International",
-   "headline": "Four killed in Nepal helicopter crash",
-   "summary": "A helicopter crash in Nepal left four people dead.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/international/Four-killed-in-Nepal-helicopter-crash/107-358081"
-  }
- ]
-}
+  {"section": "Top stories", "headline": "Escaped US ex-candidate recaptured in India", "summary": "Lucifer Everylove, held for visa breaches, was caught in Tamil Nadu after trying to reach Sri Lanka.", "sources": ["Newswire", "Newsfirst"], "url": "https://www.newswire.lk/2026/12/27/former-us-presidential-candidate-recaptured-in-india-tried-to-reach-sri-lanka/"},
+  {"section": "Top stories", "headline": "Woman dies after Dehiwala shooting", "summary": "A woman shot in Malwatta, Dehiwala died in hospital; the gunmen escaped on a motorcycle.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/27/woman-injured-in-dehiwala-shooting/"},
+  {"section": "Top stories", "headline": "PM: no political shield for drug traffickers", "summary": "PM Amarasuriya said traffickers must surrender and suspects abroad will be brought back.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/27/pm-harini-warns-drug-traffickers-surrender-or-face-arrest-no-political-protection/"},
+  {"section": "Top stories", "headline": "Ten senior lawyers named President's Counsel", "summary": "President Dissanayake appointed ten senior attorneys as President's Counsels under the Constitution.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/President-appoints-ten-senior-attorneys-as-Presidents-Counsels/108-358093"},
+  {"section": "Top stories", "headline": "Sri Lanka targets 3.5 million tourists in 2027", "summary": "The Tourism Deputy Minister set the goal as 2026 arrivals head for about 2.4 million.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/27/sri-lanka-targets-3-5-million-tourist-arrivals-in-2027"},
+  {"section": "Politics & Government", "headline": "SLPP plans 100 religious rites for Namal", "summary": "The SLPP began interfaith ceremonies seeking blessings for jailed organiser Namal Rajapaksa.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/SLPP-plans-100-religious-ceremonies-to-invoke-blessings-for-Namal-and-Sri-Lanka/108-358089"},
+  {"section": "Economy & Business", "headline": "12 banking services to become free", "summary": "New CBSL rules make statements, balance checks and some deposits free from June 1, 2027.", "sources": ["Daily Mirror", "Newswire", "Newsfirst"], "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-introduces-12-free-banking-services-under-new-consumer-protection-guidelines/108-358090"},
+  {"section": "Economy & Business", "headline": "Collect number plates by January 31", "summary": "The DMT holds 100,000+ uncollected plates and says unclaimed ones will be destroyed.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/27/vehicle-owners-urged-to-collect-pending-number-plates-before-january-31"},
+  {"section": "Sports", "headline": "Kohli criticises fans who mobbed family car", "summary": "Virat Kohli said fans banging on his car windows scared his children on a holiday in Kabini.", "sources": ["Newsfirst", "Daily Mirror", "Newswire"], "url": "https://english.newsfirst.lk/2026/12/27/virat-kohli-calls-out-fans-for-banging-on-car-windows-during-family-holiday-in-kabini"},
+  {"section": "Sports", "headline": "National Lifesaving Championship at Mt Lavinia", "summary": "Over 300 competitors took part in the 75th anniversary lifesaving championship.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/27/75th-anniversary-national-lifesaving-championships-2026-sri-lanka%e2%80%99s-top-lifesavers-compete-for-podium-honours"},
+  {"section": "International", "headline": "Bolivia heatwave kills 13", "summary": "Bolivia's president said an El Niño-linked heatwave killed 13 and La Paz floods killed nine.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/international/El-Niño-linked-heatwave-in-Bolivia-kills-13-president-says/107-358092"},
+  {"section": "International", "headline": "Nepal helicopter crash kills all four aboard", "summary": "A helicopter crashed on a mountain in Nepal, killing everyone on board.", "sources": ["Newsfirst", "Daily Mirror"], "url": "https://english.newsfirst.lk/2026/12/27/helicopter-crash-on-a-nepal-mountain-kills-all-4-aboard"}
+ ]}

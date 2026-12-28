@@ -1,245 +1,226 @@
 {
- "generatedAt": 1798439561098,
- "generatedAtText": "Mon 28 Dec 2026, 12:02 PM",
+ "generatedAt": 1798457589831,
+ "generatedAtText": "Mon 28 Dec 2026, 5:03 PM",
  "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "Litro says gas distribution back to normal today",
-   "summary": "Two LPG shipments due today and Dec 31; chairman denies low-stock claim behind terminal closure.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Litro-gas-distribution-to-resume-normally-today-with-two-shipments-expected/108-358112"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Record tourist arrival expected at noon today",
-   "summary": "2026 arrivals set to pass 2025's record of 2.36 million, with December heading for a monthly high.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-readies-to-welcome-record-breaking-tourist-today/108-358104"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Woman shot dead in Dehiwala; drug dispute suspected",
-   "summary": "Two gunmen on a motorcycle shot a 49-year-old woman; police link it to a drug-trade dispute.",
+   "headline": "Sri Lanka breaks annual tourist arrivals record",
+   "summary": "The 2,362,522nd visitor of 2026 landed today, edging past the 2025 total.",
    "sources": [
     "Newswire",
     "Newsfirst",
     "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/28/dehiwala-shooting-police-reveal-suspected-cause/"
+   "url": "https://www.newswire.lk/2026/12/28/sri-lanka-sets-new-annual-tourist-arrivals-record-with-2-36-million/"
   },
   {
    "section": "Top stories",
-   "headline": "PM warns drug traffickers: no political protection",
-   "summary": "PM Amarasuriya said traffickers must stop or face strong action, with no shielding by politicians.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/No-mercy-for-drug-traffickers-PM-warns/108-358101"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Post-IMF programme path under review, minister says",
-   "summary": "A committee is studying next steps; the current EFF is due to end around March-April after the 8th review.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/28/next-steps-after-imf-extended-fund-facility-programme-currently-being-assessed-says-minister"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Names of 10 new President's Counsel emerge",
-   "summary": "Ten senior attorneys have been appointed President's Counsel ahead of the formal announcement.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/28/10-new-presidents-counsel-names-emerge-ahead-of-official-announcement/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Logo marks 75 years of Japan-Sri Lanka ties",
-   "summary": "A Sri Lankan designer created the official logo for the diplomatic anniversary.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/28/sri-lankan-designer-creates-official-logo-for-75-years-of-japan-sri-lanka-diplomatic-relations"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Import levy removed on newsprint and batteries",
-   "summary": "Gazette exempts newsprint and some lead-acid and lithium-ion batteries from PAL from Jan 1, 2027.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/28/new-year-tax-relief-sri-lanka-removes-import-levy-on-3-product-categories/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Bakery prices may rise on higher input costs",
-   "summary": "Bakery owners cite rising egg, sugar and margarine costs plus gas shortages, and seek tax relief.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Bakery-product-prices-may-increase-amid-rising-production-costs/108-358113"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Expressways earn Rs. 415 million in 8 festive days",
-   "summary": "Holiday traffic pushed expressway toll revenue to Rs. 415 million over eight days.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/28/sri-lanka-expressways-generate-rs-415-million-in-revenue-over-8-days/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Rupee slips slightly against the US dollar",
-   "summary": "The rupee weakened marginally in today's dollar rates.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/28/dollar-rate-today-sri-lankan-rupee-depreciates-slightly-against-usd-12/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Island-wide police drive nets hundreds of suspects",
-   "summary": "IGP-ordered operation on Dec 27 caught wanted suspects plus hundreds of drunk and reckless drivers.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/28/police-arrest-over-300-suspects-in-special-island-wide-operation"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Father faces action over son, 14, driving on expressway",
-   "summary": "Police are taking legal action against a father who let his 14-year-old drive on an expressway.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/28/father-faces-legal-action-for-allowing-14-year-old-child-to-drive-on-expressway/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Three Indians held for working on tourist visas",
-   "summary": "Three Indian nationals were arrested in Unawatuna for working while on tourist visas.",
-   "sources": [
-    "Newswire",
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/28/three-indian-nationals-arrested-for-working-on-tourist-visas-in-unawatuna"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Consumer authority fines top Rs. 17.5m in festive raids",
-   "summary": "The CAA carried out 2,762 raids over the festive season.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/28/festive-season-crackdown-caa-conducts-2762-raids-fines-exceed-rs-17-5-million/"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Northeast monsoon active; heavy showers over 50 mm",
-   "summary": "Rain expected in North, North-central, East, Uva and some central and southern districts.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-facing-active-Northeast-monsoon-conditions/108-358114"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Rough seas with winds up to 50 kmph forecast",
-   "summary": "Fishing and naval communities are advised to stay alert in fairly rough sea areas.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/28/sea-weather-winds-up-to-50-kmph-and-fairly-rough-seas-expected/"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Coast Guard warns of drowning risk this season",
-   "summary": "About 650 people drown each year; beachgoers are urged to take care over the holidays.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/28/650-drowning-deaths-annually-coast-guard-issues-festive-season-warning/"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Dengue threat grows in Kalmunai",
-   "summary": "Health officials urge immediate action to contain the spreading dengue outbreak.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/28/growing-dengue-threat-in-kalmunai-warn-of-immediate-action-to-contain-the-spread-of-dengue"
-  },
-  {
-   "section": "Sports",
-   "headline": "Mendis blames Powerplay failures for 3-0 loss",
-   "summary": "After India's T20I sweep, Kusal Mendis said he must improve his shot selection.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Mendis-admits-Powerplay-failures-cost-Sri-Lanka-series/108-358098"
-  },
-  {
-   "section": "Sports",
-   "headline": "Harsha Bhogle pleads for balance after run fest",
-   "summary": "The commentator urged a fairer contest between bat and ball after the high-scoring series.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/28/give-us-our-game-back-harsha-bhogle-makes-emotional-plea-after-india-sri-lanka-run-fest/"
-  },
-  {
-   "section": "International",
-   "headline": "Sheikh Hasina heads to Bangladesh border",
-   "summary": "Reports say the ex-PM reached Kolkata ahead of a planned return, with border security tightened.",
+   "headline": "Exports reach US$17bn in first 11 months",
+   "summary": "Export earnings for January to November rose 7.81% year on year.",
    "sources": [
     "Newswire",
     "Newsfirst",
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/international/Sheikh-Hasina-lands-in-Kolkata-ahead-of-planned-Bangladesh-return-security-tightened-at-border/107-358100"
+   "url": "https://www.newswire.lk/2026/12/28/sri-lankas-export-earnings-grow-7-81-to-17-billion-in-jan-nov-2026/"
   },
   {
-   "section": "International",
-   "headline": "Trump calls Taiwan part of China, rejects chip bill",
-   "summary": "Trump said he won't sign an AI chip export bill; Taiwan said it is not subordinate to China.",
+   "section": "Top stories",
+   "headline": "SriLankan cabin crew plan further industrial action",
+   "summary": "Union says its strike notice stands; timing and flight impact not yet stated.",
    "sources": [
-    "Daily Mirror",
-    "Newsfirst"
+    "Newswire",
+    "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/international/Donald-Trump-calls-Taiwan-part-of-China/107-358115"
+   "url": "https://www.newswire.lk/2026/12/28/srilankan-airlines-cabin-crew-union-announces-further-industrial-action/"
   },
   {
-   "section": "International",
-   "headline": "Kashmir hit by heaviest snowfall in decades",
-   "summary": "At least seven people have been killed in the severe snowfall.",
+   "section": "Top stories",
+   "headline": "Lightning alert for 12 districts until 11.30 PM",
+   "summary": "Amber warning covers Colombo, Gampaha, Galle, Kalutara, Ratnapura and others.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/28/kashmir-hit-by-heaviest-snowfall-in-decades-at-least-seven-killed/"
+   "url": "https://www.newswire.lk/2026/12/28/warning-issued-for-thunderstorms-and-severe-lightning-in-12-districts/"
   },
   {
-   "section": "International",
-   "headline": "Serbia's student movement claims election win",
-   "summary": "The student-led movement declared victory in Serbia's presidential election.",
+   "section": "Top stories",
+   "headline": "US strikes Cuba; Havana calls it illegal",
+   "summary": "Trump says a Havana port drone site was destroyed; Cuba says the attack breaks international law.",
+   "sources": [
+    "Newsfirst",
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/28/trump-announces-us-military-strike-on-cuba-claims-havana-naval-shipyard-destroyed"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "IGP asked to report on LTTE revival claims",
+   "summary": "Ministry seeks report after India's NIA raids in Tamil Nadu; minister yet to receive it.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Serbias-student-led-movement-declares-victory-in-presidential-election/108-358097"
+   "url": "https://www.dailymirror.lk/breaking-news/IGP-urged-to-submit-report-on-LTTE-revival-attempt/108-358120"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Harsha de Silva warns as inflation nears 10%",
+   "summary": "The SJB MP questions cost-of-living strain and cautions against quitting the IMF programme.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/How-much-tighter-can-people-pull-their-belts-Harsha-questions-as-inflation-nears-10/108-358155"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Grade 2 and 6 education reforms start Jan 4",
+   "summary": "The next phase of the school curriculum reforms begins with the new term.",
+   "sources": [
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/28/education-reforms-for-grades-2-and-6-to-begin-january-4"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Namal Rajapaksa voices support for Sheikh Hasina",
+   "summary": "The SLPP MP called for the former Bangladesh PM's rights to be protected.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Namal-backs-Sheikh-Hasina-calls-for-protection-of-her-rights/108-358151"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Central Bank flags cyber and payment-scam risks",
+   "summary": "Q3 review also notes bank lending up 22.6% and capital buffers easing to 17.5%.",
+   "sources": [
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/28/central-bank-warns-of-cybercrime-and-digital-payment-scams-in-sri-lanka"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Finance companies' bad loans jump Rs. 36bn",
+   "summary": "Non-performing loans at finance firms rose sharply over three months.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/business/Finance-companies-bad-loans-jump-Rs-36bn-in-three-months/215-358137"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Customs warns importers on digital signatures",
+   "summary": "Importers are reminded that digital signatures on documents are now mandatory.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/28/customs-warns-importers-over-mandatory-digital-signatures"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Vietnam bricks to restore archaeological sites",
+   "summary": "Government plans to import bricks from Vietnam for heritage restoration work.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Govt-to-import-bricks-from-Vietnam-for-restoration-of-archaeological-sites/108-358128"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Man, 47, dies after assault in Chilaw",
+   "summary": "He collapsed after an attack following an argument; police are hunting the suspect.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/28/47-year-old-man-killed-in-assault-in-chilaw"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Ganemulla Sanjeewa case: suspect gives statement",
+   "summary": "'Gampaha Osmand' made a confidential statement in the murder probe.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/28/ganemulla-sanjeewa-murder-gampaha-osmand-makes-confidential-statement"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Three elephants and three people die in a week",
+   "summary": "Wildlife data for Dec 14 to 20 show the East had the most elephant deaths.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/3-elephants-killed-in-Eastern-Province-3-people-die-in-one-week/108-358154"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Woman killed, seven hurt in Matale crash",
+   "summary": "A 22-year-old woman died and seven were injured in a road accident.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/28/22-year-old-woman-killed-seven-injured-in-matale-road-accident/"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Dengue cases top 125,000 with 87 deaths",
+   "summary": "Year-to-date dengue figures pass 125,000 nationwide.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/28/dengue-cases-surpass-125000-in-sri-lanka-this-year-87-deaths-reported/"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Doctor says provincial hospitals in disrepair",
+   "summary": "Poor maintenance is leaving provincial hospitals run down, a doctor warns.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Provincial-hospitals-falling-into-disrepair-due-to-maintenance-failures-Doctor/108-358144"
+  },
+  {
+   "section": "Sports",
+   "headline": "Four national athletes fail doping tests in 2026",
+   "summary": "Four positives from 152 tests; agency criticises weak federation engagement.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/28/four-national-level-athletes-test-positive-for-banned-substances-in-2026/"
+  },
+  {
+   "section": "International",
+   "headline": "Hasina turned back at Bangladesh border",
+   "summary": "Barred at Benapole, she returned to Delhi; supporters clashed with police.",
+   "sources": [
+    "Daily Mirror",
+    "Newsfirst",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/international/Sheikh-Hasina-denied-entry-at-Bangladesh-border-to-return-to-Delhi/107-358143"
+  },
+  {
+   "section": "International",
+   "headline": "Japan appeals ruling over Sri Lankan's death",
+   "summary": "The Japanese government is appealing a court ruling over the death of a Sri Lankan national.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Japan-govt-appeals-ruling-over-Sri-Lankans-death/108-358145"
+  },
+  {
+   "section": "International",
+   "headline": "Singapore charges firm in Nvidia chip scandal",
+   "summary": "Singapore is the first country to charge Megaspeed over the chip case.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/international/Singapore-becomes-first-country-to-charge-Megaspeed-in-Nvidia-chip-scandal/107-358106"
   }
  ]
 }

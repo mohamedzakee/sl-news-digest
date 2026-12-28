@@ -1,17 +1,245 @@
-{"generatedAt": 1798389183227,
- "generatedAtText": "Sun 27 Dec 2026, 10:03 PM",
+{
+ "generatedAt": 1798439561098,
+ "generatedAtText": "Mon 28 Dec 2026, 12:02 PM",
  "status": "Couldn't read: Daily News",
  "items": [
-  {"section": "Top stories", "headline": "Escaped US ex-candidate recaptured in India", "summary": "Lucifer Everylove, held for visa breaches, was caught in Tamil Nadu after trying to reach Sri Lanka.", "sources": ["Newswire", "Newsfirst"], "url": "https://www.newswire.lk/2026/12/27/former-us-presidential-candidate-recaptured-in-india-tried-to-reach-sri-lanka/"},
-  {"section": "Top stories", "headline": "Woman dies after Dehiwala shooting", "summary": "A woman shot in Malwatta, Dehiwala died in hospital; the gunmen escaped on a motorcycle.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/27/woman-injured-in-dehiwala-shooting/"},
-  {"section": "Top stories", "headline": "PM: no political shield for drug traffickers", "summary": "PM Amarasuriya said traffickers must surrender and suspects abroad will be brought back.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2026/12/27/pm-harini-warns-drug-traffickers-surrender-or-face-arrest-no-political-protection/"},
-  {"section": "Top stories", "headline": "Ten senior lawyers named President's Counsel", "summary": "President Dissanayake appointed ten senior attorneys as President's Counsels under the Constitution.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/President-appoints-ten-senior-attorneys-as-Presidents-Counsels/108-358093"},
-  {"section": "Top stories", "headline": "Sri Lanka targets 3.5 million tourists in 2027", "summary": "The Tourism Deputy Minister set the goal as 2026 arrivals head for about 2.4 million.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/27/sri-lanka-targets-3-5-million-tourist-arrivals-in-2027"},
-  {"section": "Politics & Government", "headline": "SLPP plans 100 religious rites for Namal", "summary": "The SLPP began interfaith ceremonies seeking blessings for jailed organiser Namal Rajapaksa.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/SLPP-plans-100-religious-ceremonies-to-invoke-blessings-for-Namal-and-Sri-Lanka/108-358089"},
-  {"section": "Economy & Business", "headline": "12 banking services to become free", "summary": "New CBSL rules make statements, balance checks and some deposits free from June 1, 2027.", "sources": ["Daily Mirror", "Newswire", "Newsfirst"], "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-introduces-12-free-banking-services-under-new-consumer-protection-guidelines/108-358090"},
-  {"section": "Economy & Business", "headline": "Collect number plates by January 31", "summary": "The DMT holds 100,000+ uncollected plates and says unclaimed ones will be destroyed.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/27/vehicle-owners-urged-to-collect-pending-number-plates-before-january-31"},
-  {"section": "Sports", "headline": "Kohli criticises fans who mobbed family car", "summary": "Virat Kohli said fans banging on his car windows scared his children on a holiday in Kabini.", "sources": ["Newsfirst", "Daily Mirror", "Newswire"], "url": "https://english.newsfirst.lk/2026/12/27/virat-kohli-calls-out-fans-for-banging-on-car-windows-during-family-holiday-in-kabini"},
-  {"section": "Sports", "headline": "National Lifesaving Championship at Mt Lavinia", "summary": "Over 300 competitors took part in the 75th anniversary lifesaving championship.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2026/12/27/75th-anniversary-national-lifesaving-championships-2026-sri-lanka%e2%80%99s-top-lifesavers-compete-for-podium-honours"},
-  {"section": "International", "headline": "Bolivia heatwave kills 13", "summary": "Bolivia's president said an El Niño-linked heatwave killed 13 and La Paz floods killed nine.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/international/El-Niño-linked-heatwave-in-Bolivia-kills-13-president-says/107-358092"},
-  {"section": "International", "headline": "Nepal helicopter crash kills all four aboard", "summary": "A helicopter crashed on a mountain in Nepal, killing everyone on board.", "sources": ["Newsfirst", "Daily Mirror"], "url": "https://english.newsfirst.lk/2026/12/27/helicopter-crash-on-a-nepal-mountain-kills-all-4-aboard"}
- ]}
+  {
+   "section": "Top stories",
+   "headline": "Litro says gas distribution back to normal today",
+   "summary": "Two LPG shipments due today and Dec 31; chairman denies low-stock claim behind terminal closure.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Litro-gas-distribution-to-resume-normally-today-with-two-shipments-expected/108-358112"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Record tourist arrival expected at noon today",
+   "summary": "2026 arrivals set to pass 2025's record of 2.36 million, with December heading for a monthly high.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-readies-to-welcome-record-breaking-tourist-today/108-358104"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Woman shot dead in Dehiwala; drug dispute suspected",
+   "summary": "Two gunmen on a motorcycle shot a 49-year-old woman; police link it to a drug-trade dispute.",
+   "sources": [
+    "Newswire",
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/28/dehiwala-shooting-police-reveal-suspected-cause/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "PM warns drug traffickers: no political protection",
+   "summary": "PM Amarasuriya said traffickers must stop or face strong action, with no shielding by politicians.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/No-mercy-for-drug-traffickers-PM-warns/108-358101"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Post-IMF programme path under review, minister says",
+   "summary": "A committee is studying next steps; the current EFF is due to end around March-April after the 8th review.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/28/next-steps-after-imf-extended-fund-facility-programme-currently-being-assessed-says-minister"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Names of 10 new President's Counsel emerge",
+   "summary": "Ten senior attorneys have been appointed President's Counsel ahead of the formal announcement.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/28/10-new-presidents-counsel-names-emerge-ahead-of-official-announcement/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Logo marks 75 years of Japan-Sri Lanka ties",
+   "summary": "A Sri Lankan designer created the official logo for the diplomatic anniversary.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/28/sri-lankan-designer-creates-official-logo-for-75-years-of-japan-sri-lanka-diplomatic-relations"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Import levy removed on newsprint and batteries",
+   "summary": "Gazette exempts newsprint and some lead-acid and lithium-ion batteries from PAL from Jan 1, 2027.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/28/new-year-tax-relief-sri-lanka-removes-import-levy-on-3-product-categories/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Bakery prices may rise on higher input costs",
+   "summary": "Bakery owners cite rising egg, sugar and margarine costs plus gas shortages, and seek tax relief.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Bakery-product-prices-may-increase-amid-rising-production-costs/108-358113"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Expressways earn Rs. 415 million in 8 festive days",
+   "summary": "Holiday traffic pushed expressway toll revenue to Rs. 415 million over eight days.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/28/sri-lanka-expressways-generate-rs-415-million-in-revenue-over-8-days/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Rupee slips slightly against the US dollar",
+   "summary": "The rupee weakened marginally in today's dollar rates.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/28/dollar-rate-today-sri-lankan-rupee-depreciates-slightly-against-usd-12/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Island-wide police drive nets hundreds of suspects",
+   "summary": "IGP-ordered operation on Dec 27 caught wanted suspects plus hundreds of drunk and reckless drivers.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/28/police-arrest-over-300-suspects-in-special-island-wide-operation"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Father faces action over son, 14, driving on expressway",
+   "summary": "Police are taking legal action against a father who let his 14-year-old drive on an expressway.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/28/father-faces-legal-action-for-allowing-14-year-old-child-to-drive-on-expressway/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Three Indians held for working on tourist visas",
+   "summary": "Three Indian nationals were arrested in Unawatuna for working while on tourist visas.",
+   "sources": [
+    "Newswire",
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/28/three-indian-nationals-arrested-for-working-on-tourist-visas-in-unawatuna"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Consumer authority fines top Rs. 17.5m in festive raids",
+   "summary": "The CAA carried out 2,762 raids over the festive season.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/28/festive-season-crackdown-caa-conducts-2762-raids-fines-exceed-rs-17-5-million/"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Northeast monsoon active; heavy showers over 50 mm",
+   "summary": "Rain expected in North, North-central, East, Uva and some central and southern districts.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-facing-active-Northeast-monsoon-conditions/108-358114"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Rough seas with winds up to 50 kmph forecast",
+   "summary": "Fishing and naval communities are advised to stay alert in fairly rough sea areas.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/28/sea-weather-winds-up-to-50-kmph-and-fairly-rough-seas-expected/"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Coast Guard warns of drowning risk this season",
+   "summary": "About 650 people drown each year; beachgoers are urged to take care over the holidays.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/28/650-drowning-deaths-annually-coast-guard-issues-festive-season-warning/"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Dengue threat grows in Kalmunai",
+   "summary": "Health officials urge immediate action to contain the spreading dengue outbreak.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/28/growing-dengue-threat-in-kalmunai-warn-of-immediate-action-to-contain-the-spread-of-dengue"
+  },
+  {
+   "section": "Sports",
+   "headline": "Mendis blames Powerplay failures for 3-0 loss",
+   "summary": "After India's T20I sweep, Kusal Mendis said he must improve his shot selection.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Mendis-admits-Powerplay-failures-cost-Sri-Lanka-series/108-358098"
+  },
+  {
+   "section": "Sports",
+   "headline": "Harsha Bhogle pleads for balance after run fest",
+   "summary": "The commentator urged a fairer contest between bat and ball after the high-scoring series.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/28/give-us-our-game-back-harsha-bhogle-makes-emotional-plea-after-india-sri-lanka-run-fest/"
+  },
+  {
+   "section": "International",
+   "headline": "Sheikh Hasina heads to Bangladesh border",
+   "summary": "Reports say the ex-PM reached Kolkata ahead of a planned return, with border security tightened.",
+   "sources": [
+    "Newswire",
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/international/Sheikh-Hasina-lands-in-Kolkata-ahead-of-planned-Bangladesh-return-security-tightened-at-border/107-358100"
+  },
+  {
+   "section": "International",
+   "headline": "Trump calls Taiwan part of China, rejects chip bill",
+   "summary": "Trump said he won't sign an AI chip export bill; Taiwan said it is not subordinate to China.",
+   "sources": [
+    "Daily Mirror",
+    "Newsfirst"
+   ],
+   "url": "https://www.dailymirror.lk/international/Donald-Trump-calls-Taiwan-part-of-China/107-358115"
+  },
+  {
+   "section": "International",
+   "headline": "Kashmir hit by heaviest snowfall in decades",
+   "summary": "At least seven people have been killed in the severe snowfall.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/28/kashmir-hit-by-heaviest-snowfall-in-decades-at-least-seven-killed/"
+  },
+  {
+   "section": "International",
+   "headline": "Serbia's student movement claims election win",
+   "summary": "The student-led movement declared victory in Serbia's presidential election.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Serbias-student-led-movement-declares-victory-in-presidential-election/108-358097"
+  }
+ ]
+}

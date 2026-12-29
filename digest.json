@@ -1,167 +1,204 @@
 {
- "generatedAt": 1798475601439,
- "generatedAtText": "Mon 28 Dec 2026, 10:03 PM",
+ "generatedAt": 1798525967235,
+ "generatedAtText": "Tue 29 Dec 2026, 12:02 PM",
  "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "Cabin crew strike: union and airline clash on flights",
-   "summary": "Union says about 15 flights were cancelled; SriLankan Airlines insists flights run on schedule.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Nearly-15-international-flights-cancelled-as-cabin-crew-launch-strike/108-358167"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Sri Lanka urges restraint after US strikes on Cuba",
-   "summary": "Govt voiced concern, opposed use of force and called for dialogue and respect for Cuba's sovereignty.",
+   "headline": "Cuba cuts diplomatic ties with the US",
+   "summary": "Havana broke off relations after US strikes; UN Security Council meets in emergency session.",
    "sources": [
     "Newsfirst",
-    "Daily Mirror",
-    "Newswire"
+    "Daily Mirror"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/28/sri-lanka-insists-cuba%e2%80%99s-sovereignty-and-territorial-integrity-must-be-respected"
+   "url": "https://english.newsfirst.lk/2026/12/29/cuba-breaks-off-diplomatic-ties-with-the-us"
   },
   {
    "section": "Top stories",
-   "headline": "Navy helps evacuate flooded Valaichchenai",
-   "summary": "Overflowing Maduru Oya and Rambakan Oya cut roads in an area home to over 11,000 people.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/28/navy-coast-guard-help-evacuate-residents-amid-flooding-in-valaichchenai/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Heavy rain over 100 mm forecast for tomorrow",
-   "summary": "Western, Sabaragamuwa, Central provinces and Galle, Matara may see heavy afternoon showers on Dec 29.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/28/heavy-showers-over-100-mm-expected-tomorrow-across-sri-lanka/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "LP gas ship arrives; 250,000 cylinders to Dec 30",
-   "summary": "Litro says a second shipment is due Dec 30 as the Opposition warns the shortage is worsening.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/28/gas-shortage-litro-chairman-provides-fresh-update-on-supplies/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "President appoints 10 new President's Counsel",
-   "summary": "The lawyers were named at the Presidential Secretariat under Article 33(e) of the Constitution.",
-   "sources": [
-    "Newsfirst",
-    "Newswire"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/28/sri-lanka-appoints-10-new-president%e2%80%99s-counsel"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Envoy presents credentials in Uruguay",
-   "summary": "Talks covered visa exemptions for official passports and trade, tourism and energy cooperation.",
+   "headline": "Namal Rajapaksa produced in court over Krrish case",
+   "summary": "Remanded MP brought to Colombo court over an alleged Rs. 70M bribe linked to Indian firm Krrish.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-makes-diplomatic-history-with-Uruguay/108-358169"
+   "url": "https://www.dailymirror.lk/breaking-news/Namal-brought-to-Colombo-Magistrates-Court-over-Krrish-case/108-358192"
+  },
+  {
+   "section": "Top stories",
+   "headline": "SriLankan cabin crew strike suspended within hours",
+   "summary": "Flight attendants called off token strike; airline says all flights ran on schedule.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/29/srilankan-airlines-says-cabin-crew-strike-suspended-within-hours/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Kalawana shooting: sergeant remanded till Jan 8",
+   "summary": "Sergeant who shot a constable is suspended and remanded; he is under treatment in Ratnapura.",
+   "sources": [
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/29/police-sergeant-remanded-until-january-8-over-shooting-of-constable-in-kalawana"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Heavy rain above 100 mm forecast today",
+   "summary": "Western, Sabaragamuwa, Central provinces and Galle, Matara may get over 100 mm; rough seas too.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/29/heavy-rainfall-above-100-mm-expected-in-several-areas-today/"
   },
   {
    "section": "Politics & Government",
-   "headline": "A/L 2026 re-scrutiny applications now open",
-   "summary": "Online applications run until January 11, 2027, at Rs. 250 per subject.",
+   "headline": "UNP accuses Govt and JVP of double stance on Cuba",
+   "summary": "UNP says Govt urged dialogue while the JVP condemned the US strikes, and asks for clarity.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/29/what-is-this-lie-unp-slams-jvp-and-govt-over-double-stance-on-cuba/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "SLPP, Sagara warn of alleged LTTE revival bids",
+   "summary": "SLPP urges security forces to stay alert, citing Indian NIA raids over alleged LTTE recruitment.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/29/slpp-calls-for-heightened-vigilance-over-alleged-attempts-to-revive-ltte/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "CID asked to probe alleged Health Ministry data hack",
+   "summary": "Doctors' group says about 15,000 records may have been taken and wants a CID investigation.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/AL-2026-results-re-scrutiny-applications-open-from-today/108-358161"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Disability inclusion units for all state bodies",
-   "summary": "Govt plans dedicated disability inclusion units across all state institutions.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Disability-inclusion-units-planned-across-all-State-institutions/108-358165"
+   "url": "https://www.dailymirror.lk/breaking-news/CID-urged-to-probe-alleged-hacking-of-Health-Ministry-data/108-358188"
   },
   {
    "section": "Economy & Business",
-   "headline": "Exports to India top US$1bn in Jan-Nov",
-   "summary": "Up 12.48% year on year, led by pepper, base metals and electronics, though November dipped 4%.",
+   "headline": "Govt plans apparel factories at district level",
+   "summary": "President met apparel industry reps on regional factories and five-year export targets.",
    "sources": [
-    "Newswire"
+    "Daily Mirror",
+    "Newsfirst"
    ],
-   "url": "https://www.newswire.lk/2026/12/28/sri-lankas-exports-to-india-surpass-us-1-billion/"
+   "url": "https://www.dailymirror.lk/breaking-news/Government-plans-to-establish-apparel-factories-at-district-divisional-levels/108-358217"
   },
   {
    "section": "Economy & Business",
-   "headline": "Seylan Bank leads selective year-end CSE trade",
-   "summary": "Seylan Bank shares drove turnover on the Colombo bourse as trading stayed selective.",
+   "headline": "Rupee weakens further; selling near Rs. 338",
+   "summary": "Several banks raised USD rates; selling rates ranged roughly Rs. 336.75 to 338.50.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/29/dollar-rate-today-sri-lankan-rupee-depreciates-further-against-usd-8/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Japan: fix investor issues to draw new investment",
+   "summary": "Embassy says resolving existing Japanese firms' problems will build trust for fresh investment.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Seylan-Bank-drives-CSE-turnover-as-year-end-trading-remains-selective/108-358163"
+   "url": "https://www.dailymirror.lk/breaking-news/New-Japanese-investments-resolving-current-issues-will-make-way/108-358219"
   },
   {
-   "section": "Local / Crime & Courts",
-   "headline": "Footage emerges of Kalawana police station shooting",
-   "summary": "A sergeant who shot a trainee constable after an argument is remanded until January 8.",
+   "section": "Economy & Business",
+   "headline": "722 apartments planned for Colombo middle class",
+   "summary": "A new housing project will add 722 apartments for middle-income earners in Colombo.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/28/mobile-phone-footage-emerges-of-kalawana-police-shooting/"
+   "url": "https://www.newswire.lk/2026/12/29/722-new-apartments-coming-up-in-colombo-for-middle-income-earners/"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Lorry hits barrier on Southern Expressway",
-   "summary": "The accident disrupted traffic on the expressway this evening.",
+   "headline": "Arjun Aloysius and three others remanded to Jan 8",
+   "summary": "Bail refused in bribery case involving an Excise Department official.",
    "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/29/bribery-case-arjun-aloysius-and-three-others-further-remanded/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Arrest over Rs. 11.1M Telegram job scam",
+   "summary": "Police arrested a suspect accused of defrauding victims through a Telegram online job scheme.",
+   "sources": [
+    "Newswire",
     "Newsfirst",
-    "Newswire"
+    "Daily Mirror"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/28/lorry-collides-with-safety-barrier-on-southern-expressway"
+   "url": "https://english.newsfirst.lk/2026/12/29/suspect-arrested-over-rs-11-million-telegram-online-job-scam"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Seven elephants, two people killed in a week",
-   "summary": "Wildlife data for Dec 14-20 show the East had most elephant deaths; Anuradhapura saw both.",
+   "headline": "Homes, 10 vehicles frozen in drug money probe",
+   "summary": "Two houses and ten vehicles were frozen in a major drug-money investigation.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/28/seven-elephants-two-people-killed-in-one-week-across-sri-lanka/"
+   "url": "https://www.newswire.lk/2026/12/29/two-houses-and-10-vehicles-frozen-in-major-drug-money-probe/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Sri Lankan woman found dead in Milan",
+   "summary": "A 42-year-old was found dead in Milan; a 31-year-old Sri Lankan man is held on suspicion.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lankan-woman-found-dead-in-Milan-Compatriot-arrested-on-murder-suspicion/108-358197"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Winds up to 50 kmph, rough seas around island",
+   "summary": "Met Department warns fishing and naval communities of strong winds and rough seas.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/29/winds-up-to-50-kmph-and-rough-seas-expected-around-sri-lanka-today/"
+  },
+  {
+   "section": "Sports",
+   "headline": "FFSL probes Colombo FC–Sea Hawks match incidents",
+   "summary": "Disciplinary committee is looking into post-match incidents; sanctions are possible.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/29/football-sri-lanka-launches-probe-into-colombo-fc-sea-hawks-fc-post-match-incidents/"
   },
   {
    "section": "Sports",
    "headline": "Ex-Bangladesh captain Mashrafe Mortaza arrested",
-   "summary": "Police held him and his father in Dhaka without disclosing the specific allegations.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/28/former-bangladesh-cricket-captain-mashrafe-mortaza-arrested/"
-  },
-  {
-   "section": "International",
-   "headline": "Cuba vows forceful response to further US attacks",
-   "summary": "Havana called the strikes unjustified; Trump says a drone-building shipyard was destroyed.",
+   "summary": "Former cricket captain arrested in Dhaka along with his father.",
    "sources": [
     "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/international/Cuba-warns-U-S-it-will-respond-forcefully-to-further-attacks-calling-strikes-unjustified-and-unacceptable/107-358166"
+   "url": "https://www.dailymirror.lk/international/Mashrafe-Mortaza-former-Bangladesh-captain-arrested-along-with-father-in-Dhaka/107-358220"
   },
   {
    "section": "International",
-   "headline": "US tells citizens in Cuba to shelter in place",
-   "summary": "Americans in Cuba were urged to stay indoors and keep a low profile after the strikes.",
+   "headline": "American Airlines halts Cuba flights to New Year",
+   "summary": "Airline suspended Cuba service through the New Year after the US strikes.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/international/US-urges-its-citizens-in-Cuba-to-shelter-in-place-remain-out-of-sight/107-358164"
+   "url": "https://www.dailymirror.lk/latest-news/American-Air-suspends-Cuba-flights-through-the-New-Year-after-US-strikes/342-358187"
+  },
+  {
+   "section": "International",
+   "headline": "Japan appeals ruling over Sri Lankan's death",
+   "summary": "Japan is appealing a compensation ruling over a Sri Lankan woman's death in detention.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/29/japan-appeals-compensation-ruling-over-death-of-sri-lankan-woman-in-immigration-detention/"
   }
  ]
 }

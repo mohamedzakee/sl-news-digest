@@ -1,204 +1,217 @@
 {
- "generatedAt": 1798525967235,
- "generatedAtText": "Tue 29 Dec 2026, 12:02 PM",
+ "generatedAt": 1798544022537,
+ "generatedAtText": "Tue 29 Dec 2026, 5:03 PM",
  "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "Cuba cuts diplomatic ties with the US",
-   "summary": "Havana broke off relations after US strikes; UN Security Council meets in emergency session.",
-   "sources": [
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/29/cuba-breaks-off-diplomatic-ties-with-the-us"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Namal Rajapaksa produced in court over Krrish case",
-   "summary": "Remanded MP brought to Colombo court over an alleged Rs. 70M bribe linked to Indian firm Krrish.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Namal-brought-to-Colombo-Magistrates-Court-over-Krrish-case/108-358192"
-  },
-  {
-   "section": "Top stories",
-   "headline": "SriLankan cabin crew strike suspended within hours",
-   "summary": "Flight attendants called off token strike; airline says all flights ran on schedule.",
+   "headline": "CBSL adds NICE Marketing Corp to banned schemes list",
+   "summary": "The Central Bank now names 28 prohibited pyramid schemes and apps, including NICE Marketing Corp.",
    "sources": [
     "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/29/srilankan-airlines-says-cabin-crew-strike-suspended-within-hours/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Kalawana shooting: sergeant remanded till Jan 8",
-   "summary": "Sergeant who shot a constable is suspended and remanded; he is under treatment in Ratnapura.",
-   "sources": [
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/29/police-sergeant-remanded-until-january-8-over-shooting-of-constable-in-kalawana"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Heavy rain above 100 mm forecast today",
-   "summary": "Western, Sabaragamuwa, Central provinces and Galle, Matara may get over 100 mm; rough seas too.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/29/heavy-rainfall-above-100-mm-expected-in-several-areas-today/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "UNP accuses Govt and JVP of double stance on Cuba",
-   "summary": "UNP says Govt urged dialogue while the JVP condemned the US strikes, and asks for clarity.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/29/what-is-this-lie-unp-slams-jvp-and-govt-over-double-stance-on-cuba/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "SLPP, Sagara warn of alleged LTTE revival bids",
-   "summary": "SLPP urges security forces to stay alert, citing Indian NIA raids over alleged LTTE recruitment.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/29/slpp-calls-for-heightened-vigilance-over-alleged-attempts-to-revive-ltte/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "CID asked to probe alleged Health Ministry data hack",
-   "summary": "Doctors' group says about 15,000 records may have been taken and wants a CID investigation.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/CID-urged-to-probe-alleged-hacking-of-Health-Ministry-data/108-358188"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Govt plans apparel factories at district level",
-   "summary": "President met apparel industry reps on regional factories and five-year export targets.",
-   "sources": [
     "Daily Mirror",
     "Newsfirst"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Government-plans-to-establish-apparel-factories-at-district-divisional-levels/108-358217"
+   "url": "https://www.newswire.lk/2026/12/29/nice-marketing-corp-added-to-central-banks-list-of-28-prohibited-companies-apps-full-list/"
   },
   {
-   "section": "Economy & Business",
-   "headline": "Rupee weakens further; selling near Rs. 338",
-   "summary": "Several banks raised USD rates; selling rates ranged roughly Rs. 336.75 to 338.50.",
+   "section": "Top stories",
+   "headline": "Govt probes SriLankan cabin crew strike",
+   "summary": "Three flights were delayed; the minister says Defence Ministry help was sought after threats to crew.",
    "sources": [
-    "Newswire"
+    "Newswire",
+    "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/29/dollar-rate-today-sri-lankan-rupee-depreciates-further-against-usd-8/"
+   "url": "https://www.newswire.lk/2026/12/29/3-flights-delayed-defence-ministry-support-sought-govt-probes-srilankan-cabin-crew-strike/"
   },
   {
-   "section": "Economy & Business",
-   "headline": "Japan: fix investor issues to draw new investment",
-   "summary": "Embassy says resolving existing Japanese firms' problems will build trust for fresh investment.",
+   "section": "Top stories",
+   "headline": "Namal Rajapaksa denied bail, remanded to Jan 5",
+   "summary": "Bail was refused again and the former minister was further remanded until January 5.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/29/no-bail-for-namal-rajapaksa-again-further-remanded-until-january-5/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Amber thunderstorm alert for 19 districts",
+   "summary": "Severe lightning, 100 mm+ rain and 60-70 kmph gusts possible until 11:30 PM tonight.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/29/weather-alert-19-districts-warned-of-severe-thunderstorms-today/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "November exports jump 22.5% to US$1.67bn",
+   "summary": "Jan-Nov earnings passed US$17bn, though apparel and tea exports fell over the 11 months.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/New-Japanese-investments-resolving-current-issues-will-make-way/108-358219"
+   "url": "https://www.dailymirror.lk/business-news/Exports-surge-22-5-in-November-taking-earnings-past-US-17bn/273-358216"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Steps toward voting rights for 1.5M expatriates",
+   "summary": "A special committee is working on registration and ballot methods for Sri Lankans abroad.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-moves-towards-granting-voting-rights-to-1-5-million-expatriates/108-358238"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Nalinda Jayatissa at Khaleda Zia memorial",
+   "summary": "The minister represented Sri Lanka in Dhaka and called for closer Bangladesh ties.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror",
+    "Newsfirst"
+   ],
+   "url": "https://www.newswire.lk/2026/12/29/nalinda-jayatissa-represents-sri-lanka-at-khaleda-zia-memorial-in-bangladesh/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Moragoda meets India's Jaishankar",
+   "summary": "He presented the Sinhala edition of Jaishankar's book 'Why Bharat Matters'.",
+   "sources": [
+    "Newswire",
+    "Newsfirst"
+   ],
+   "url": "https://www.newswire.lk/2026/12/29/moragoda-meets-indian-fm-presents-sinhala-edition-of-why-bharat-matters/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Vavuniya North PS chair suspended",
+   "summary": "The Pradeshiya Sabha chairperson was suspended over 14 allegations.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Vavuniya-North-Pradeshiya-Sabha-Chairperson-suspended-over-14-allegations/108-358248"
   },
   {
    "section": "Economy & Business",
-   "headline": "722 apartments planned for Colombo middle class",
-   "summary": "A new housing project will add 722 apartments for middle-income earners in Colombo.",
+   "headline": "Two new oil tanks being built at Kolonnawa",
+   "summary": "The tanks are part of a plan to lift fuel storage from 27 to 45 days of national demand.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/29/construction-begins-on-two-new-oil-storage-tanks-at-kolonnawa-terminal"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Consumer group seeks 32%+ power tariff cut",
+   "summary": "The Consumers' Association called for electricity tariffs to be reduced by over 32%.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Consumers-Association-seeks-over-32-electricity-tariff-cut/108-358224"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Galle metro trial run held, 2027 launch eyed",
+   "summary": "A trial run was held for a planned Galle metro service targeted to start in 2027.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/29/722-new-apartments-coming-up-in-colombo-for-middle-income-earners/"
+   "url": "https://www.newswire.lk/2026/12/29/metro-for-galle-trial-run-held-as-2027-launch-target-set/"
   },
   {
-   "section": "Local / Crime & Courts",
-   "headline": "Arjun Aloysius and three others remanded to Jan 8",
-   "summary": "Bail refused in bribery case involving an Excise Department official.",
+   "section": "Economy & Business",
+   "headline": "108 apartments for journalists, artists",
+   "summary": "A housing project in Kottawa is planned for journalists and artists.",
    "sources": [
-    "Newswire"
+    "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/29/bribery-case-arjun-aloysius-and-three-others-further-remanded/"
+   "url": "https://www.dailymirror.lk/breaking-news/108-apartments-planned-for-journalists-and-artists-in-Kottawa/108-358237"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Arrest over Rs. 11.1M Telegram job scam",
-   "summary": "Police arrested a suspect accused of defrauding victims through a Telegram online job scheme.",
+   "headline": "Ganemulla Sanjeewa murder: 8 still in remand",
+   "summary": "Suspects including Ishara Sewwandi and a lawyer were remanded until January 8.",
    "sources": [
-    "Newswire",
     "Newsfirst",
     "Daily Mirror"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/29/suspect-arrested-over-rs-11-million-telegram-online-job-scam"
+   "url": "https://english.newsfirst.lk/2026/12/29/ganemulla-sanjeewa-murder-case-eight-suspects-further-remanded-until-january-8"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Homes, 10 vehicles frozen in drug money probe",
-   "summary": "Two houses and ten vehicles were frozen in a major drug-money investigation.",
+   "headline": "Pillayan further remanded until Jan 7",
+   "summary": "Batticaloa court extended remand in the 2008 killings case against him and two others.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/29/two-houses-and-10-vehicles-frozen-in-major-drug-money-probe/"
+   "url": "https://www.newswire.lk/2026/12/29/former-state-minister-pillayan-further-remanded-until-jan-7/"
   },
   {
    "section": "Local / Crime & Courts",
-   "headline": "Sri Lankan woman found dead in Milan",
-   "summary": "A 42-year-old was found dead in Milan; a 31-year-old Sri Lankan man is held on suspicion.",
+   "headline": "Arrest over Sri Lankan woman's death in Italy",
+   "summary": "Italian police arrested a 31-year-old man over the death of the woman found in Milan.",
    "sources": [
-    "Daily Mirror"
+    "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lankan-woman-found-dead-in-Milan-Compatriot-arrested-on-murder-suspicion/108-358197"
+   "url": "https://www.newswire.lk/2026/12/29/31-year-old-man-arrested-over-death-of-sri-lankan-woman-in-italy/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Dengue cases surge in Kalmunai",
+   "summary": "The Kalmunai health division has recorded 2,617 dengue cases this year.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/29/dengue-cases-surge-in-kalmunai-2-617-reported-this-year"
   },
   {
    "section": "Weather & Disasters",
-   "headline": "Winds up to 50 kmph, rough seas around island",
-   "summary": "Met Department warns fishing and naval communities of strong winds and rough seas.",
+   "headline": "Navy rescues 3 fishermen off Jaffna",
+   "summary": "Sailors saved three fishermen from a trawler that was taking on water.",
    "sources": [
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/29/winds-up-to-50-kmph-and-rough-seas-expected-around-sri-lanka-today/"
+   "url": "https://www.newswire.lk/2026/12/29/sri-lanka-navy-rescues-three-fishermen-from-flooding-trawler-off-jaffna/"
   },
   {
    "section": "Sports",
-   "headline": "FFSL probes Colombo FC–Sea Hawks match incidents",
-   "summary": "Disciplinary committee is looking into post-match incidents; sanctions are possible.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/29/football-sri-lanka-launches-probe-into-colombo-fc-sea-hawks-fc-post-match-incidents/"
-  },
-  {
-   "section": "Sports",
-   "headline": "Ex-Bangladesh captain Mashrafe Mortaza arrested",
-   "summary": "Former cricket captain arrested in Dhaka along with his father.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/international/Mashrafe-Mortaza-former-Bangladesh-captain-arrested-along-with-father-in-Dhaka/107-358220"
-  },
-  {
-   "section": "International",
-   "headline": "American Airlines halts Cuba flights to New Year",
-   "summary": "Airline suspended Cuba service through the New Year after the US strikes.",
+   "headline": "Markram's flung bat hits England supporter",
+   "summary": "South Africa's Aiden Markram threw his bat in frustration and it struck a spectator.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/latest-news/American-Air-suspends-Cuba-flights-through-the-New-Year-after-US-strikes/342-358187"
+   "url": "https://www.dailymirror.lk/sports/Markram-flings-bat-that-hits-England-supporter/244-358230"
   },
   {
    "section": "International",
-   "headline": "Japan appeals ruling over Sri Lankan's death",
-   "summary": "Japan is appealing a compensation ruling over a Sri Lankan woman's death in detention.",
+   "headline": "UK says it can't support US strikes on Cuba",
+   "summary": "Britain distanced itself as Trump warned the US could go 'all the way'.",
    "sources": [
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/29/uk-can-t-support-us-strikes-on-cuba-foreign-secretary"
+  },
+  {
+   "section": "International",
+   "headline": "Bangladesh presses for Hasina's extradition",
+   "summary": "Dhaka seeks swift action after the ex-PM was refused entry at the border.",
+   "sources": [
+    "Newsfirst",
+    "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://www.newswire.lk/2026/12/29/japan-appeals-compensation-ruling-over-death-of-sri-lankan-woman-in-immigration-detention/"
+   "url": "https://english.newsfirst.lk/2026/12/29/bangladesh-seeks-swift-action-on-hasina%e2%80%99s-extradition"
+  },
+  {
+   "section": "International",
+   "headline": "Four killed in plane crash near Nigerian airport",
+   "summary": "A Ukrainian pilot was among four people killed in the crash.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/international/Ukrainian-pilot-among-four-killed-in-plane-crash-near-Nigerian-airport/107-358244"
   }
  ]
 }

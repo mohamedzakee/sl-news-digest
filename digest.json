@@ -1,217 +1,158 @@
 {
- "generatedAt": 1798544022537,
- "generatedAtText": "Tue 29 Dec 2026, 5:03 PM",
+ "generatedAt": 1798562011182,
+ "generatedAtText": "Tue 29 Dec 2026, 10:03 PM",
  "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "CBSL adds NICE Marketing Corp to banned schemes list",
-   "summary": "The Central Bank now names 28 prohibited pyramid schemes and apps, including NICE Marketing Corp.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror",
-    "Newsfirst"
-   ],
-   "url": "https://www.newswire.lk/2026/12/29/nice-marketing-corp-added-to-central-banks-list-of-28-prohibited-companies-apps-full-list/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Govt probes SriLankan cabin crew strike",
-   "summary": "Three flights were delayed; the minister says Defence Ministry help was sought after threats to crew.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/29/3-flights-delayed-defence-ministry-support-sought-govt-probes-srilankan-cabin-crew-strike/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Namal Rajapaksa denied bail, remanded to Jan 5",
-   "summary": "Bail was refused again and the former minister was further remanded until January 5.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/29/no-bail-for-namal-rajapaksa-again-further-remanded-until-january-5/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Amber thunderstorm alert for 19 districts",
-   "summary": "Severe lightning, 100 mm+ rain and 60-70 kmph gusts possible until 11:30 PM tonight.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2026/12/29/weather-alert-19-districts-warned-of-severe-thunderstorms-today/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "November exports jump 22.5% to US$1.67bn",
-   "summary": "Jan-Nov earnings passed US$17bn, though apparel and tea exports fell over the 11 months.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/business-news/Exports-surge-22-5-in-November-taking-earnings-past-US-17bn/273-358216"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Steps toward voting rights for 1.5M expatriates",
-   "summary": "A special committee is working on registration and ballot methods for Sri Lankans abroad.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-moves-towards-granting-voting-rights-to-1-5-million-expatriates/108-358238"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Nalinda Jayatissa at Khaleda Zia memorial",
-   "summary": "The minister represented Sri Lanka in Dhaka and called for closer Bangladesh ties.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror",
-    "Newsfirst"
-   ],
-   "url": "https://www.newswire.lk/2026/12/29/nalinda-jayatissa-represents-sri-lanka-at-khaleda-zia-memorial-in-bangladesh/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Moragoda meets India's Jaishankar",
-   "summary": "He presented the Sinhala edition of Jaishankar's book 'Why Bharat Matters'.",
-   "sources": [
-    "Newswire",
-    "Newsfirst"
-   ],
-   "url": "https://www.newswire.lk/2026/12/29/moragoda-meets-indian-fm-presents-sinhala-edition-of-why-bharat-matters/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Vavuniya North PS chair suspended",
-   "summary": "The Pradeshiya Sabha chairperson was suspended over 14 allegations.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Vavuniya-North-Pradeshiya-Sabha-Chairperson-suspended-over-14-allegations/108-358248"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Two new oil tanks being built at Kolonnawa",
-   "summary": "The tanks are part of a plan to lift fuel storage from 27 to 45 days of national demand.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/29/construction-begins-on-two-new-oil-storage-tanks-at-kolonnawa-terminal"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Consumer group seeks 32%+ power tariff cut",
-   "summary": "The Consumers' Association called for electricity tariffs to be reduced by over 32%.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Consumers-Association-seeks-over-32-electricity-tariff-cut/108-358224"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Galle metro trial run held, 2027 launch eyed",
-   "summary": "A trial run was held for a planned Galle metro service targeted to start in 2027.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/29/metro-for-galle-trial-run-held-as-2027-launch-target-set/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "108 apartments for journalists, artists",
-   "summary": "A housing project in Kottawa is planned for journalists and artists.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/108-apartments-planned-for-journalists-and-artists-in-Kottawa/108-358237"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Ganemulla Sanjeewa murder: 8 still in remand",
-   "summary": "Suspects including Ishara Sewwandi and a lawyer were remanded until January 8.",
-   "sources": [
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/29/ganemulla-sanjeewa-murder-case-eight-suspects-further-remanded-until-january-8"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Pillayan further remanded until Jan 7",
-   "summary": "Batticaloa court extended remand in the 2008 killings case against him and two others.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/29/former-state-minister-pillayan-further-remanded-until-jan-7/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Arrest over Sri Lankan woman's death in Italy",
-   "summary": "Italian police arrested a 31-year-old man over the death of the woman found in Milan.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/29/31-year-old-man-arrested-over-death-of-sri-lankan-woman-in-italy/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Dengue cases surge in Kalmunai",
-   "summary": "The Kalmunai health division has recorded 2,617 dengue cases this year.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/29/dengue-cases-surge-in-kalmunai-2-617-reported-this-year"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Navy rescues 3 fishermen off Jaffna",
-   "summary": "Sailors saved three fishermen from a trawler that was taking on water.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/29/sri-lanka-navy-rescues-three-fishermen-from-flooding-trawler-off-jaffna/"
-  },
-  {
-   "section": "Sports",
-   "headline": "Markram's flung bat hits England supporter",
-   "summary": "South Africa's Aiden Markram threw his bat in frustration and it struck a spectator.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/sports/Markram-flings-bat-that-hits-England-supporter/244-358230"
-  },
-  {
-   "section": "International",
-   "headline": "UK says it can't support US strikes on Cuba",
-   "summary": "Britain distanced itself as Trump warned the US could go 'all the way'.",
-   "sources": [
-    "Newsfirst",
-    "Daily Mirror"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/29/uk-can-t-support-us-strikes-on-cuba-foreign-secretary"
-  },
-  {
-   "section": "International",
-   "headline": "Bangladesh presses for Hasina's extradition",
-   "summary": "Dhaka seeks swift action after the ex-PM was refused entry at the border.",
+   "headline": "President: no drug traffickers in police uniform",
+   "summary": "At a Matara meeting, the President vowed strict action against police involved in drug trafficking.",
    "sources": [
     "Newsfirst",
     "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/29/bangladesh-seeks-swift-action-on-hasina%e2%80%99s-extradition"
+   "url": "https://english.newsfirst.lk/2026/12/29/president-calls-for-unwavering-crackdown-on-drugs-and-organised-crime"
   },
   {
-   "section": "International",
-   "headline": "Four killed in plane crash near Nigerian airport",
-   "summary": "A Ukrainian pilot was among four people killed in the crash.",
+   "section": "Top stories",
+   "headline": "Trial-at-Bar named for Central Bank bond scam cases",
+   "summary": "A three-judge bench will hear the 2015 and 2016 bond cases, including one naming Mahendran and Karunanayake.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/29/bond-scam-trial-at-bar-appointed-to-hear-cases-involving-billions"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Aloysius remanded to Jan 8 in Rs. 21M bribery probe",
+   "summary": "Court denied bail; investigators cited 271 calls by an excise official to other suspects in 2015.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/29/271-phone-calls-in-one-year-new-evidence-in-arjun-aloysius-bribery-probe"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Tourism targets 3.5M visitors and ~$5bn in 2027",
+   "summary": "The goal follows nearly 2.4 million arrivals in 2026, with December up 24% year on year.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/29/sri-lanka-tourism-sets-sights-on-3-5-million-visitors-and-5-billion-in-revenue-in-2027"
+  },
+  {
+   "section": "Top stories",
+   "headline": "UN chief: US strikes on Cuba broke international law",
+   "summary": "Guterres told an emergency Security Council session the strikes violated the UN Charter.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/international/Ukrainian-pilot-among-four-killed-in-plane-crash-near-Nigerian-airport/107-358244"
+   "url": "https://www.dailymirror.lk/international/US-strikes-on-Cuba-violated-international-law-UN-secretary-general-tells-emergency-meeting/107-358269"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "SJB plans younger leadership overhaul in 2027",
+   "summary": "Tissa Attanayake said the party will appoint new young organisers next year.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/SJB-to-get-a-new-look-in-2027/108-358254"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "138,303 more families added to Aswesuma list",
+   "summary": "The second Aswesuma beneficiary list adds 138,303 families to the welfare scheme.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Another-138-303-families-qualify-for-Aswesuma-benefits/108-358259"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "PM: language education must reach every school",
+   "summary": "The Prime Minister said language teaching should not be limited to urban schools.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Language-education-should-reach-every-school-not-just-urban-institutions-PM/108-358265"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Record 6,509 Sri Lankan workers went to Israel in 2026",
+   "summary": "Foreign employment to Israel reached a new high this year, with over 6,500 placements.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Over-6-500-Sri-Lankans-secure-jobs-in-Israel-in-2026/108-358261"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Digital GAP portal launched for cinnamon exports",
+   "summary": "A new online portal handles Good Agricultural Practices certification for cinnamon.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Digital-portal-launched-for-Sri-Lankan-cinnamon-GAP-certification/108-358262"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "SriLankan Airlines rejects social media claims",
+   "summary": "The airline called online allegations about its leadership and dealings false and malicious.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/SriLankan-Airlines-rejects-social-media-allegations-as-false-and-malicious/108-358264"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "8.5M smuggled cigarettes seized at Colombo terminal",
+   "summary": "Customs found the UAE shipment hidden behind cleaning products in a 40-foot container.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/8-5-million-foreign-cigarettes-seized-in-Customs-raid/108-358267"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "'Badovita Asanka' reportedly arrested in Dubai",
+   "summary": "Dubai sources report the arrest; Sri Lankan authorities have not yet confirmed it.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/29/underworld-figure-badovita-asanka-arrested-in-dubai-reports/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Three youths drown in Wey Ganga at Nivithigala",
+   "summary": "Two brothers and a friend, aged 18 to 21, drowned while bathing in the river.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Three-youths-including-two-brothers-drown-in-Wey-Ganga/108-358268"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Blinded elephant Rani dies after relocation",
+   "summary": "The elephant died weeks after being moved to Lunugamvehera National Park.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Blind-elephant-Rani-dies-weeks-after-relocation-to-Lunugamvehera/108-358258"
+  },
+  {
+   "section": "International",
+   "headline": "Netanyahu won't leave residence for his successor",
+   "summary": "Reports say the outgoing Israeli leader is refusing to vacate the official residence.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/international/Netanyahu-refuses-to-leave-state-residence-as-successor-waits-to-move-in/107-358256"
   }
  ]
 }

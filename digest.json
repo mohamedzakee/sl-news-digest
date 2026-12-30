@@ -1,158 +1,188 @@
 {
- "generatedAt": 1798562011182,
- "generatedAtText": "Tue 29 Dec 2026, 10:03 PM",
+ "generatedAt": 1798612356230,
+ "generatedAtText": "Wed 30 Dec 2026, 12:02 PM",
  "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "President: no drug traffickers in police uniform",
-   "summary": "At a Matara meeting, the President vowed strict action against police involved in drug trafficking.",
+   "headline": "25-year-old held over USD 79m illegal transfers",
+   "summary": "FCID says four fake firms sent US$79m abroad disguised as import payments.",
    "sources": [
     "Newsfirst",
     "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/29/president-calls-for-unwavering-crackdown-on-drugs-and-organised-crime"
+   "url": "https://english.newsfirst.lk/2026/12/30/79-million-smuggled-out-of-sri-lanka-under-the-guise-of-imports-25-year-old-arrested"
   },
   {
    "section": "Top stories",
-   "headline": "Trial-at-Bar named for Central Bank bond scam cases",
-   "summary": "A three-judge bench will hear the 2015 and 2016 bond cases, including one naming Mahendran and Karunanayake.",
+   "headline": "Kaduwela Mayor Ranjan Jayalal resigns",
+   "summary": "He cited personal reasons; the resignation takes effect on 31 December.",
+   "sources": [
+    "Newsfirst",
+    "Newswire"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/30/kaduwela-mayor-ranjan-jayalal-resigns-from-office"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Arjun Aloysius remanded in excise bribery case",
+   "summary": "Court denied bail to four suspects until 8 Jan after CIABOC cited 271 calls in 2015.",
+   "sources": [
+    "Newswire",
+    "Newsfirst"
+   ],
+   "url": "https://www.newswire.lk/2026/12/30/retired-excise-official-made-271-calls-to-w-m-mendis-suspects-in-2015-ciaboc/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "New Colombo parking fees and fines from 1 January",
+   "summary": "CMC sets new hourly rates, free-parking windows and steeper fines for unpaid notices.",
    "sources": [
     "Newsfirst"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/29/bond-scam-trial-at-bar-appointed-to-hear-cases-involving-billions"
+   "url": "https://english.newsfirst.lk/2026/12/30/colombo-parking-rules-change-from-january-1-new-fees-fines-and-free-parking-hours"
   },
   {
    "section": "Top stories",
-   "headline": "Aloysius remanded to Jan 8 in Rs. 21M bribery probe",
-   "summary": "Court denied bail; investigators cited 271 calls by an excise official to other suspects in 2015.",
+   "headline": "Sri Lanka name ODI squad for New Zealand tour",
+   "summary": "Kusal Mendis leads a 15-man side with Mohamed Shiraz in; Hasaranga left out.",
+   "sources": [
+    "Daily Mirror",
+    "Newsfirst",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Mohamed-Shiraz-included-as-Sri-Lanka-name-ODI-Squad-for-New-Zealand-tour/108-358274"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Journalist seeks police protection over threats",
+   "summary": "Tharindu Jayawardhana asked the IGP for protection, linking threats to his Easter attack reporting.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/30/easter-attacks-journalist-tharindu-jayawardhana-seeks-police-protection-over-threats/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Presidential PR unit moves to digital services",
+   "summary": "The President's public relations unit is shifting its public services to digital channels.",
    "sources": [
     "Newsfirst"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/29/271-phone-calls-in-one-year-new-evidence-in-arjun-aloysius-bribery-probe"
+   "url": "https://english.newsfirst.lk/2026/12/30/presidential-public-relations-unit-goes-digital"
   },
   {
-   "section": "Top stories",
-   "headline": "Tourism targets 3.5M visitors and ~$5bn in 2027",
-   "summary": "The goal follows nearly 2.4 million arrivals in 2026, with December up 24% year on year.",
+   "section": "Politics & Government",
+   "headline": "Sri Lanka, Bangladesh push trade agreement talks",
+   "summary": "The two countries discussed speeding up a proposed preferential trade agreement.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/30/sri-lanka-bangladesh-discuss-expediting-proposed-preferential-trade-agreement/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Beijing Capital Airlines back to Colombo in January",
+   "summary": "Direct flights between Beijing and Colombo are set to resume in January 2027.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Capital-Airlines-to-resume-direct-flights-between-Beijing-and-Colombo/108-358272"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "New fishery harbour planned for Pesalai",
+   "summary": "Plans include a new fishery harbour at Pesalai and 26 anchorages.",
    "sources": [
     "Newsfirst"
    ],
-   "url": "https://english.newsfirst.lk/2026/12/29/sri-lanka-tourism-sets-sights-on-3-5-million-visitors-and-5-billion-in-revenue-in-2027"
-  },
-  {
-   "section": "Top stories",
-   "headline": "UN chief: US strikes on Cuba broke international law",
-   "summary": "Guterres told an emergency Security Council session the strikes violated the UN Charter.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/international/US-strikes-on-Cuba-violated-international-law-UN-secretary-general-tells-emergency-meeting/107-358269"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "SJB plans younger leadership overhaul in 2027",
-   "summary": "Tissa Attanayake said the party will appoint new young organisers next year.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/SJB-to-get-a-new-look-in-2027/108-358254"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "138,303 more families added to Aswesuma list",
-   "summary": "The second Aswesuma beneficiary list adds 138,303 families to the welfare scheme.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Another-138-303-families-qualify-for-Aswesuma-benefits/108-358259"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "PM: language education must reach every school",
-   "summary": "The Prime Minister said language teaching should not be limited to urban schools.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Language-education-should-reach-every-school-not-just-urban-institutions-PM/108-358265"
+   "url": "https://english.newsfirst.lk/2026/12/30/new-fishery-harbour-and-26-anchorages-planned-for-pesalai"
   },
   {
    "section": "Economy & Business",
-   "headline": "Record 6,509 Sri Lankan workers went to Israel in 2026",
-   "summary": "Foreign employment to Israel reached a new high this year, with over 6,500 placements.",
+   "headline": "Rupee edges slightly against US dollar",
+   "summary": "The rupee moved only slightly against the dollar in today's rates.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/30/dollar-rate-today-rupee-fluctuates-slightly-against-us-dollar/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Navy arrests 10 Indian fishermen off Jaffna",
+   "summary": "They were caught bottom trawling off Veththalakerni; their trawler was seized.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/30/10-indian-fishermen-arrested-for-poaching-in-sea-of-sri-lanka"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Sri Lankan among eight held in Kuwait trafficking raid",
+   "summary": "Kuwaiti authorities arrested eight people, including a Sri Lankan, in a trafficking raid.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/30/sri-lankan-among-eight-arrested-in-kuwait-human-trafficking-raid/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Two Uzbek tourists rescued at Pasikudah",
+   "summary": "Two tourists from Uzbekistan were saved from drowning at Pasikudah beach.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/30/two-uzbekistan-tourists-rescued-from-drowning-at-pasikudah/"
+  },
+  {
+   "section": "Weather & Disasters",
+   "headline": "Showers to continue; rough seas off west and north",
+   "summary": "Showers persist; winds may gust to 50 kmph at sea from Mullaitivu to Colombo.",
    "sources": [
     "Daily Mirror",
     "Newswire"
    ],
-   "url": "https://www.dailymirror.lk/breaking-news/Over-6-500-Sri-Lankans-secure-jobs-in-Israel-in-2026/108-358261"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Digital GAP portal launched for cinnamon exports",
-   "summary": "A new online portal handles Good Agricultural Practices certification for cinnamon.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Digital-portal-launched-for-Sri-Lankan-cinnamon-GAP-certification/108-358262"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "SriLankan Airlines rejects social media claims",
-   "summary": "The airline called online allegations about its leadership and dealings false and malicious.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/SriLankan-Airlines-rejects-social-media-allegations-as-false-and-malicious/108-358264"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "8.5M smuggled cigarettes seized at Colombo terminal",
-   "summary": "Customs found the UAE shipment hidden behind cleaning products in a 40-foot container.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/8-5-million-foreign-cigarettes-seized-in-Customs-raid/108-358267"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "'Badovita Asanka' reportedly arrested in Dubai",
-   "summary": "Dubai sources report the arrest; Sri Lankan authorities have not yet confirmed it.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/29/underworld-figure-badovita-asanka-arrested-in-dubai-reports/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Three youths drown in Wey Ganga at Nivithigala",
-   "summary": "Two brothers and a friend, aged 18 to 21, drowned while bathing in the river.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Three-youths-including-two-brothers-drown-in-Wey-Ganga/108-358268"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Blinded elephant Rani dies after relocation",
-   "summary": "The elephant died weeks after being moved to Lunugamvehera National Park.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Blind-elephant-Rani-dies-weeks-after-relocation-to-Lunugamvehera/108-358258"
+   "url": "https://www.newswire.lk/2026/12/30/strong-winds-and-rough-seas-forecast-off-sri-lankas-coast/"
   },
   {
    "section": "International",
-   "headline": "Netanyahu won't leave residence for his successor",
-   "summary": "Reports say the outgoing Israeli leader is refusing to vacate the official residence.",
+   "headline": "Raul Castro reportedly tells family to kill him",
+   "summary": "Reports say he would rather die than be captured by the US amid US-Cuba tensions.",
+   "sources": [
+    "Newsfirst",
+    "Newswire"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/30/raul-castro-instructs-family-to-kill-him-if-us-tries-to-take-him-alive"
+  },
+  {
+   "section": "International",
+   "headline": "India probes entry denial of Maldives President's aide",
+   "summary": "India's MEA is looking into why the aide was refused entry at Chennai on 27 Dec.",
    "sources": [
     "Daily Mirror"
    ],
-   "url": "https://www.dailymirror.lk/international/Netanyahu-refuses-to-leave-state-residence-as-successor-waits-to-move-in/107-358256"
+   "url": "https://www.dailymirror.lk/breaking-news/India-looks-into-entry-denial-of-Maldives-Prez-aide-says-MEA/108-358279"
+  },
+  {
+   "section": "International",
+   "headline": "Google says AI code stolen in Christmas hack",
+   "summary": "Google says advanced AI code was stolen in a cyberattack over Christmas.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Google-says-cutting-edge-AI-code-stolen-in-Christmas-hack/108-358277"
+  },
+  {
+   "section": "International",
+   "headline": "Israel's new PM stays in hotel as Netanyahu stays put",
+   "summary": "Netanyahu has reportedly not vacated the official residence for his successor.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/30/israeli-pm-forced-to-stay-in-hotel-after-netanyahu-refuses-to-leave-state-residence/"
   }
  ]
 }

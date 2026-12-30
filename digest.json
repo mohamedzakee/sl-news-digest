@@ -1,188 +1,198 @@
 {
- "generatedAt": 1798612356230,
- "generatedAtText": "Wed 30 Dec 2026, 12:02 PM",
+ "generatedAt": 1798630394902,
+ "generatedAtText": "Wed 30 Dec 2026, 5:05 PM",
  "status": "Couldn't read: Daily News",
  "items": [
   {
    "section": "Top stories",
-   "headline": "25-year-old held over USD 79m illegal transfers",
-   "summary": "FCID says four fake firms sent US$79m abroad disguised as import payments.",
-   "sources": [
-    "Newsfirst",
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/30/79-million-smuggled-out-of-sri-lanka-under-the-guise-of-imports-25-year-old-arrested"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Kaduwela Mayor Ranjan Jayalal resigns",
-   "summary": "He cited personal reasons; the resignation takes effect on 31 December.",
-   "sources": [
-    "Newsfirst",
-    "Newswire"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/30/kaduwela-mayor-ranjan-jayalal-resigns-from-office"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Arjun Aloysius remanded in excise bribery case",
-   "summary": "Court denied bail to four suspects until 8 Jan after CIABOC cited 271 calls in 2015.",
-   "sources": [
-    "Newswire",
-    "Newsfirst"
-   ],
-   "url": "https://www.newswire.lk/2026/12/30/retired-excise-official-made-271-calls-to-w-m-mendis-suspects-in-2015-ciaboc/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "New Colombo parking fees and fines from 1 January",
-   "summary": "CMC sets new hourly rates, free-parking windows and steeper fines for unpaid notices.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/30/colombo-parking-rules-change-from-january-1-new-fees-fines-and-free-parking-hours"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Sri Lanka name ODI squad for New Zealand tour",
-   "summary": "Kusal Mendis leads a 15-man side with Mohamed Shiraz in; Hasaranga left out.",
-   "sources": [
-    "Daily Mirror",
-    "Newsfirst",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Mohamed-Shiraz-included-as-Sri-Lanka-name-ODI-Squad-for-New-Zealand-tour/108-358274"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Journalist seeks police protection over threats",
-   "summary": "Tharindu Jayawardhana asked the IGP for protection, linking threats to his Easter attack reporting.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/30/easter-attacks-journalist-tharindu-jayawardhana-seeks-police-protection-over-threats/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Presidential PR unit moves to digital services",
-   "summary": "The President's public relations unit is shifting its public services to digital channels.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/30/presidential-public-relations-unit-goes-digital"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Sri Lanka, Bangladesh push trade agreement talks",
-   "summary": "The two countries discussed speeding up a proposed preferential trade agreement.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/30/sri-lanka-bangladesh-discuss-expediting-proposed-preferential-trade-agreement/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Beijing Capital Airlines back to Colombo in January",
-   "summary": "Direct flights between Beijing and Colombo are set to resume in January 2027.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Capital-Airlines-to-resume-direct-flights-between-Beijing-and-Colombo/108-358272"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "New fishery harbour planned for Pesalai",
-   "summary": "Plans include a new fishery harbour at Pesalai and 26 anchorages.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/30/new-fishery-harbour-and-26-anchorages-planned-for-pesalai"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Rupee edges slightly against US dollar",
-   "summary": "The rupee moved only slightly against the dollar in today's rates.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/30/dollar-rate-today-rupee-fluctuates-slightly-against-us-dollar/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Navy arrests 10 Indian fishermen off Jaffna",
-   "summary": "They were caught bottom trawling off Veththalakerni; their trawler was seized.",
-   "sources": [
-    "Newsfirst"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/30/10-indian-fishermen-arrested-for-poaching-in-sea-of-sri-lanka"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Sri Lankan among eight held in Kuwait trafficking raid",
-   "summary": "Kuwaiti authorities arrested eight people, including a Sri Lankan, in a trafficking raid.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/30/sri-lankan-among-eight-arrested-in-kuwait-human-trafficking-raid/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Two Uzbek tourists rescued at Pasikudah",
-   "summary": "Two tourists from Uzbekistan were saved from drowning at Pasikudah beach.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/30/two-uzbekistan-tourists-rescued-from-drowning-at-pasikudah/"
-  },
-  {
-   "section": "Weather & Disasters",
-   "headline": "Showers to continue; rough seas off west and north",
-   "summary": "Showers persist; winds may gust to 50 kmph at sea from Mullaitivu to Colombo.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2026/12/30/strong-winds-and-rough-seas-forecast-off-sri-lankas-coast/"
-  },
-  {
-   "section": "International",
-   "headline": "Raul Castro reportedly tells family to kill him",
-   "summary": "Reports say he would rather die than be captured by the US amid US-Cuba tensions.",
-   "sources": [
-    "Newsfirst",
-    "Newswire"
-   ],
-   "url": "https://english.newsfirst.lk/2026/12/30/raul-castro-instructs-family-to-kill-him-if-us-tries-to-take-him-alive"
-  },
-  {
-   "section": "International",
-   "headline": "India probes entry denial of Maldives President's aide",
-   "summary": "India's MEA is looking into why the aide was refused entry at Chennai on 27 Dec.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/India-looks-into-entry-denial-of-Maldives-Prez-aide-says-MEA/108-358279"
-  },
-  {
-   "section": "International",
-   "headline": "Google says AI code stolen in Christmas hack",
-   "summary": "Google says advanced AI code was stolen in a cyberattack over Christmas.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Google-says-cutting-edge-AI-code-stolen-in-Christmas-hack/108-358277"
-  },
-  {
-   "section": "International",
-   "headline": "Israel's new PM stays in hotel as Netanyahu stays put",
-   "summary": "Netanyahu has reportedly not vacated the official residence for his successor.",
+   "headline": "LAUGFS offers Hambantota LPG terminal to Litro",
+   "summary": "LAUGFS offered its 30,000 MT Hambantota storage to Litro to help ease the gas shortage.",
    "sources": [
     "Newswire",
     "Daily Mirror"
    ],
-   "url": "https://www.newswire.lk/2026/12/30/israeli-pm-forced-to-stay-in-hotel-after-netanyahu-refuses-to-leave-state-residence/"
+   "url": "https://www.newswire.lk/2026/12/30/laugfs-offers-hambantota-lpg-storage-facilities-to-litro-amid-supply-disruptions/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Gas shortage to end from January 1, minister says",
+   "summary": "Minister blames procurement gaps; Oman's OQ starts supplying gas under the 2027 contract.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Gas-supply-crisis-to-be-resolved-from-January-1-Minister/108-358294"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Amber lightning warning for 12 districts",
+   "summary": "Severe thundershowers expected until 11:30 PM tonight, mainly in the south and west.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/30/severe-lightning-and-heavy-rain-amber-warning-issued-for-12-districts/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "USD 79M transfer suspect remanded to Jan 6",
+   "summary": "Colombo court remanded a 25-year-old accused of 2,348 transfers via four shell firms.",
+   "sources": [
+    "Newswire",
+    "Newsfirst"
+   ],
+   "url": "https://www.newswire.lk/2026/12/30/usd-79-million-financial-fraud-25-year-old-suspect-remanded/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Court: police assault caused Homagama cell death",
+   "summary": "Magistrate found fatal neck and spinal injuries; three officers remanded until Jan 11.",
+   "sources": [
+    "Newsfirst",
+    "Newswire"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/30/court-confirms-homagama-police-cell-death-was-caused-by-assault"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Cuban envoy says Sri Lankans in Cuba are safe",
+   "summary": "About five medical students and two residents are safe, the Cuban ambassador said.",
+   "sources": [
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/30/are-sri-lankans-in-cuba-safe-cuban-ambassador-gives-update"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Researcher warns of major cyberattack risk",
+   "summary": "Dr Sanjana Hattotuwa urged the government to fix security gaps in banks and hospitals.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/30/from-banks-to-hospitals-senior-researcher-warns-govt-of-major-cyberattack-risk-in-sri-lanka/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Is Metro being favoured over SLTB buses?",
+   "summary": "A Deputy Minister responded to concerns that SLTB is being sidelined for metro services.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/30/has-the-govt-abandoned-sltb-buses-for-metro-services-deputy-minister-responds/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Plantation firm accused of taking Rs 3.6bn deposits",
+   "summary": "About 18,000 depositors say a firm took deposits without CBSL approval and stopped paying.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Plantation-company-accused-of-illegally-accepting-deposits-and-cheating-depositors/108-358337"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Beira Lake certified as a water aerodrome",
+   "summary": "Cinnamon Air may now fly from Beira Lake; EHang won approval for passenger drones.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Beira-Lake-certified-as-water-aerodrome/108-358334"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "CBSL flags NICE Marketing as a pyramid scheme",
+   "summary": "The Central Bank listed NICE Marketing Corp. as a prohibited pyramid scheme.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/business/CBSL-flags-NICE-Marketing-Corp-as-prohibited-pyramid-scheme/215-358304"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Lanka Metro Transit opens control centre",
+   "summary": "A new centre will track the metro bus fleet in real time.",
+   "sources": [
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://www.newswire.lk/2026/12/30/lanka-metro-transit-opens-operations-control-centre-to-monitor-buses-in-real-time/"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Customs seizes 8.5M cigarettes in fake shipment",
+   "summary": "Cigarettes worth Rs 1.27bn were hidden in a Dubai container declared as cleaning liquid.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Customs-bust-attempt-to-smuggle-8-5Mn-cigarettes-Rs-833Mn-tax-loss-averted/108-358307"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Gas cylinder lorry overturns on Southern Expressway",
+   "summary": "A lorry carrying empty gas cylinders overturned on the Southern Expressway.",
+   "sources": [
+    "Newsfirst",
+    "Newswire",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/30/lorry-carrying-empty-gas-cylinders-overturns-on-southern-expressway"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Forklift fault damages trucks at Orugodawatta",
+   "summary": "A forklift malfunction damaged two container trucks at the Orugodawatta yard.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Forklift-malfunction-damages-two-container-trucks-at-Orugodawatta-yard/108-358339"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Indian trawler seized, 10 fishermen held off Jaffna",
+   "summary": "The Navy seized an Indian trawler and arrested 10 fishermen in Sri Lankan waters.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2026/12/30/navy-seizes-indian-fishing-trawler-apprehends-10-fishermen-off-jaffna/"
+  },
+  {
+   "section": "Sports",
+   "headline": "FFSL probes attack on match officials",
+   "summary": "Officials were allegedly attacked after the Colombo FC vs Navy Super Six draw.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/sports/Match-officials-assaulted/244-358324"
+  },
+  {
+   "section": "Sports",
+   "headline": "Sri Lanka launches franchise motorsport league",
+   "summary": "Sri Lanka's first franchise-based motorsport league has been launched.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/sports/Sri-Lanka-launches-first-franchise-motorsport-league/244-358322"
+  },
+  {
+   "section": "International",
+   "headline": "Trump vows a 'free Cuba' after Havana strike",
+   "summary": "Trump defended Monday's US bombing of Havana harbour at a Florida summit of allies.",
+   "sources": [
+    "Newsfirst",
+    "Daily Mirror"
+   ],
+   "url": "https://english.newsfirst.lk/2026/12/30/trump-vows-free-cuba-as-he-defends-attack-at-summit-of-latin-american-allies"
+  },
+  {
+   "section": "International",
+   "headline": "South Korea to end foreign adoptions",
+   "summary": "South Korea will stop sending children abroad for adoption after 70 years.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/latest-news/South-Korea-to-end-foreign-adoptions-after-70-years/342-358335"
   }
  ]
 }

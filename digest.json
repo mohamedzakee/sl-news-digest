@@ -1,24 +1,174 @@
-{"generatedAt": 1798871566135,
- "generatedAtText": "Sat 2 Jan 2027, 12:02 PM",
+{
+ "generatedAt": 1798889608104,
+ "generatedAtText": "Sat 2 Jan 2027, 5:03 PM",
  "status": "Couldn't read: Daily News",
  "items": [
-  {"section": "Top stories", "headline": "SriLankan cancels all Middle East flights", "summary": "Flights to and from the region are off from today; passengers told not to go to the airport.", "sources": ["Newswire", "Newsfirst", "Daily Mirror"], "url": "https://english.newsfirst.lk/2027/01/02/srilankan-airlines-cancels-all-middle-east-flights-amid-rising-tensions"},
-  {"section": "Top stories", "headline": "US and Israel launch fresh strikes on Iran", "summary": "Major strikes hit Tehran, Mashhad and Isfahan; Iran fired missiles at Israel and Gulf states.", "sources": ["Newswire", "Newsfirst", "Daily Mirror"], "url": "https://www.dailymirror.lk/international/US-Israel-launch-major-attack-on-Iran-Tehran-fires-missiles-at-Israel/107-358552"},
-  {"section": "Top stories", "headline": "Opposition alleges Port City sea sand racket", "summary": "It claims up to 3,000 cubes of sand leave Port City daily for sale and will complain to the IGP.", "sources": ["Newsfirst", "Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Port-City-sea-sand-racket-Opposition-alleges-daily-removal-of-3-000-cubes/108-358563"},
-  {"section": "Top stories", "headline": "Customs posts record Rs. 2.8 trillion revenue", "summary": "Sri Lanka Customs collected its highest-ever annual revenue in 2026.", "sources": ["Newswire", "Newsfirst"], "url": "https://english.newsfirst.lk/2027/01/02/sri-lanka-customs-records-highest-ever-annual-revenue-of-rs-2-802-billion-in-2026"},
-  {"section": "Top stories", "headline": "Two arrested over Kohuwala shooting", "summary": "Police held the alleged gunman and a man accused of supplying the firearm used on Dec 23.", "sources": ["Newswire", "Newsfirst", "Daily Mirror"], "url": "https://english.newsfirst.lk/2027/01/02/two-arrested-over-kohuwala-homicide"},
-  {"section": "Politics & Government", "headline": "PM: schools can't charge parents for smart classes", "summary": "The government will set up smart classrooms itself, the Prime Minister told principals.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2027/01/02/pm-warns-schools-cannot-collect-money-from-parents-to-set-up-smart-classrooms/"},
-  {"section": "Politics & Government", "headline": "Ranjan Jayalal offers to serve party in any role", "summary": "He said he would even clean the party's Pelawatte office premises if asked.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/I-am-even-ready-to-clean-party-office-premises-at-Pelawatte-if-asked-Ranjan-Jayalal/108-358544"},
-  {"section": "Economy & Business", "headline": "CBSL names 17 illegal finance operators", "summary": "Passports of people linked to 20 more entities under probe have been impounded.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2027/01/02/central-bank-issues-special-warning-on-unauthorized-finance-businesses-identifies-17-violators-and-restricts-travel-for-20-more"},
-  {"section": "Economy & Business", "headline": "CBSL launches USD/LKR spot reference rate", "summary": "A daily benchmark based on interbank spot deals will be published around 3 PM.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/CBSL-introduces-new-USDLKR-Spot-Reference-Exchange-Rate/108-358555"},
-  {"section": "Economy & Business", "headline": "Expo 2027 to draw 750 exhibitors", "summary": "Organisers expect about 1,500 international participants at Sri Lanka Expo 2027.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2027/01/02/sri-lanka-expo-2027-to-attract-750-exhibitors-1500-international-participants/"},
-  {"section": "Economy & Business", "headline": "Oil prices seen surging after Iran strikes", "summary": "Iran's IRGC also declared a ban on tankers docking in the Gulf and Gulf of Oman.", "sources": ["Newswire", "Daily Mirror"], "url": "https://www.newswire.lk/2027/01/02/global-oil-prices-expected-to-surge-after-fresh-us-israeli-strikes-on-iran/"},
-  {"section": "Local / Crime & Courts", "headline": "Five killed in New Year's Day road crashes", "summary": "Four motorcycle riders or pillion riders and a cyclist died; three drivers were arrested.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2027/01/02/five-killed-in-separate-road-accidents-on-new-years-day/"},
-  {"section": "Local / Crime & Courts", "headline": "STF holds 3 over Dehiwala shootings", "summary": "Three suspects were arrested for allegedly aiding two shootings in Dehiwala.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2027/01/02/police-stf-arrests-three-suspects-for-aiding-and-abetting-two-shootings-in-dehiwala"},
-  {"section": "Local / Crime & Courts", "headline": "Man paid to impersonate fraud accused remanded", "summary": "A man who allegedly took money to pose as a fraud suspect has been remanded.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Man-paid-to-impersonate-fraud-accused-remanded/108-358546"},
-  {"section": "Local / Crime & Courts", "headline": "Navy arrests 16 for illegal fishing", "summary": "Six dinghies were seized in Sri Lankan waters.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2027/01/02/navy-arrests-16-for-illegal-fishing-in-sri-lankan-waters-seizes-six-dinghies"},
-  {"section": "Weather & Disasters", "headline": "Showers, thunderstorms and rough seas today", "summary": "The Met Department forecasts showers and afternoon thunderstorms, with rough seas.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2027/01/02/weather-forecast-showers-afternoon-thunderstorms-and-rough-seas-today/"},
-  {"section": "Weather & Disasters", "headline": "Two Russian tourists rescued at Hikkaduwa", "summary": "Lifesavers pulled two Russian tourists from the sea before they drowned.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2027/01/02/two-russian-tourists-rescued-from-drowning-in-hikkaduwa/"},
-  {"section": "International", "headline": "Iran confirms Saeed Jalili killed in strikes", "summary": "Trump put a '70-30 chance' on Supreme Leader Mojtaba Khamenei also being killed.", "sources": ["Newswire", "Daily Mirror"], "url": "https://www.dailymirror.lk/international/Iran-confirms-former-chief-nuclear-negotiator-Saeed-Jalili-killed-in-US-Israeli-strikes/107-358554"},
-  {"section": "International", "headline": "Explosions across Gulf states; airspace shut", "summary": "Blasts reported in UAE, Qatar, Saudi, Bahrain, Kuwait; Emirates halted Dubai check-in.", "sources": ["Newswire", "Daily Mirror"], "url": "https://www.newswire.lk/2027/01/02/explosions-reported-in-uae-qatar-saudi-arabia-bahrain-and-kuwait/"}
- ]}
+  {
+   "section": "Top stories",
+   "headline": "Middle East flights off today, review tomorrow",
+   "summary": "Govt halted all Middle East flights for the day; security to be reassessed tomorrow morning.",
+   "sources": [
+    "Newsfirst",
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://english.newsfirst.lk/2027/01/02/middle-east-flights-cancelled-today-amid-regional-security-concerns-says-deputy-minister"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Customs starts tracking frequent shopper trips",
+   "summary": "New airport system logs passports of duty payers to catch goods imported for resale.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2027/01/02/frequent-sri-lankan-overseas-shoppers-face-new-customs-checks-from-today/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "Govt: new 10% vehicle tax won't raise prices",
+   "summary": "The 10% CIF tax replaces the expired surcharge; deputy minister rejects importers' price fears.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2027/01/02/buying-a-vehicle-government-clarifies-impact-of-new-10-tax/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "US Embassy in Riyadh on fire after attack",
+   "summary": "AP says the embassy compound was hit and set ablaze; no casualties reported yet.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2027/01/02/us-embassy-in-riyadh-on-fire-after-attack-ap/"
+  },
+  {
+   "section": "Top stories",
+   "headline": "New Kaduwela Mayor appointed by gazette",
+   "summary": "NPP's Karalahinge Chandrasena replaces Ranjan Jayalal Perera, who resigned on Dec 31.",
+   "sources": [
+    "Newsfirst",
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://english.newsfirst.lk/2027/01/02/karalahinge-chandrasena-appointed-new-mayor-of-kaduwela"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "No election planned in 2027, minister says",
+   "summary": "Minister Patabendi says no poll is on the calendar; PC election committee has no 2027 plan.",
+   "sources": [
+    "Newsfirst"
+   ],
+   "url": "https://english.newsfirst.lk/2027/01/02/no-elections-planned-for-this-year-says-environment-minister-dr-dammika-patabendi"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Sajith slams govt over gas shortage",
+   "summary": "Opposition leader also urged free midday meals for all 3.7 million schoolchildren.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2027/01/02/sajith-says-govt-unable-to-provide-even-adequate-gas-supplies-despite-promising-smart-government/"
+  },
+  {
+   "section": "Politics & Government",
+   "headline": "Opposition alleges Port City sea sand racket",
+   "summary": "Joint Opposition claims thousands of cubes are removed daily and sold; plans complaint to IGP.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/latest-news/Port-City-sea-sand-racket-Opposition-alleges-daily-removal-of-3-000-cubes/342-358563"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Spice exports jump 67% in November",
+   "summary": "Earnings hit US$62.5 million, led by pepper sales to India and strong cinnamon demand.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2027/01/02/india-drives-sri-lankas-spice-export-boom-as-earnings-surge-67/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Gem exports targeted to triple by 2030",
+   "summary": "New EDB advisory committee aims for US$1 billion, up from about US$333 million in 2025.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-targets-threefold-growth-in-gem-and-jewellery-exports-by-2030/108-358581"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "RDA starts 64 road projects worth Rs. 4.66B",
+   "summary": "Repairs and rural road upgrades are starting across all nine provinces.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2027/01/02/rda-begins-road-projects-worth-rs-4-66b-across-the-country/"
+  },
+  {
+   "section": "Economy & Business",
+   "headline": "Expressways expand as bitumen costs stay high",
+   "summary": "Work starts on new stretches; disrupted Iranian bitumen has pushed up building costs.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-plans-ambitious-expressway-expansion-to-Apura-Trinco-amid-rising-bitumen-costs/108-358547"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Man paid to pose as fraud accused remanded",
+   "summary": "Galle court remanded a man who stood in for a defendant; police are hunting the real accused.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Man-paid-to-impersonate-fraud-accused-remanded/108-358546"
+  },
+  {
+   "section": "Local / Crime & Courts",
+   "headline": "Sri Lankans in Bahrain told to stay alert",
+   "summary": "The embassy urged nationals to follow local safety advice and shared emergency contacts.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Sri-Lankans-in-Bahrain-urged-to-stay-alert-due-to-regional-tensions/108-358591"
+  },
+  {
+   "section": "Sports",
+   "headline": "Chinthaka Edirimanne named acting SLC CEO",
+   "summary": "He replaces Ashley de Silva; the appointment was made by SLC's Transformation Committee.",
+   "sources": [
+    "Daily Mirror"
+   ],
+   "url": "https://www.dailymirror.lk/sports/Ashley-de-Silva-out-cricket-installs-new-CEO/244-358596"
+  },
+  {
+   "section": "Sports",
+   "headline": "Dhammika Prasad backs Chandimal's Test place",
+   "summary": "Chandimal is five Tests short of 100 and selectors may drop him before the NZ series.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2027/01/02/5-tests-away-from-100-dhammika-prasad-urges-fair-call-on-chandimal/"
+  },
+  {
+   "section": "International",
+   "headline": "Democrats move to impeach Trump over strikes",
+   "summary": "Articles are due on Jan 3 after the renewed US strikes on Iran and the earlier attack on Cuba.",
+   "sources": [
+    "Newswire"
+   ],
+   "url": "https://www.newswire.lk/2027/01/02/democrats-move-to-impeach-trump-over-iran-and-cuba-strikes/"
+  },
+  {
+   "section": "International",
+   "headline": "Iran's ex-FM Bagheri Kani killed in strikes",
+   "summary": "Iranian media report his death; Trump posted a map of strikes on 159 sites in Iran.",
+   "sources": [
+    "Daily Mirror",
+    "Newswire"
+   ],
+   "url": "https://www.dailymirror.lk/breaking-news/Irans-ex-foreign-minister-Ali-Bagheri-Kani-killed-in-new-US-Israeli-strikes/108-358597"
+  }
+ ]
+}

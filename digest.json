@@ -1,149 +1,24 @@
-{
- "generatedAt": 1798821184779,
- "generatedAtText": "Fri 1 Jan 2027, 10:03 PM",
+{"generatedAt": 1798871566135,
+ "generatedAtText": "Sat 2 Jan 2027, 12:02 PM",
  "status": "Couldn't read: Daily News",
  "items": [
-  {
-   "section": "Top stories",
-   "headline": "Pavan Rathnayake to lead SL in NZ T20Is",
-   "summary": "New 15-man squad drops Kusal Mendis, Nissanka and Hasaranga; Shanaka recalled.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror",
-    "Newsfirst"
-   ],
-   "url": "https://www.newswire.lk/2027/01/01/new-captain-major-changes-sri-lanka-announce-t20i-squad-for-new-zealand/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Colombo confirms 93 held in Malaysia",
-   "summary": "High Commission is in touch with Malaysian police; number of Sri Lankans still being verified.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror",
-    "Newsfirst"
-   ],
-   "url": "https://www.newswire.lk/2027/01/01/sri-lanka-confirms-malaysia-arrests-nationality-of-detainees-being-verified/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Ex-judge Thennakoon is new CIABOC Commissioner",
-   "summary": "Retired High Court Judge T.J. Thennakoon replaces Chethiya Gunasekara at the bribery commission.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Retired-High-Court-Judge-Thennakoon-assumes-duties-as-CIABOC-Commissioner/108-358550"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Landslide shuts Badulla–Mahiyanganaya road",
-   "summary": "Closed at Thaldena until at least Jan 2 as slope stays active; use Medithale–Kandaketiya route.",
-   "sources": [
-    "Newswire",
-    "Daily Mirror"
-   ],
-   "url": "https://www.newswire.lk/2027/01/01/badulla-mahiyanganaya-road-closed-at-thaldena-due-to-landslide/"
-  },
-  {
-   "section": "Top stories",
-   "headline": "Rs. 729M work starts on 125-year-old rail bridge",
-   "summary": "Old iron bridge on the coastal line in Colombo 02 to be replaced by end-2027.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/125-year-old-railway-bridge-in-Colombo-to-be-replaced-by-Rs-729-mn-project/108-358543"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Indrani Samarage joins Audit Service Commission",
-   "summary": "She took her oath as a new member of the commission on New Year's Day.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2027/01/01/indrani-samarage-takes-oath-as-audit-service-commission-member/"
-  },
-  {
-   "section": "Politics & Government",
-   "headline": "Dudley Sirisena urges action on farm crisis",
-   "summary": "He called on the President to tackle problems facing agriculture.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2027/01/01/dudley-sirisena-urges-president-to-address-agricultural-crisis-slams-negative-politics/"
-  },
-  {
-   "section": "Economy & Business",
-   "headline": "Mahaiyawa twin tunnel to reflect Kandy style",
-   "summary": "Planned tunnel's design will include architecture echoing Kandy's cultural identity.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2027/01/01/mahaiyawa-twin-tunnel-to-feature-architecture-reflecting-kandys-identity/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Man held over viral assault on policeman",
-   "summary": "24-year-old from Aralaganwila remanded to Jan 14 for attacking an officer on patrol.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2027/01/01/viral-video-of-assault-on-police-officer-24-year-old-suspect-arrested/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "Fire guts coir factory in Piliyandala",
-   "summary": "No injuries; Moratuwa firefighters took an hour to douse it and police probe the cause.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2027/01/01/fire-destroys-large-section-of-coir-products-factory-in-piliyandala/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "A4 road delays expected for Jan 2 cycle race",
-   "summary": "Police warn motorists of traffic disruption on the A4 during Saturday's cycling event.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2027/01/01/police-warn-of-a4-road-delays-for-jan-2-cycling-event/"
-  },
-  {
-   "section": "Local / Crime & Courts",
-   "headline": "First 2027 school term starts January 4",
-   "summary": "Government schools reopen on Monday for the first term of the new year.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2027/01/01/first-school-term-of-2027-to-begin-on-january-4/"
-  },
-  {
-   "section": "International",
-   "headline": "Maldives' Muizzu accuses neighbour of meddling",
-   "summary": "He said a neighbour, read as India, wants a puppet government in Male.",
-   "sources": [
-    "Daily Mirror"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Neighbour-wants-puppet-govt-Maldives-President-Muizzu-jabs-India/108-358537"
-  },
-  {
-   "section": "International",
-   "headline": "UK lifetime smoking ban for post-2008 births",
-   "summary": "People born after 2008 will never be able to buy cigarettes legally in the UK.",
-   "sources": [
-    "Daily Mirror",
-    "Newswire"
-   ],
-   "url": "https://www.dailymirror.lk/breaking-news/Turning-18-in-the-UK-this-year-Youll-never-be-able-to-buy-cigarettes/108-358551"
-  },
-  {
-   "section": "International",
-   "headline": "India, Pakistan swap nuclear site lists again",
-   "summary": "The annual exchange under their bilateral pact took place for the 36th year running.",
-   "sources": [
-    "Newswire"
-   ],
-   "url": "https://www.newswire.lk/2027/01/01/india-and-pakistan-exchange-lists-of-nuclear-installations-for-36th-consecutive-year/"
-  }
- ]
-}
+  {"section": "Top stories", "headline": "SriLankan cancels all Middle East flights", "summary": "Flights to and from the region are off from today; passengers told not to go to the airport.", "sources": ["Newswire", "Newsfirst", "Daily Mirror"], "url": "https://english.newsfirst.lk/2027/01/02/srilankan-airlines-cancels-all-middle-east-flights-amid-rising-tensions"},
+  {"section": "Top stories", "headline": "US and Israel launch fresh strikes on Iran", "summary": "Major strikes hit Tehran, Mashhad and Isfahan; Iran fired missiles at Israel and Gulf states.", "sources": ["Newswire", "Newsfirst", "Daily Mirror"], "url": "https://www.dailymirror.lk/international/US-Israel-launch-major-attack-on-Iran-Tehran-fires-missiles-at-Israel/107-358552"},
+  {"section": "Top stories", "headline": "Opposition alleges Port City sea sand racket", "summary": "It claims up to 3,000 cubes of sand leave Port City daily for sale and will complain to the IGP.", "sources": ["Newsfirst", "Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Port-City-sea-sand-racket-Opposition-alleges-daily-removal-of-3-000-cubes/108-358563"},
+  {"section": "Top stories", "headline": "Customs posts record Rs. 2.8 trillion revenue", "summary": "Sri Lanka Customs collected its highest-ever annual revenue in 2026.", "sources": ["Newswire", "Newsfirst"], "url": "https://english.newsfirst.lk/2027/01/02/sri-lanka-customs-records-highest-ever-annual-revenue-of-rs-2-802-billion-in-2026"},
+  {"section": "Top stories", "headline": "Two arrested over Kohuwala shooting", "summary": "Police held the alleged gunman and a man accused of supplying the firearm used on Dec 23.", "sources": ["Newswire", "Newsfirst", "Daily Mirror"], "url": "https://english.newsfirst.lk/2027/01/02/two-arrested-over-kohuwala-homicide"},
+  {"section": "Politics & Government", "headline": "PM: schools can't charge parents for smart classes", "summary": "The government will set up smart classrooms itself, the Prime Minister told principals.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2027/01/02/pm-warns-schools-cannot-collect-money-from-parents-to-set-up-smart-classrooms/"},
+  {"section": "Politics & Government", "headline": "Ranjan Jayalal offers to serve party in any role", "summary": "He said he would even clean the party's Pelawatte office premises if asked.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/I-am-even-ready-to-clean-party-office-premises-at-Pelawatte-if-asked-Ranjan-Jayalal/108-358544"},
+  {"section": "Economy & Business", "headline": "CBSL names 17 illegal finance operators", "summary": "Passports of people linked to 20 more entities under probe have been impounded.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2027/01/02/central-bank-issues-special-warning-on-unauthorized-finance-businesses-identifies-17-violators-and-restricts-travel-for-20-more"},
+  {"section": "Economy & Business", "headline": "CBSL launches USD/LKR spot reference rate", "summary": "A daily benchmark based on interbank spot deals will be published around 3 PM.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/CBSL-introduces-new-USDLKR-Spot-Reference-Exchange-Rate/108-358555"},
+  {"section": "Economy & Business", "headline": "Expo 2027 to draw 750 exhibitors", "summary": "Organisers expect about 1,500 international participants at Sri Lanka Expo 2027.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2027/01/02/sri-lanka-expo-2027-to-attract-750-exhibitors-1500-international-participants/"},
+  {"section": "Economy & Business", "headline": "Oil prices seen surging after Iran strikes", "summary": "Iran's IRGC also declared a ban on tankers docking in the Gulf and Gulf of Oman.", "sources": ["Newswire", "Daily Mirror"], "url": "https://www.newswire.lk/2027/01/02/global-oil-prices-expected-to-surge-after-fresh-us-israeli-strikes-on-iran/"},
+  {"section": "Local / Crime & Courts", "headline": "Five killed in New Year's Day road crashes", "summary": "Four motorcycle riders or pillion riders and a cyclist died; three drivers were arrested.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2027/01/02/five-killed-in-separate-road-accidents-on-new-years-day/"},
+  {"section": "Local / Crime & Courts", "headline": "STF holds 3 over Dehiwala shootings", "summary": "Three suspects were arrested for allegedly aiding two shootings in Dehiwala.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2027/01/02/police-stf-arrests-three-suspects-for-aiding-and-abetting-two-shootings-in-dehiwala"},
+  {"section": "Local / Crime & Courts", "headline": "Man paid to impersonate fraud accused remanded", "summary": "A man who allegedly took money to pose as a fraud suspect has been remanded.", "sources": ["Daily Mirror"], "url": "https://www.dailymirror.lk/breaking-news/Man-paid-to-impersonate-fraud-accused-remanded/108-358546"},
+  {"section": "Local / Crime & Courts", "headline": "Navy arrests 16 for illegal fishing", "summary": "Six dinghies were seized in Sri Lankan waters.", "sources": ["Newsfirst"], "url": "https://english.newsfirst.lk/2027/01/02/navy-arrests-16-for-illegal-fishing-in-sri-lankan-waters-seizes-six-dinghies"},
+  {"section": "Weather & Disasters", "headline": "Showers, thunderstorms and rough seas today", "summary": "The Met Department forecasts showers and afternoon thunderstorms, with rough seas.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2027/01/02/weather-forecast-showers-afternoon-thunderstorms-and-rough-seas-today/"},
+  {"section": "Weather & Disasters", "headline": "Two Russian tourists rescued at Hikkaduwa", "summary": "Lifesavers pulled two Russian tourists from the sea before they drowned.", "sources": ["Newswire"], "url": "https://www.newswire.lk/2027/01/02/two-russian-tourists-rescued-from-drowning-in-hikkaduwa/"},
+  {"section": "International", "headline": "Iran confirms Saeed Jalili killed in strikes", "summary": "Trump put a '70-30 chance' on Supreme Leader Mojtaba Khamenei also being killed.", "sources": ["Newswire", "Daily Mirror"], "url": "https://www.dailymirror.lk/international/Iran-confirms-former-chief-nuclear-negotiator-Saeed-Jalili-killed-in-US-Israeli-strikes/107-358554"},
+  {"section": "International", "headline": "Explosions across Gulf states; airspace shut", "summary": "Blasts reported in UAE, Qatar, Saudi, Bahrain, Kuwait; Emirates halted Dubai check-in.", "sources": ["Newswire", "Daily Mirror"], "url": "https://www.newswire.lk/2027/01/02/explosions-reported-in-uae-qatar-saudi-arabia-bahrain-and-kuwait/"}
+ ]}
